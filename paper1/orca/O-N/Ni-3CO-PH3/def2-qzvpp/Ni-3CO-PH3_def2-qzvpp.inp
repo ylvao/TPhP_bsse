@@ -1,0 +1,7 @@
+# O-N settings check: Ni-3CO-PH3, def2-QZVPP
+# LibXC PBE, RI off, DefGrid3, VeryTightSCF, no dispersion, non-relativistic
+! LibXC(PBE) NoRI def2-QZVPP VeryTightSCF DefGrid3 NoAutoStart
+%pal nprocs 32 end
+%maxcore 2250
+
+*xyzfile 0 1 ../../../../geom/opt/Ni-3CO-PH3.xyz

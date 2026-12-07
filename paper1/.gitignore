@@ -1,0 +1,26 @@
+# ORCA binaries / large intermediates
+*.gbw
+*.densities
+*.densitiesinfo
+*.hess
+*.engrad
+*.opt
+*.bas[0-9]*
+*.tmp
+*.cis
+*.loc
+*.qro
+*.uno
+*.unso
+*.prop
+*.cube
+*.molden*
+# MRChem binaries / checkpoints
+*.chk
+checkpoint/
+orbitals/
+# misc
+core
+core.*
+__pycache__/
+*.pyc

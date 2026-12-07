@@ -1,0 +1,5 @@
+! BP86 def2-QZVP VeryTightSCF defgrid3
+
+*xyz 0 5
+  Ru          0.0000      0.0000     0.0000
+*

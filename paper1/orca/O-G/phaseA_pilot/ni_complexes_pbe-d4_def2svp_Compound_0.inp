@@ -1,0 +1,15 @@
+# Compound job: PBE D4 def2-SVP VeryTightSCF DefGrid3 NoAutoStart Opt Freq
+ 
+#    1  Ni-2CO-2PH3
+ 
+#    3  Ni-2CO-PH3
+ 
+#    5  Ni-3CO-PH3
+ 
+#    7  Ni-3CO
+ 
+#    9  PMe3
+ 
+ %pal nprocs 32 end
+ %maxcore 2250
+ 

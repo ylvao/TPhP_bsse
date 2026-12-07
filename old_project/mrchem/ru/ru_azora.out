@@ -1,0 +1,227 @@
+Warning: recommended number of threads is 0
+setting number of threads to omp_threads, 32
+WARNING: MPI rank 0 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 1 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 2 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 3 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 4 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 5 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 6 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 7 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 8 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 9 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 10 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 11 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 12 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 13 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 14 will use 32 but only 0 procs are accessible
+WARNING: MPI rank 15 will use 32 but only 0 procs are accessible
+                                                                           
+                                                                           
+***************************************************************************
+***                                                                     ***
+***                                                                     ***
+***          __  __ ____   ____ _                                       ***
+***         |  \/  |  _ \ / ___| |__   ___ _ __ ___                     ***
+***         | |\/| | |_) | |   | '_ \ / _ \ '_ ` _ \                    ***
+***         | |  | |  _ <| |___| | | |  __/ | | | | |                   ***
+***         |_|  |_|_| \_\\____|_| |_|\___|_| |_| |_|                   ***
+***                                                                     ***
+***         VERSION            1.2.0-alpha                              ***
+***                                                                     ***
+***         Git branch         master                                   ***
+***         Git commit hash    95a59d46f39f0037508a-dirty               ***
+***         Git commit author  Niklas Göllmann                         ***
+***         Git commit date    Wed Jul 15 12:28:51 2026 +0200           ***
+***                                                                     ***
+***         Contact: luca.frediani@uit.no                               ***
+***                                                                     ***
+***         Radovan Bast            Magnar Bjorgve                      ***
+***         Roberto Di Remigio      Antoine Durdek                      ***
+***         Luca Frediani           Gabriel Gerez                       ***
+***         Stig Rune Jensen        Jonas Juselius                      ***
+***         Rune Monstad            Peter Wind                          ***
+***                                                                     ***
+***************************************************************************
+
+---------------------------------------------------------------------------
+
+ MPI processes           :        (2 bank)                              16
+ OpenMP threads          :                                              32
+ Total cores             :                                             450
+                                                                           
+---------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------
+
+ MRCPP version         : 1.6.0-alpha
+ Git branch            : HEAD
+ Git commit hash       : 77187f0e2a0707410329
+ Git commit author     : Valentyn113
+ Git commit date       : Tue Jun 9 15:08:36 2026 +0200
+
+ Linear algebra        : EIGEN v3.4.0
+ Parallelization       : MPI/OpenMP (32 threads)
+
+---------------------------------------------------------------------------
+
+
+                                                                           
+===========================================================================
+                         MultiResolution Analysis
+---------------------------------------------------------------------------
+ polynomial order      : 7
+ polynomial type       : Interpolating
+---------------------------------------------------------------------------
+ total boxes           : 8
+ boxes                 : [          2           2           2 ]
+ unit lengths          : [  128.00000   128.00000   128.00000 ]
+ scaling factor        : [    1.00000     1.00000     1.00000 ]
+ lower bounds          : [ -128.00000  -128.00000  -128.00000 ]
+ upper bounds          : [  128.00000   128.00000   128.00000 ]
+ total length          : [  256.00000   256.00000   256.00000 ]
+===========================================================================
+
+
+                                                                           
+***************************************************************************
+***                                                                     ***
+***                        Initializing Molecule                        ***
+***                                                                     ***
+***************************************************************************
+                                                                           
+                                                                           
+===========================================================================
+                                 Molecule
+---------------------------------------------------------------------------
+ Charge                  :                                               0
+ Multiplicity            :                                               5
+---------------------------------------------------------------------------
+    N    Atom            :               x               y               z
+---------------------------------------------------------------------------
+    0      Ru            :        0.000000        0.000000        0.000000
+---------------------------------------------------------------------------
+ Center of mass          :        0.000000        0.000000        0.000000
+===========================================================================
+
+
+                                                                           
+                                                                           
+***************************************************************************
+***                                                                     ***
+***                           XC Functional                             ***
+***                                                                     ***
+***************************************************************************
+
+Using Libxc (version 7.0.0) to evaluate density functionals. Libxc is free
+software. It is distributed under the Mozilla Public License, version 2.0.
+For more information, please check the Libxc manual. You should cite
+
+S. Lehtola, C. Steigemann, M. J.T. Oliveira, and M. A.L. Marques., 
+SoftwareX 7, 1–5 (2018) DOI: 10.1016/j.softx.2017.11.002
+
+when reporting the results of your calculation in a scientific article.
+
+Libxc functionals used in this calculation:
+  - gga_x_b88 (ID 106): Becke 88
+     * A. D. Becke.,  Phys. Rev. A 38, 3098 (1988),
+       DOI:10.1103/PhysRevA.38.3098
+  - gga_c_p86_ft (ID 217): Perdew 86 with more accurate value for ftilde
+     * J. P. Perdew.,  Phys. Rev. B 33, 8822 (1986),
+       DOI:10.1103/PhysRevB.33.8822
+                                                                           
+***************************************************************************
+***                                                                     ***
+***                Computing Initial Guess Wavefunction                 ***
+***                                                                     ***
+***************************************************************************
+                                                                           
+                                                                           
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ Calculation             : Compute initial orbitals
+ Method                  : Diagonalize NAO Hamiltonian with optional mixing
+ Mixing steps            : 4
+ Mixing step size        : 4.00000e-01
+ Precision               : 1.00000e-06
+ Restricted              : False
+ Functional              : LDA (SVWN5)
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+ Mixing iteration        : 0
+ Mixing iteration        : 1
+ Initial LDA energy      :              au                -4433.6517294835
+ Mixing iteration        : 2
+ Initial LDA energy      :              au                -4437.2579194533
+ Mixing iteration        : 3
+ Initial LDA energy      :              au                -4438.3376818541
+===========================================================================
+                            Molecular Orbitals
+---------------------------------------------------------------------------
+ Alpha electrons         :                                          24.000
+ Beta electrons          :                                          20.000
+ Total electrons         :                                          44.000
+---------------------------------------------------------------------------
+    n     Occ Spin       :                                            Norm
+---------------------------------------------------------------------------
+    0    1.00    a       :                              1.000000000000e+00
+    1    1.00    a       :                              9.999999999970e-01
+    2    1.00    a       :                              9.999999999995e-01
+    3    1.00    a       :                              9.999999999994e-01
+    4    1.00    a       :                              9.999999999993e-01
+    5    1.00    a       :                              9.999999999943e-01
+    6    1.00    a       :                              9.999999999979e-01
+    7    1.00    a       :                              9.999999999980e-01
+    8    1.00    a       :                              9.999999999975e-01
+    9    1.00    a       :                              9.999999999996e-01
+   10    1.00    a       :                              9.999999999997e-01
+   11    1.00    a       :                              9.999999999996e-01
+   12    1.00    a       :                              9.999999999998e-01
+   13    1.00    a       :                              9.999999999996e-01
+   14    1.00    a       :                              9.999999999907e-01
+   15    1.00    a       :                              9.999999999958e-01
+   16    1.00    a       :                              9.999999999959e-01
+   17    1.00    a       :                              9.999999999957e-01
+   18    1.00    a       :                              9.999999999999e-01
+   19    1.00    a       :                              9.999999999998e-01
+   20    1.00    a       :                              9.999999999999e-01
+   21    1.00    a       :                              9.999999999999e-01
+   22    1.00    a       :                              9.999999999999e-01
+   23    1.00    a       :                              1.000000000000e+00
+   24    1.00    b       :                              1.000000000000e+00
+   25    1.00    b       :                              9.999999999970e-01
+   26    1.00    b       :                              9.999999999995e-01
+   27    1.00    b       :                              9.999999999994e-01
+   28    1.00    b       :                              9.999999999993e-01
+   29    1.00    b       :                              9.999999999943e-01
+   30    1.00    b       :                              9.999999999979e-01
+   31    1.00    b       :                              9.999999999980e-01
+   32    1.00    b       :                              9.999999999975e-01
+   33    1.00    b       :                              9.999999999996e-01
+   34    1.00    b       :                              9.999999999997e-01
+   35    1.00    b       :                              9.999999999996e-01
+   36    1.00    b       :                              9.999999999998e-01
+   37    1.00    b       :                              9.999999999996e-01
+   38    1.00    b       :                              9.999999999907e-01
+   39    1.00    b       :                              9.999999999958e-01
+   40    1.00    b       :                              9.999999999959e-01
+   41    1.00    b       :                              9.999999999957e-01
+   42    1.00    b       :                              9.999999999999e-01
+   43    1.00    b       :                              9.999999999998e-01
+===========================================================================
+
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ Calculation             : Compute initial energy
+ Method                  : DFT
+ XC Library              : LibXC
+ Relativity              : AZORA
+ Environment             : None
+ External fields         : None
+ Precision               : 1.00000e-06
+ Density cutoff          : 0.00000e+00
+ Localization            : On
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+

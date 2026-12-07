@@ -1,0 +1,1717 @@
+*************************************************
+******************* ORCA 6.1.1 ******************
+*************************************************
+$Calculation_Status
+   &GeometryIndex 6
+   &version [&Type "String"] "6.1.1"
+   &progName [&Type "String"] "LeanSCF"
+   &Status [&Type "String"] "NORMAL TERMINATION"
+$End
+$Geometry
+   &GeometryIndex 1
+   &NAtoms [&Type "Integer"] 13
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(13,4), &Units "Bohr"] 
+              P      3.471559188843    1.132739639195    0.005593589356
+              C      3.649287931738    3.774746849769    2.303122622978
+              H      5.457396793935    4.780194536583    2.171522095012
+              H      2.113375221871    5.116093356888    1.950027294855
+              H      3.427793131581    3.035920623190    4.223027683258
+              C      4.288771255457    2.781506793780   -2.975543873211
+              H      4.514631322983    1.389326653659   -4.489346787311
+              H      2.752839648328    4.060605722047   -3.509958423884
+              H      6.042248135122    3.872048848405   -2.793317582117
+              C      6.466888494676   -0.545563934863    0.689353196393
+              H      6.350670337440   -1.426932203724    2.557385274297
+              H      6.746190017269   -2.046082074242   -0.707003238484
+              H      8.094490716561    0.737805774467    0.643602926691
+$End
+$SCF_Mulliken_Population_Analysis
+   &GeometryIndex 1
+   &NAtoms [&Type "Integer"] 13
+   &ATNO [&Type "ArrayOfIntegers", &Dim (13,1)] 
+                                                         0
+
+0                                                       15
+1                                                        6
+2                                                        1
+3                                                        1
+4                                                        1
+5                                                        6
+6                                                        1
+7                                                        1
+8                                                        1
+9                                                        6
+10                                                       1
+11                                                       1
+12                                                       1
+   &AtomicCharges [&Type "ArrayOfDoubles", &Dim (13,1)] 
+                                                         0
+
+0                                      5.0476164680732793e-02
+1                                     -1.7803653459409396e-01
+2                                      4.1682366615591881e-02
+3                                      5.9237644139541024e-02
+4                                      5.9490427364842668e-02
+5                                     -1.7773407876506919e-01
+6                                      5.9182907857838751e-02
+7                                      5.9678370622251231e-02
+8                                      4.1941772688425250e-02
+9                                     -1.7730708648448967e-01
+10                                     5.9578086299987509e-02
+11                                     5.9479255731568648e-02
+12                                     4.2330703842893058e-02
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] -1
+   &Irrep [&Type "Integer"] 0
+$End
+$SCF_Loewdin_Population_Analysis
+   &GeometryIndex 1
+   &NAtoms [&Type "Integer"] 13
+   &ATNO [&Type "ArrayOfIntegers", &Dim (13,1)] 
+                                                         0
+
+0                                                       15
+1                                                        6
+2                                                        1
+3                                                        1
+4                                                        1
+5                                                        6
+6                                                        1
+7                                                        1
+8                                                        1
+9                                                        6
+10                                                       1
+11                                                       1
+12                                                       1
+   &AtomicCharges [&Type "ArrayOfDoubles", &Dim (13,1)] 
+                                                         0
+
+0                                      4.1809000659980633e-01
+1                                     -2.2441331403504705e-01
+2                                      1.9625499525694479e-02
+3                                      3.2625590986505082e-02
+4                                      3.2491568404028004e-02
+5                                     -2.2442318178360932e-01
+6                                      3.2584593832913678e-02
+7                                      3.2685458959490155e-02
+8                                      1.9707983191154299e-02
+9                                     -2.2408747175620203e-01
+10                                     3.2736789221259666e-02
+11                                     3.2604502344877884e-02
+12                                     1.9771974509175783e-02
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] -1
+   &Irrep [&Type "Integer"] 0
+$End
+$SCF_Mayer_Population_Analysis
+   &GeometryIndex 1
+   &NAtoms [&Type "Integer"] 13 "Total number of atoms"
+   &NBondOrdersPrint [&Type "Integer"] 12 "The number of bond orders larger than threshold"
+   &bondThresh [&Type "Double"]       1.0000000000000001e-01  "The threshold for printing"
+   &components [&Type "ArrayOfIntegers", &Dim (12,4)] "The indices and atomic numbers of the bonding atoms"
+                                                         0                           1                           2                           3
+
+0                                                        0                          15                           1                           6
+1                                                        0                          15                           5                           6
+2                                                        0                          15                           9                           6
+3                                                        1                           6                           2                           1
+4                                                        1                           6                           3                           1
+5                                                        1                           6                           4                           1
+6                                                        5                           6                           6                           1
+7                                                        5                           6                           7                           1
+8                                                        5                           6                           8                           1
+9                                                        9                           6                          10                           1
+10                                                       9                           6                          11                           1
+11                                                       9                           6                          12                           1
+   &BondOrders [&Type "ArrayOfDoubles", &Dim (12,1)] "The bond orders"
+                                                         0
+
+0                                      9.9155382845670159e-01
+1                                      9.9164388838147466e-01
+2                                      9.9185377603037073e-01
+3                                      9.4876946932412798e-01
+4                                      9.6587982435753461e-01
+5                                      9.6591626377795925e-01
+6                                      9.6565310821998163e-01
+7                                      9.6584103780158759e-01
+8                                      9.4871423398881027e-01
+9                                      9.6565875676401491e-01
+10                                     9.6560606206079003e-01
+11                                     9.4858577272958522e-01
+   &ATNO [&Type "ArrayOfIntegers", &Dim (13,1)] "Atomic number of the elements"
+                                                         0
+
+0                                                       15
+1                                                        6
+2                                                        1
+3                                                        1
+4                                                        1
+5                                                        6
+6                                                        1
+7                                                        1
+8                                                        1
+9                                                        6
+10                                                       1
+11                                                       1
+12                                                       1
+   &NA [&Type "ArrayOfDoubles", &Dim (13,1)] "Mulliken gross atomic population"
+                                                         0
+
+0                                      1.4949523835319271e+01
+1                                      6.1780365345940940e+00
+2                                      9.5831763338440823e-01
+3                                      9.4076235586045853e-01
+4                                      9.4050957263515755e-01
+5                                      6.1777340787650674e+00
+6                                      9.4081709214216092e-01
+7                                      9.4032162937774866e-01
+8                                      9.5805822731157475e-01
+9                                      6.1773070864844923e+00
+10                                     9.4042191370001260e-01
+11                                     9.4052074426843091e-01
+12                                     9.5766929615710672e-01
+   &ZA [&Type "ArrayOfDoubles", &Dim (13,1)] "Total nuclear charge"
+                                                         0
+
+0                                      1.5000000000000000e+01
+1                                      6.0000000000000000e+00
+2                                      1.0000000000000000e+00
+3                                      1.0000000000000000e+00
+4                                      1.0000000000000000e+00
+5                                      6.0000000000000000e+00
+6                                      1.0000000000000000e+00
+7                                      1.0000000000000000e+00
+8                                      1.0000000000000000e+00
+9                                      6.0000000000000000e+00
+10                                     1.0000000000000000e+00
+11                                     1.0000000000000000e+00
+12                                     1.0000000000000000e+00
+   &QA [&Type "ArrayOfDoubles", &Dim (13,1)] "Mulliken gross atomic charge"
+                                                         0
+
+0                                      5.0476164680729241e-02
+1                                     -1.7803653459409396e-01
+2                                      4.1682366615591770e-02
+3                                      5.9237644139541468e-02
+4                                      5.9490427364842446e-02
+5                                     -1.7773407876506742e-01
+6                                      5.9182907857839084e-02
+7                                      5.9678370622251342e-02
+8                                      4.1941772688425250e-02
+9                                     -1.7730708648449234e-01
+10                                     5.9578086299987398e-02
+11                                     5.9479255731569092e-02
+12                                     4.2330703842893280e-02
+   &VA [&Type "ArrayOfDoubles", &Dim (13,1)] "Mayer's total valence"
+                                                         0
+
+0                                      3.1201647368285705e+00
+1                                      3.8874551614233912e+00
+2                                      9.9038694946043038e-01
+3                                      9.8565250819120187e-01
+4                                      9.8540026495705313e-01
+5                                      3.8871538214304735e+00
+6                                      9.8561024906939754e-01
+7                                      9.8548167088204552e-01
+8                                      9.9035096001342660e-01
+9                                      3.8870391111865046e+00
+10                                     9.8555094348083272e-01
+11                                     9.8555915926426996e-01
+12                                     9.9047333740367272e-01
+   &BVA [&Type "ArrayOfDoubles", &Dim (13,1)] "Mayer's bonded valence"
+                                                         0
+
+0                                      3.1201647368285812e+00
+1                                      3.8874551614233717e+00
+2                                      9.9038694946043360e-01
+3                                      9.8565250819119821e-01
+4                                      9.8540026495705124e-01
+5                                      3.8871538214304833e+00
+6                                      9.8561024906939432e-01
+7                                      9.8548167088204341e-01
+8                                      9.9035096001342604e-01
+9                                      3.8870391111864873e+00
+10                                     9.8555094348082317e-01
+11                                     9.8555915926426318e-01
+12                                     9.9047333740366972e-01
+   &FA [&Type "ArrayOfDoubles", &Dim (13,1)] "Mayer's free valence"
+                                                         0
+
+0                                      0.0000000000000000e+00
+1                                      0.0000000000000000e+00
+2                                      0.0000000000000000e+00
+3                                      0.0000000000000000e+00
+4                                      0.0000000000000000e+00
+5                                      0.0000000000000000e+00
+6                                      0.0000000000000000e+00
+7                                      0.0000000000000000e+00
+8                                      0.0000000000000000e+00
+9                                      0.0000000000000000e+00
+10                                     0.0000000000000000e+00
+11                                     0.0000000000000000e+00
+12                                     0.0000000000000000e+00
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] -1
+   &Irrep [&Type "Integer"] 0
+$End
+$SCF_Energy
+   &GeometryIndex 1
+   &Method [&Type "String"] "SCF"
+   &totalEnergy [&Type "ArrayOfDoubles", &Dim (1,1)] "Total energy of each state"
+                                                         0
+
+0                                     -4.6055832143834169e+02
+   &Mult [&Type "ArrayOfIntegers", &Dim (1,1)] "Multiplicity of each state"
+                                                         0
+
+0                                                        1
+$End
+$DFT_Energy
+   &GeometryIndex 1
+   &nAlphaEl [&Type "Integer"] 21
+   &nBetaEl [&Type "Integer"] 21
+   &nTotalEl [&Type "Integer"] 42
+   &finalEn [&Type "Double"]      -4.6055832143834169e+02  "No Van der Waals correction"
+   &eExchange [&Type "Double"]      -4.1069863990646475e+01
+   &eCorr [&Type "Double"]      -1.4358629015638176e+00
+   &eXC [&Type "Double"]      -4.2505726892210291e+01
+   &eCNL [&Type "Double"]       0.0000000000000000e+00
+$End
+$SCF_Timings
+   &GeometryIndex 1
+   &TOTAL [&Type "Double"]       1.5158300000000000e+00
+   &PREP [&Type "Double"]       2.2525299999999998e-01
+   &FOCK [&Type "Double"]       1.1741529999999998e+00
+   &DENS [&Type "Double"]       6.3106999999999802e-02
+   &ETOT [&Type "Double"]       2.0997000000000210e-02
+   &POP [&Type "Double"]       1.3672999999999824e-02
+   &TRAFO [&Type "Double"]       1.4147999999999938e-02
+   &DIIS [&Type "Double"]       4.9801999999999902e-02
+   &SOSCF [&Type "Double"]       6.5043999999999991e-02
+   &XC [&Type "Double"]       7.6116599999999979e-01
+   &FOCKSTART [&Type "Double"]       1.3247999999999899e-02
+   &INT_PREP [&Type "Double"]       1.0000000001397780e-06
+   &INT_BF [&Type "Double"]       1.1012600000000200e-01
+   &INT_DENS [&Type "Double"]       4.8609999999997600e-02
+   &INT_DENSIO [&Type "Double"]       1.0084108759999999e+03
+   &INT_FUNC [&Type "Double"]       2.8899000000003949e-02
+   &INT_POT [&Type "Double"]       7.4857000000000340e-02
+   &INT_POTIO [&Type "Double"]       1.1846999999997165e-02
+   &INT_SUM [&Type "Double"]       3.7699999999918354e-04
+   &SPLITRIJ [&Type "Double"]       1.4015299999999978e-01
+$End
+$VdW_Correction
+   &GeometryIndex 1
+   &vdW [&Type "Double"]      -9.4018910986704077e-03
+$End
+$Single_Point_Data
+   &GeometryIndex 1
+   &FinalEnergy [&Type "Double"]      -4.6056772332944035e+02  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 1
+   &NAtoms [&Type "Integer"] 13
+   &gradNorm [&Type "Double"]       3.5890990451226679e-02
+   &grad [&Type "ArrayOfDoubles", &Dim (39,1)] 
+                                                         0
+
+0                                      1.5177360982580351e-02
+1                                      8.5484265269802177e-03
+2                                     -2.7217640690838725e-04
+3                                     -4.5160331326171421e-03
+4                                      4.3087674375595839e-03
+5                                      6.7694104753591106e-03
+6                                     -7.9859195888646890e-03
+7                                     -5.7039770385920903e-03
+8                                     -7.4992117762225530e-04
+9                                      6.7049717708054565e-03
+10                                    -4.9340235316059390e-03
+11                                     1.6751434927365261e-03
+12                                     1.1047707999421979e-03
+13                                     3.2634584390862711e-03
+14                                    -7.9107494687316229e-03
+15                                    -2.7393089054997010e-03
+16                                     1.6458933055246842e-03
+17                                    -8.4479034798382053e-03
+18                                    -8.6454190474414725e-04
+19                                     5.9604277444534875e-03
+20                                     6.2835560061534727e-03
+21                                     6.7056099643536442e-03
+22                                    -5.1312347469981597e-03
+23                                     1.8385790901876498e-03
+24                                    -8.0443708686746239e-03
+25                                    -5.5714495555518771e-03
+26                                     9.0181979930297417e-04
+27                                     3.6179397087844341e-03
+28                                    -7.9491198510408829e-03
+29                                     2.0456563489109521e-03
+30                                     6.3754537626225171e-04
+31                                     3.6309727528068994e-03
+32                                    -7.9087155443766186e-03
+33                                    -1.1548680365243468e-03
+34                                     6.3290083343034674e-03
+35                                     5.9828172339936227e-03
+36                                    -8.6431561564770353e-03
+37                                    -4.3971498155718517e-03
+38                                    -2.0751636899579798e-04
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] 0
+   &Irrep [&Type "Integer"] 0
+$End
+$Geometry
+   &GeometryIndex 2
+   &NAtoms [&Type "Integer"] 13
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(13,4), &Units "Bohr"] 
+              P      3.417241172486    1.098100726456    0.006081557150
+              C      3.653009035173    3.759593249592    2.286560309001
+              H      5.490612778363    4.766722029643    2.142976464425
+              H      2.106049963370    5.124564209277    1.932268770944
+              H      3.430701419493    3.025070035720    4.234038012906
+              C      4.290183239319    2.774128077694   -2.953454595301
+              H      4.518589537565    1.376633287515   -4.495263648230
+              H      2.749000792524    4.082475391532   -3.496058316453
+              H      6.073268985289    3.865875094178   -2.754157083922
+              C      6.452955379357   -0.528770124910    0.683915820920
+              H      6.354337701712   -1.415438869078    2.577514142337
+              H      6.748967554297   -2.050449439004   -0.722746252032
+              H      8.091224636858    0.783906916537    0.626789596086
+$End
+$SCF_Energy
+   &GeometryIndex 2
+   &Method [&Type "String"] "SCF"
+   &totalEnergy [&Type "ArrayOfDoubles", &Dim (1,1)] "Total energy of each state"
+                                                         0
+
+0                                     -4.6055996416004746e+02
+   &Mult [&Type "ArrayOfIntegers", &Dim (1,1)] "Multiplicity of each state"
+                                                         0
+
+0                                                        1
+$End
+$DFT_Energy
+   &GeometryIndex 2
+   &nAlphaEl [&Type "Integer"] 21
+   &nBetaEl [&Type "Integer"] 21
+   &nTotalEl [&Type "Integer"] 42
+   &finalEn [&Type "Double"]      -4.6055996416004746e+02  "No Van der Waals correction"
+   &eExchange [&Type "Double"]      -4.1028488757880268e+01
+   &eCorr [&Type "Double"]      -1.4338356709248785e+00
+   &eXC [&Type "Double"]      -4.2462324428805147e+01
+   &eCNL [&Type "Double"]       0.0000000000000000e+00
+$End
+$SCF_Timings
+   &GeometryIndex 2
+   &TOTAL [&Type "Double"]       1.0224479999999998e+00
+   &PREP [&Type "Double"]       2.1697600000000000e-01
+   &FOCK [&Type "Double"]       7.5959300000000007e-01
+   &DENS [&Type "Double"]       4.0106999999999671e-02
+   &ETOT [&Type "Double"]       1.3369000000000020e-02
+   &TRAFO [&Type "Double"]       1.4361000000000068e-02
+   &DIIS [&Type "Double"]       2.7979999999999894e-02
+   &SOSCF [&Type "Double"]       4.7761000000000053e-02
+   &XC [&Type "Double"]       5.1520200000000005e-01
+   &FOCKSTART [&Type "Double"]       1.3277000000000094e-02
+   &INT_PREP [&Type "Double"]       1.0000000000287557e-06
+   &INT_BF [&Type "Double"]       7.8503000000000489e-02
+   &INT_DENS [&Type "Double"]       3.5021999999997833e-02
+   &INT_DENSIO [&Type "Double"]       5.1246073199999989e+02
+   &INT_FUNC [&Type "Double"]       1.7896000000000023e-02
+   &INT_POT [&Type "Double"]       5.2126999999999479e-02
+   &INT_POTIO [&Type "Double"]       6.6929999999996159e-03
+   &INT_SUM [&Type "Double"]       2.5599999999992296e-04
+   &SPLITRIJ [&Type "Double"]       9.4743999999999856e-02
+$End
+$VdW_Correction
+   &GeometryIndex 2
+   &vdW [&Type "Double"]      -9.4322339335320658e-03
+$End
+$Single_Point_Data
+   &GeometryIndex 2
+   &FinalEnergy [&Type "Double"]      -4.6056939639398098e+02  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 2
+   &NAtoms [&Type "Integer"] 13
+   &gradNorm [&Type "Double"]       8.6246200011515853e-03
+   &grad [&Type "ArrayOfDoubles", &Dim (39,1)] 
+                                                         0
+
+0                                      6.4058113824750689e-03
+1                                      3.4058762306794174e-03
+2                                     -1.6412447640794332e-04
+3                                     -2.3558699448501686e-03
+4                                     -8.9073449817936811e-04
+5                                      5.8961113210897467e-04
+6                                      7.4078927040677911e-05
+7                                     -5.6272571029069576e-04
+8                                     -6.5642124228493313e-04
+9                                      5.4128328077604232e-04
+10                                    -2.3421565433600161e-04
+11                                    -1.5283826007584547e-04
+12                                     1.3300983777644529e-04
+13                                    -1.5324504116959853e-04
+14                                    -6.1384947044955092e-04
+15                                    -2.1665060923953278e-03
+16                                    -8.8893819544784468e-04
+17                                    -5.1389344955726519e-04
+18                                    -3.4734476989059216e-05
+19                                     4.9692233519829448e-05
+20                                     6.6169447058245863e-04
+21                                     3.5197659490384883e-04
+22                                    -3.0128053004648198e-04
+23                                     3.1768848721412478e-04
+24                                    -8.0859153463666707e-05
+25                                    -3.6616495242747325e-04
+26                                     7.8841978367217755e-04
+27                                    -1.4098531430827446e-03
+28                                    -1.5434631832243451e-03
+29                                     2.5875721094443448e-04
+30                                    -3.1798034611586751e-04
+31                                     3.9873262721324743e-04
+32                                    -4.2048677314793318e-04
+33                                    -4.3831428720423498e-04
+34                                     5.3054799993301305e-04
+35                                     1.3731058015547718e-04
+36                                    -7.0204258299857980e-04
+37                                     5.5591867819541961e-04
+38                                    -2.3186799261759662e-04
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] 0
+   &Irrep [&Type "Integer"] 0
+$End
+$Geometry
+   &GeometryIndex 3
+   &NAtoms [&Type "Integer"] 13
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(13,4), &Units "Bohr"] 
+              P      3.392762012450    1.083414038962    0.006348837328
+              C      3.654561969305    3.756077883261    2.280987263482
+              H      5.492895182765    4.764005779419    2.129767074751
+              H      2.104911510015    5.123829185143    1.933727888050
+              H      3.439298303336    3.028947246257    4.234877310747
+              C      4.291664503418    2.772022325053   -2.946795796129
+              H      4.521421578592    1.380310186856   -4.497197233018
+              H      2.755124768939    4.088266917591   -3.493684648577
+              H      6.078095298904    3.860432366403   -2.742056841619
+              C      6.447946394878   -0.524763642214    0.682512352730
+              H      6.358891776054   -1.413871171780    2.578398628246
+              H      6.754281131179   -2.049168327610   -0.723009999130
+              H      8.084287765971    0.792907797813    0.624589940972
+$End
+$SCF_Energy
+   &GeometryIndex 3
+   &Method [&Type "String"] "SCF"
+   &totalEnergy [&Type "ArrayOfDoubles", &Dim (1,1)] "Total energy of each state"
+                                                         0
+
+0                                     -4.6056007370455228e+02
+   &Mult [&Type "ArrayOfIntegers", &Dim (1,1)] "Multiplicity of each state"
+                                                         0
+
+0                                                        1
+$End
+$DFT_Energy
+   &GeometryIndex 3
+   &nAlphaEl [&Type "Integer"] 21
+   &nBetaEl [&Type "Integer"] 21
+   &nTotalEl [&Type "Integer"] 42
+   &finalEn [&Type "Double"]      -4.6056007370455228e+02  "No Van der Waals correction"
+   &eExchange [&Type "Double"]      -4.1022219095517336e+01
+   &eCorr [&Type "Double"]      -1.4333949017799450e+00
+   &eXC [&Type "Double"]      -4.2455613997297284e+01
+   &eCNL [&Type "Double"]       0.0000000000000000e+00
+$End
+$SCF_Timings
+   &GeometryIndex 3
+   &TOTAL [&Type "Double"]       1.0035250000000000e+00
+   &PREP [&Type "Double"]       2.2731699999999999e-01
+   &FOCK [&Type "Double"]       7.3865100000000006e-01
+   &DENS [&Type "Double"]       3.7429000000000157e-02
+   &ETOT [&Type "Double"]       1.3369000000000075e-02
+   &POP [&Type "Double"]       1.0000000001397780e-06
+   &TRAFO [&Type "Double"]       6.2830000000000386e-03
+   &DIIS [&Type "Double"]       6.8860000000000032e-03
+   &SOSCF [&Type "Double"]       6.6359999999999919e-02
+   &XC [&Type "Double"]       4.9269999999999992e-01
+   &FOCKSTART [&Type "Double"]       1.3140000000000124e-02
+   &INT_PREP [&Type "Double"]       1.0000000000287557e-06
+   &INT_BF [&Type "Double"]       8.0715999999999899e-02
+   &INT_DENS [&Type "Double"]       2.7180000000001314e-02
+   &INT_DENSIO [&Type "Double"]       4.8557692599999996e+02
+   &INT_FUNC [&Type "Double"]       1.6116999999999049e-02
+   &INT_POT [&Type "Double"]       4.2107000000000949e-02
+   &INT_POTIO [&Type "Double"]       6.2929999999994934e-03
+   &INT_SUM [&Type "Double"]       2.6500000000029278e-04
+   &SPLITRIJ [&Type "Double"]       9.7803000000000112e-02
+$End
+$VdW_Correction
+   &GeometryIndex 3
+   &vdW [&Type "Double"]      -9.4394317335493652e-03
+$End
+$Single_Point_Data
+   &GeometryIndex 3
+   &FinalEnergy [&Type "Double"]      -4.6056951313628582e+02  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 3
+   &NAtoms [&Type "Integer"] 13
+   &gradNorm [&Type "Double"]       3.2550439524285683e-03
+   &grad [&Type "ArrayOfDoubles", &Dim (39,1)] 
+                                                         0
+
+0                                      2.0783055187932570e-03
+1                                      9.6754278217339555e-04
+2                                     -8.3869552345178092e-05
+3                                     -7.8260084876641701e-04
+4                                     -8.2544321671588561e-04
+5                                     -2.9383411670079473e-04
+6                                      5.2428726029654573e-04
+7                                      1.0871042947064777e-04
+8                                     -2.5339310626021160e-04
+9                                     -9.3105522853662584e-05
+10                                     1.8253822582662237e-04
+11                                    -2.5036385839125627e-04
+12                                     2.4963717967145288e-05
+13                                    -3.5534719130427114e-04
+14                                     1.2037444350749802e-04
+15                                    -8.3734893688153862e-04
+16                                    -5.0779201839590434e-04
+17                                     5.4548303652117262e-04
+18                                     5.1228291765766988e-05
+19                                    -4.0741861259439773e-04
+20                                     3.4671527314974991e-05
+21                                    -2.2310282942634459e-04
+22                                     1.5319461267997657e-04
+23                                     1.2380986717215950e-04
+24                                     4.7164319775666662e-04
+25                                     1.7149910322919752e-04
+26                                     2.7202332599315097e-04
+27                                    -9.3339424035917596e-04
+28                                     2.8933926974206354e-05
+29                                    -3.7313018720982569e-05
+30                                    -2.7783353301030230e-04
+31                                     5.2148204201953662e-05
+32                                     2.7057962312231716e-04
+33                                    -2.2919062517515561e-04
+34                                    -6.8990288869662445e-05
+35                                    -3.4450540372086441e-04
+36                                     2.2614855627227387e-04
+37                                     5.0042404895268866e-04
+38                                    -1.0366276808327656e-04
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] 0
+   &Irrep [&Type "Integer"] 0
+$End
+$Geometry
+   &GeometryIndex 4
+   &NAtoms [&Type "Integer"] 13
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(13,4), &Units "Bohr"] 
+              P      3.383961390664    1.078913818623    0.006507551987
+              C      3.654607236685    3.757387223570    2.280666612614
+              H      5.489128280098    4.768808405782    2.124263766488
+              H      2.101223197154    5.122488501366    1.940377864572
+              H      3.446727164197    3.034293454845    4.236739468341
+              C      4.292355305367    2.771993043810   -2.947368272642
+              H      4.522699542386    1.384359487548   -4.501104525312
+              H      2.758363965319    4.090011964568   -3.496804125150
+              H      6.077895418238    3.859320070416   -2.741626767219
+              C      6.446878646902   -0.526609971814    0.683048463828
+              H      6.361107052002   -1.419223486537    2.577323393436
+              H      6.759120521930   -2.050128472409   -0.721917394862
+              H      8.082074474864    0.790796545385    0.628358741749
+$End
+$SCF_Energy
+   &GeometryIndex 4
+   &Method [&Type "String"] "SCF"
+   &totalEnergy [&Type "ArrayOfDoubles", &Dim (1,1)] "Total energy of each state"
+                                                         0
+
+0                                     -4.6056009813928745e+02
+   &Mult [&Type "ArrayOfIntegers", &Dim (1,1)] "Multiplicity of each state"
+                                                         0
+
+0                                                        1
+$End
+$DFT_Energy
+   &GeometryIndex 4
+   &nAlphaEl [&Type "Integer"] 21
+   &nBetaEl [&Type "Integer"] 21
+   &nTotalEl [&Type "Integer"] 42
+   &finalEn [&Type "Double"]      -4.6056009813928745e+02  "No Van der Waals correction"
+   &eExchange [&Type "Double"]      -4.1020744637935792e+01
+   &eCorr [&Type "Double"]      -1.4331817045875681e+00
+   &eXC [&Type "Double"]      -4.2453926342523360e+01
+   &eCNL [&Type "Double"]       0.0000000000000000e+00
+$End
+$SCF_Timings
+   &GeometryIndex 4
+   &TOTAL [&Type "Double"]       7.8041700000000003e-01
+   &PREP [&Type "Double"]       2.1622500000000000e-01
+   &FOCK [&Type "Double"]       5.0375900000000007e-01
+   &DENS [&Type "Double"]       2.5356000000000045e-02
+   &ETOT [&Type "Double"]       8.9789999999999037e-03
+   &POP [&Type "Double"]       1.0000000000287557e-06
+   &TRAFO [&Type "Double"]       6.2720000000000553e-03
+   &DIIS [&Type "Double"]       6.9649999999999990e-03
+   &SOSCF [&Type "Double"]       1.0948700000000011e-01
+   &XC [&Type "Double"]       3.5046100000000013e-01
+   &FOCKSTART [&Type "Double"]       1.1558000000000179e-02
+   &INT_PREP [&Type "Double"]       2.0000000000575113e-06
+   &INT_BF [&Type "Double"]       4.8551999999999540e-02
+   &INT_DENS [&Type "Double"]       2.2757000000000749e-02
+   &INT_DENSIO [&Type "Double"]       2.8825241499999998e+02
+   &INT_FUNC [&Type "Double"]       1.2973000000000623e-02
+   &INT_POT [&Type "Double"]       3.1862999999999198e-02
+   &INT_POTIO [&Type "Double"]       6.0330000000005102e-03
+   &INT_SUM [&Type "Double"]       1.6700000000002824e-04
+   &SPLITRIJ [&Type "Double"]       6.9399999999999989e-02
+$End
+$VdW_Correction
+   &GeometryIndex 4
+   &vdW [&Type "Double"]      -9.4352833911270067e-03
+$End
+$Single_Point_Data
+   &GeometryIndex 4
+   &FinalEnergy [&Type "Double"]      -4.6056953342267855e+02  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 4
+   &NAtoms [&Type "Integer"] 13
+   &gradNorm [&Type "Double"]       8.7786110879466443e-04
+   &grad [&Type "ArrayOfDoubles", &Dim (39,1)] 
+                                                         0
+
+0                                      2.1268320625439645e-04
+1                                     -1.1569876716981304e-06
+2                                     -3.1689605654511170e-05
+3                                     -7.6430163645023420e-05
+4                                     -2.7537576699363821e-04
+5                                     -2.1296611365586308e-04
+6                                      1.6834346028855957e-04
+7                                      1.0018962261440833e-04
+8                                     -2.0892382442596989e-05
+9                                     -6.5541409101921029e-05
+10                                     1.2741668440884648e-04
+11                                    -1.0656460316397012e-04
+12                                     1.2710959527971650e-05
+13                                    -1.5600340034911672e-04
+14                                     1.0505215946328215e-04
+15                                    -1.1198103832065536e-04
+16                                    -7.6847103932013025e-05
+17                                     3.6321962744518405e-04
+18                                     4.0310963355684238e-05
+19                                    -2.0596246954540252e-04
+20                                    -2.9412885173450010e-05
+21                                    -1.2101272861857360e-04
+22                                     1.0372889558690072e-04
+23                                     2.7093715600788837e-05
+24                                     1.7203383878097245e-04
+25                                     9.3725922179611497e-05
+26                                    -1.1284568437126128e-05
+27                                    -2.0040180203974384e-04
+28                                     2.6906906452676895e-04
+29                                    -5.5615796615476589e-05
+30                                    -1.0876576385135227e-04
+31                                     1.8643128784069744e-06
+32                                     1.6541923802977594e-04
+33                                    -7.6526476097835911e-05
+34                                    -7.5509730653779421e-05
+35                                    -1.7805343077437007e-04
+36                                     1.5457695136401466e-04
+37                                     9.4860966741144111e-05
+38                                    -1.4305354555182176e-05
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] 0
+   &Irrep [&Type "Integer"] 0
+$End
+$Geometry
+   &GeometryIndex 5
+   &NAtoms [&Type "Integer"] 13
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(13,4), &Units "Bohr"] 
+              P      3.383144234769    1.078940804316    0.006550454870
+              C      3.654434392699    3.758799111664    2.281239445348
+              H      5.486608066027    4.772773773233    2.122113969300
+              H      2.098472707046    5.121231707005    1.944315936296
+              H      3.450617339177    3.036646819247    4.237691087265
+              C      4.292578779589    2.772192803013   -2.948812279255
+              H      4.522636983898    1.385943653608   -4.503265098247
+              H      2.759298628124    4.090291674736   -3.498686627220
+              H      6.077570357307    3.859251788750   -2.742998175819
+              C      6.446855640190   -0.528436716851    0.683734561232
+              H      6.361038468919   -1.423302914019    2.576527071137
+              H      6.761202988081   -2.050573938771   -0.721646630922
+              H      8.081683609980    0.788652019224    0.631701063848
+$End
+$SCF_Energy
+   &GeometryIndex 5
+   &Method [&Type "String"] "SCF"
+   &totalEnergy [&Type "ArrayOfDoubles", &Dim (1,1)] "Total energy of each state"
+                                                         0
+
+0                                     -4.6056010341906881e+02
+   &Mult [&Type "ArrayOfIntegers", &Dim (1,1)] "Multiplicity of each state"
+                                                         0
+
+0                                                        1
+$End
+$DFT_Energy
+   &GeometryIndex 5
+   &nAlphaEl [&Type "Integer"] 21
+   &nBetaEl [&Type "Integer"] 21
+   &nTotalEl [&Type "Integer"] 42
+   &finalEn [&Type "Double"]      -4.6056010341906881e+02  "No Van der Waals correction"
+   &eExchange [&Type "Double"]      -4.1020704333128691e+01
+   &eCorr [&Type "Double"]      -1.4331272020796542e+00
+   &eXC [&Type "Double"]      -4.2453831535208344e+01
+   &eCNL [&Type "Double"]       0.0000000000000000e+00
+$End
+$SCF_Timings
+   &GeometryIndex 5
+   &TOTAL [&Type "Double"]       7.9040500000000002e-01
+   &PREP [&Type "Double"]       1.7883299999999999e-01
+   &FOCK [&Type "Double"]       5.0247699999999984e-01
+   &DENS [&Type "Double"]       2.4810000000000110e-02
+   &ETOT [&Type "Double"]       8.9160000000000350e-03
+   &TRAFO [&Type "Double"]       6.1430000000000096e-03
+   &DIIS [&Type "Double"]       7.0189999999999975e-03
+   &SOSCF [&Type "Double"]       1.0723600000000000e-01
+   &XC [&Type "Double"]       3.4617000000000009e-01
+   &FOCKSTART [&Type "Double"]       1.1941000000000090e-02
+   &INT_BF [&Type "Double"]       5.2101999999999343e-02
+   &INT_DENS [&Type "Double"]       2.1167000000001435e-02
+   &INT_DENSIO [&Type "Double"]       2.6709180599999991e+02
+   &INT_FUNC [&Type "Double"]       1.4692000000001010e-02
+   &INT_POT [&Type "Double"]       2.8832999999999831e-02
+   &INT_POTIO [&Type "Double"]       5.2919999999990197e-03
+   &INT_SUM [&Type "Double"]       1.8699999999988171e-04
+   &SPLITRIJ [&Type "Double"]       7.3586999999999958e-02
+$End
+$VdW_Correction
+   &GeometryIndex 5
+   &vdW [&Type "Double"]      -9.4319592116710853e-03
+$End
+$Single_Point_Data
+   &GeometryIndex 5
+   &FinalEnergy [&Type "Double"]      -4.6056953537828048e+02  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$SCF_Nuc_Gradient
+   &GeometryIndex 5
+   &NAtoms [&Type "Integer"] 13
+   &gradNorm [&Type "Double"]       2.3782280787552475e-04
+   &grad [&Type "ArrayOfDoubles", &Dim (39,1)] 
+                                                         0
+
+0                                     -6.6344051040775095e-05
+1                                     -9.8538004788671342e-05
+2                                     -1.4856222323633293e-05
+3                                      3.6228623687066096e-06
+4                                     -3.6453723362205297e-05
+5                                     -3.7970459031022141e-05
+6                                     -5.5114738922188913e-07
+7                                      2.6876579305992138e-05
+8                                      2.1868664311376648e-05
+9                                      1.0724741255545708e-05
+10                                     4.2512390582545909e-05
+11                                    -1.9007311955272543e-05
+12                                     1.1492078604168202e-05
+13                                    -2.8522804294956335e-05
+14                                     1.5131488961373155e-05
+15                                     8.4606956978972435e-06
+16                                     3.9019601484301412e-05
+17                                     9.7541921034701340e-05
+18                                     1.6489596362417857e-05
+19                                    -4.5114989142617235e-05
+20                                     6.4846176839631421e-06
+21                                    -8.7579061812020342e-06
+22                                     2.1760793348568614e-05
+23                                    -2.9030207473912818e-06
+24                                     8.2893207614608831e-06
+25                                     1.3333968521252479e-05
+26                                    -5.1417383422615380e-05
+27                                     3.2932140072486978e-05
+28                                     1.0335264876303805e-04
+29                                    -2.0719674175970952e-05
+30                                    -2.6153572299570945e-05
+31                                     9.1307962341371520e-06
+32                                     2.8644339751790153e-05
+33                                    -2.3369666116389138e-05
+34                                    -1.0955290896193885e-05
+35                                    -3.0680611494101066e-05
+36                                     3.3164923350590699e-05
+37                                    -3.6401960830811228e-05
+38                                     7.8836511974079297e-06
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] 0
+   &Irrep [&Type "Integer"] 0
+$End
+$Geometry
+   &GeometryIndex 6
+   &NAtoms [&Type "Integer"] 13
+   &NCorelessECP [&Type "Integer"] 0
+   &NGhostAtoms [&Type "Integer"] 0
+   &CartesianCoordinates [&Type "Coordinates", &Dim(13,4), &Units "Bohr"] 
+              P      3.383252301876    1.079180969589    0.006568100835
+              C      3.654444224772    3.759228977622    2.281236633584
+              H      5.485835677612    4.774249721652    2.120655192792
+              H      2.097239982052    5.120402195831    1.945528372943
+              H      3.452415804646    3.037206401636    4.237825469543
+              C      4.292709060139    2.772122876194   -2.949174197729
+              H      4.522288302761    1.386295528599   -4.503930220066
+              H      2.759730072209    4.090556519142   -3.498772123382
+              H      6.077841023706    3.858775172083   -2.743031938625
+              C      6.446689567979   -0.528956697962    0.684027471746
+              H      6.360589299083   -1.424859027408    2.576216640304
+              H      6.761900351087   -2.050291953914   -0.721882981834
+              H      8.081206527884    0.788499902089    0.633198357720
+$End
+$SCF_Mulliken_Population_Analysis
+   &GeometryIndex 6
+   &NAtoms [&Type "Integer"] 13
+   &ATNO [&Type "ArrayOfIntegers", &Dim (13,1)] 
+                                                         0
+
+0                                                       15
+1                                                        6
+2                                                        1
+3                                                        1
+4                                                        1
+5                                                        6
+6                                                        1
+7                                                        1
+8                                                        1
+9                                                        6
+10                                                       1
+11                                                       1
+12                                                       1
+   &AtomicCharges [&Type "ArrayOfDoubles", &Dim (13,1)] 
+                                                         0
+
+0                                      7.5257434733000395e-02
+1                                     -1.9459262271705846e-01
+2                                      4.7030411845404130e-02
+3                                      6.1214694359353561e-02
+4                                      6.1244526137230970e-02
+5                                     -1.9459578560479329e-01
+6                                      6.1211070448765170e-02
+7                                      6.1250942030586009e-02
+8                                      4.7040084332313326e-02
+9                                     -1.9458158500641520e-01
+10                                     6.1219884728811902e-02
+11                                     6.1243344993920479e-02
+12                                     4.7057599718802301e-02
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] -1
+   &Irrep [&Type "Integer"] 0
+$End
+$SCF_Loewdin_Population_Analysis
+   &GeometryIndex 6
+   &NAtoms [&Type "Integer"] 13
+   &ATNO [&Type "ArrayOfIntegers", &Dim (13,1)] 
+                                                         0
+
+0                                                       15
+1                                                        6
+2                                                        1
+3                                                        1
+4                                                        1
+5                                                        6
+6                                                        1
+7                                                        1
+8                                                        1
+9                                                        6
+10                                                       1
+11                                                       1
+12                                                       1
+   &AtomicCharges [&Type "ArrayOfDoubles", &Dim (13,1)] 
+                                                         0
+
+0                                      4.2079786543307129e-01
+1                                     -2.2945764909921440e-01
+2                                      2.2704255020535746e-02
+3                                      3.3243125658958372e-02
+4                                      3.3235223277199077e-02
+5                                     -2.2946639896104948e-01
+6                                      3.3246853867542447e-02
+7                                      3.3241711868154389e-02
+8                                      2.2704252877368769e-02
+9                                     -2.2944062614338279e-01
+10                                     3.3248931506452251e-02
+11                                     3.3238817412932775e-02
+12                                     2.2703637281323186e-02
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] -1
+   &Irrep [&Type "Integer"] 0
+$End
+$SCF_Mayer_Population_Analysis
+   &GeometryIndex 6
+   &NAtoms [&Type "Integer"] 13 "Total number of atoms"
+   &NBondOrdersPrint [&Type "Integer"] 12 "The number of bond orders larger than threshold"
+   &bondThresh [&Type "Double"]       1.0000000000000001e-01  "The threshold for printing"
+   &components [&Type "ArrayOfIntegers", &Dim (12,4)] "The indices and atomic numbers of the bonding atoms"
+                                                         0                           1                           2                           3
+
+0                                                        0                          15                           1                           6
+1                                                        0                          15                           5                           6
+2                                                        0                          15                           9                           6
+3                                                        1                           6                           2                           1
+4                                                        1                           6                           3                           1
+5                                                        1                           6                           4                           1
+6                                                        5                           6                           6                           1
+7                                                        5                           6                           7                           1
+8                                                        5                           6                           8                           1
+9                                                        9                           6                          10                           1
+10                                                       9                           6                          11                           1
+11                                                       9                           6                          12                           1
+   &BondOrders [&Type "ArrayOfDoubles", &Dim (12,1)] "The bond orders"
+                                                         0
+
+0                                      9.8984411229345826e-01
+1                                      9.8986052669683899e-01
+2                                      9.8986128819463670e-01
+3                                      9.5022848033948093e-01
+4                                      9.6477251958463484e-01
+5                                      9.6477843667118601e-01
+6                                      9.6475856076944644e-01
+7                                      9.6477409424718918e-01
+8                                      9.5022145335350672e-01
+9                                      9.6475932195284997e-01
+10                                     9.6476964167337553e-01
+11                                     9.5022234338916878e-01
+   &ATNO [&Type "ArrayOfIntegers", &Dim (13,1)] "Atomic number of the elements"
+                                                         0
+
+0                                                       15
+1                                                        6
+2                                                        1
+3                                                        1
+4                                                        1
+5                                                        6
+6                                                        1
+7                                                        1
+8                                                        1
+9                                                        6
+10                                                       1
+11                                                       1
+12                                                       1
+   &NA [&Type "ArrayOfDoubles", &Dim (13,1)] "Mulliken gross atomic population"
+                                                         0
+
+0                                      1.4924742565267003e+01
+1                                      6.1945926227170576e+00
+2                                      9.5296958815459654e-01
+3                                      9.3878530564064677e-01
+4                                      9.3875547386276903e-01
+5                                      6.1945957856047942e+00
+6                                      9.3878892955123483e-01
+7                                      9.3874905796941399e-01
+8                                      9.5295991566768612e-01
+9                                      6.1945815850064134e+00
+10                                     9.3878011527118799e-01
+11                                     9.3875665500607963e-01
+12                                     9.5294240028119770e-01
+   &ZA [&Type "ArrayOfDoubles", &Dim (13,1)] "Total nuclear charge"
+                                                         0
+
+0                                      1.5000000000000000e+01
+1                                      6.0000000000000000e+00
+2                                      1.0000000000000000e+00
+3                                      1.0000000000000000e+00
+4                                      1.0000000000000000e+00
+5                                      6.0000000000000000e+00
+6                                      1.0000000000000000e+00
+7                                      1.0000000000000000e+00
+8                                      1.0000000000000000e+00
+9                                      6.0000000000000000e+00
+10                                     1.0000000000000000e+00
+11                                     1.0000000000000000e+00
+12                                     1.0000000000000000e+00
+   &QA [&Type "ArrayOfDoubles", &Dim (13,1)] "Mulliken gross atomic charge"
+                                                         0
+
+0                                      7.5257434732996842e-02
+1                                     -1.9459262271705757e-01
+2                                      4.7030411845403464e-02
+3                                      6.1214694359353228e-02
+4                                      6.1244526137230970e-02
+5                                     -1.9459578560479418e-01
+6                                      6.1211070448765170e-02
+7                                      6.1250942030586009e-02
+8                                      4.7040084332313881e-02
+9                                     -1.9458158500641343e-01
+10                                     6.1219884728812013e-02
+11                                     6.1243344993920368e-02
+12                                     4.7057599718802301e-02
+   &VA [&Type "ArrayOfDoubles", &Dim (13,1)] "Mayer's total valence"
+                                                         0
+
+0                                      3.1048570251661403e+00
+1                                      3.8846572128673356e+00
+2                                      9.9034549697407381e-01
+3                                      9.8326789662971448e-01
+4                                      9.8324711751119886e-01
+5                                      3.8846552171936422e+00
+6                                      9.8325776251975483e-01
+7                                      9.8325098504933739e-01
+8                                      9.9034520520101088e-01
+9                                      3.8846580727681772e+00
+10                                     9.8326235960920894e-01
+11                                     9.8324590686746594e-01
+12                                     9.9035177089996429e-01
+   &BVA [&Type "ArrayOfDoubles", &Dim (13,1)] "Mayer's bonded valence"
+                                                         0
+
+0                                      3.1048570251661438e+00
+1                                      3.8846572128673618e+00
+2                                      9.9034549697407825e-01
+3                                      9.8326789662972092e-01
+4                                      9.8324711751120319e-01
+5                                      3.8846552171936564e+00
+6                                      9.8325776251976660e-01
+7                                      9.8325098504934194e-01
+8                                      9.9034520520101876e-01
+9                                      3.8846580727682136e+00
+10                                     9.8326235960921460e-01
+11                                     9.8324590686747215e-01
+12                                     9.9035177089997461e-01
+   &FA [&Type "ArrayOfDoubles", &Dim (13,1)] "Mayer's free valence"
+                                                         0
+
+0                                      0.0000000000000000e+00
+1                                      0.0000000000000000e+00
+2                                      0.0000000000000000e+00
+3                                      0.0000000000000000e+00
+4                                      0.0000000000000000e+00
+5                                      0.0000000000000000e+00
+6                                      0.0000000000000000e+00
+7                                      0.0000000000000000e+00
+8                                      0.0000000000000000e+00
+9                                      0.0000000000000000e+00
+10                                     0.0000000000000000e+00
+11                                     0.0000000000000000e+00
+12                                     0.0000000000000000e+00
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] -1
+   &Irrep [&Type "Integer"] 0
+$End
+$SCF_Energy
+   &GeometryIndex 6
+   &Method [&Type "String"] "SCF"
+   &totalEnergy [&Type "ArrayOfDoubles", &Dim (1,1)] "Total energy of each state"
+                                                         0
+
+0                                     -4.6056010413779234e+02
+   &Mult [&Type "ArrayOfIntegers", &Dim (1,1)] "Multiplicity of each state"
+                                                         0
+
+0                                                        1
+$End
+$DFT_Energy
+   &GeometryIndex 6
+   &nAlphaEl [&Type "Integer"] 21
+   &nBetaEl [&Type "Integer"] 21
+   &nTotalEl [&Type "Integer"] 42
+   &finalEn [&Type "Double"]      -4.6056010413779234e+02  "No Van der Waals correction"
+   &eExchange [&Type "Double"]      -4.1020745013202628e+01
+   &eCorr [&Type "Double"]      -1.4331230705473252e+00
+   &eXC [&Type "Double"]      -4.2453868083749953e+01
+   &eCNL [&Type "Double"]       0.0000000000000000e+00
+$End
+$SCF_Timings
+   &GeometryIndex 6
+   &TOTAL [&Type "Double"]       5.4644899999999996e-01
+   &PREP [&Type "Double"]       2.4711200000000000e-01
+   &FOCK [&Type "Double"]       3.4071899999999988e-01
+   &DENS [&Type "Double"]       1.6408000000000089e-02
+   &ETOT [&Type "Double"]       6.0929999999999596e-03
+   &POP [&Type "Double"]       1.8618000000000023e-02
+   &TRAFO [&Type "Double"]       6.1620000000000008e-03
+   &DIIS [&Type "Double"]       6.8519999999999692e-03
+   &SOSCF [&Type "Double"]       4.7192999999999985e-02
+   &XC [&Type "Double"]       2.4998800000000010e-01
+   &FOCKSTART [&Type "Double"]       1.0372999999999966e-02
+   &INT_PREP [&Type "Double"]       1.0000000000287557e-06
+   &INT_BF [&Type "Double"]       3.1114000000001807e-02
+   &INT_DENS [&Type "Double"]       1.5055999999999348e-02
+   &INT_DENSIO [&Type "Double"]       1.7986453499999999e+02
+   &INT_FUNC [&Type "Double"]       9.1280000000001360e-03
+   &INT_POT [&Type "Double"]       2.3729999999998641e-02
+   &INT_POTIO [&Type "Double"]       2.5229999999996089e-03
+   &INT_SUM [&Type "Double"]       1.4700000000000824e-04
+   &SPLITRIJ [&Type "Double"]       5.1667000000000018e-02
+$End
+$VdW_Correction
+   &GeometryIndex 6
+   &vdW [&Type "Double"]      -9.4314113852531026e-03
+$End
+$Single_Point_Data
+   &GeometryIndex 6
+   &FinalEnergy [&Type "Double"]      -4.6056953554917760e+02  "Final single point energy"
+   &Converged [&Type "Boolean"] true
+$End
+$SCF_Dipole_Moment
+   &GeometryIndex 6
+   &dipoleMagnitude [&Type "Double", &Units "a.u."]       4.5276263431547409e-01
+   &dipoleElecContrib [&Type "ArrayOfDoubles", &Dim (3,1)] "Electronic contribution"
+                                                         0
+
+0                                     -3.6628907547087204e+00
+1                                     -2.3857542459320813e+00
+2                                      3.2528971223310193e-03
+   &dipoleNucContrib [&Type "ArrayOfDoubles", &Dim (3,1)] "Nuclear contribution"
+                                                         0
+
+0                                      4.0422942739634617e+00
+1                                      2.6328308262356073e+00
+2                                     -3.6217804644863572e-03
+   &dipoleTotal [&Type "ArrayOfDoubles", &Dim (3,1)] "Total"
+                                                         0
+
+0                                      3.7940351925474136e-01
+1                                      2.4707658030352597e-01
+2                                     -3.6888334215533789e-04
+   &doAtomicDipole [&Type "Boolean"] false
+   &Method [&Type "String"] "SCF"
+   &Level [&Type "String"] "Relaxed density"
+   &Mult [&Type "Integer"] 1
+   &State [&Type "Integer"] -1
+   &Irrep [&Type "Integer"] 0
+$End
+$THERMOCHEMISTRY_Energies
+   &GeometryIndex 6
+   &temperature [&Type "Double"]       2.9814999999999998e+02
+   &pressure [&Type "Double"]       1.0000000000000000e+00
+   &totalMass [&Type "Double"]       7.6078999999999994e+01
+   &spinDegeneracy [&Type "Integer"] 1
+   &elEnergy [&Type "Double"]      -4.6056953554917760e+02
+   &transEnergy [&Type "Double"]       1.4162714244859817e-03
+   &rotEnergy [&Type "Double"]       1.4162714244859817e-03
+   &vibEnergy [&Type "Double"]       3.9879213553204070e-03
+   &numOfFreqs [&Type "Integer"] 39
+   &freqScalingFactor [&Type "Double"]       1.0000000000000000e+00
+   &FREQ [&Type "ArrayOfDoubles", &Units "cm^-1", &Dim (39,1)] 
+                                                         0
+
+0                                      0.0000000000000000e+00
+1                                      0.0000000000000000e+00
+2                                      0.0000000000000000e+00
+3                                      0.0000000000000000e+00
+4                                      0.0000000000000000e+00
+5                                      0.0000000000000000e+00
+6                                      1.8347194359405489e+02
+7                                      2.0343826164413440e+02
+8                                      2.0352283412511215e+02
+9                                      2.4435084918049660e+02
+10                                     2.4439224126986758e+02
+11                                     2.8698962207903077e+02
+12                                     6.3427324083773169e+02
+13                                     6.8682440523099331e+02
+14                                     6.8687274268263457e+02
+15                                     7.5167925102297318e+02
+16                                     8.0263331226839887e+02
+17                                     8.0264503957885154e+02
+18                                     9.1618617732954590e+02
+19                                     9.1621724574696771e+02
+20                                     9.3390687060345408e+02
+21                                     1.2371938372166203e+03
+22                                     1.2372281350509131e+03
+23                                     1.2628291187658563e+03
+24                                     1.3781090303998026e+03
+25                                     1.3842343008018770e+03
+26                                     1.3842528515092233e+03
+27                                     1.3941815976830108e+03
+28                                     1.3942213160228146e+03
+29                                     1.4043182074862680e+03
+30                                     2.9545483125183446e+03
+31                                     2.9568538174817199e+03
+32                                     2.9568686405103895e+03
+33                                     3.0572444776804246e+03
+34                                     3.0584741471558464e+03
+35                                     3.0585364847943970e+03
+36                                     3.0753494995646806e+03
+37                                     3.0753947343421510e+03
+38                                     3.0756966844997251e+03
+   &zpe [&Type "Double"]       1.0899423545725902e-01
+   &innerEnergyU [&Type "Double"]      -4.6045372084951606e+02
+   &enthalpyH [&Type "Double"]      -4.6045277664047381e+02
+   &qEl [&Type "Double"]       0.0000000000000000e+00
+   &qRot [&Type "Double"]       1.2077110893170385e-02
+   &qVib [&Type "Double"]       6.5789040955893619e-03
+   &qTrans [&Type "Double"]       1.8484036469426375e-02
+   &entropyS [&Type "Double"]       3.7140051458186121e-02
+   &freeEnergyG [&Type "Double"]      -4.6048991669193202e+02
+   &isLinear [&Type "Boolean"] false
+$End
+$Hessian
+   &GeometryIndex 6
+   &HESSIAN [&Type "ArrayOfDoubles", &Dim (39,39)] "The Hessian"
+                                                         0                           1                           2                           3                           4                           5                           6                           7
+
+0                                      2.3764969931947810e-01        -6.6859569249791747e-03         1.0978445862559684e-05        -4.0198959069322790e-02        -2.0969632018123449e-04        -1.1616154710611150e-03        -1.3202569821875640e-03        -1.4767189927214370e-02
+1                                     -6.6859569249791747e-03         2.4351121377935717e-01         3.7739824207901106e-06        -2.7699974287775472e-02        -9.9056885112999052e-02        -3.5590559288488019e-02        -9.0547376357841963e-04        -1.4228784105114040e-02
+2                                      1.0978445862559684e-05         3.7739824207901106e-06         2.4791104167939468e-01        -2.6133123921868926e-02        -5.1883524079964514e-02        -7.3502281205613709e-02        -8.2815295780795661e-05        -4.1326150922828958e-03
+3                                     -4.0198959069322790e-02        -2.7699974287775472e-02        -2.6133123921868926e-02         5.1595663461944630e-01        -9.1562830140943796e-03        -7.3147115685816668e-03        -2.4025150513460442e-01        -1.1275464967434189e-01
+4                                     -2.0969632018123449e-04        -9.9056885112999052e-02        -5.1883524079964514e-02        -9.1562830140943796e-03         4.1876248912096786e-01        -8.4515180940399726e-02        -1.0553310537169477e-01        -9.6370898342515054e-02
+5                                     -1.1616154710611150e-03        -3.5590559288488019e-02        -7.3502281205613709e-02        -7.3147115685816668e-03        -8.4515180940399726e-02         4.4522792121034838e-01         2.1627514295381380e-02         1.6804605394656665e-02
+6                                     -1.3202569821875640e-03        -9.0547376357841963e-04        -8.2815295780795661e-05        -2.4025150513460442e-01        -1.0553310537169477e-01         2.1627514295381380e-02         2.5485687145791575e-01         1.1587918289954764e-01
+7                                     -1.4767189927214370e-02        -1.4228784105114040e-02        -4.1326150922828958e-03        -1.1275464967434189e-01        -9.6370898342515054e-02         1.6804605394656665e-02         1.1587918289954764e-01         1.0162584093234379e-01
+8                                     -1.2676091143660664e-02        -1.2325377339439844e-02        -3.7717039270461850e-03         1.5060124020477449e-02         1.2533465320711323e-02        -3.9025371874641362e-02        -2.1841819039866352e-02        -1.2362931670466131e-02
+9                                      1.2340159826630314e-03        -2.1255444766249375e-03         1.0181239414819247e-03        -1.8895036488315078e-01         1.2744024177715105e-01        -3.3803155827571665e-02        -1.5651386737964741e-02         1.7093723366543346e-02
+10                                     1.1519471268115049e-02        -8.9233575162210015e-03         5.0731585218247305e-03         1.3250373649600758e-01        -1.5139922755045487e-01         3.2550250877110810e-02        -1.1497967548640846e-02         9.5852859418869771e-03
+11                                     1.1255618286222466e-02        -8.4772866103066773e-03         2.2318015817926135e-03        -2.9130200692059533e-02         2.8140137380057838e-02        -4.2869043429601732e-02         2.3949866163199621e-03        -2.1781115773915321e-03
+12                                    -1.4122732971255597e-03         1.5599888625181741e-03        -1.1057393947720320e-03        -4.2578768285805445e-02        -1.0322423396795762e-02         2.3854177640557861e-02        -1.2623577324003027e-03        -7.5906371630366995e-03
+13                                     1.6429646300513139e-03         6.8408699435462007e-03        -1.5257055998684110e-02        -9.2229149807191123e-03        -6.7658323000060111e-02         8.4811570355098884e-02         5.2796208052736764e-04        -4.9371237755562241e-03
+14                                     1.1331863063633848e-03         6.4224676202989384e-03        -1.0886754843257834e-02         2.4775130452028393e-02         9.2858828658954090e-02        -2.7298098380193891e-01        -1.3213113587835987e-03        -8.2349039125333492e-04
+15                                    -5.0372656691272458e-02        -2.2490626449939703e-02         4.5497298390769006e-02        -5.5937274750813594e-04        -1.4585980924844985e-03        -1.1865308718711949e-03         1.1240883853312824e-03         1.0389488912225355e-03
+16                                    -1.0416775190083383e-02        -6.7088716249186650e-02         4.9561965817627465e-02         3.0712511760690735e-03         7.8186016365814487e-03        -1.8400309603996825e-02         1.0879059276919477e-03         1.3722096844462628e-03
+17                                     1.3068725797020118e-02         2.8439612278431028e-02        -9.5355611995128944e-02         5.8817662977467110e-03         7.7285965646804889e-03        -1.9675805700723432e-02         2.0213591780193557e-04         2.0442590522152838e-03
+18                                    -1.8594799857093486e-03         4.5696293412101664e-03         2.4259915753329316e-03        -3.1975338189532644e-04        -1.1704909390949881e-03         1.0195452806686038e-03         1.9244896066713353e-04         1.4360786184057077e-04
+19                                    -1.2103967564900415e-03         7.6264316949916332e-03         8.1160833634668257e-03        -6.8528155543295987e-04        -1.4448040862065034e-03         3.1941835722024393e-03         1.7906596041842790e-04        -1.3675617798622692e-04
+20                                     1.2880514026745431e-03        -1.2868672755882901e-02        -1.1241205669731302e-02         1.5505219493630006e-03         3.4345495189237766e-03        -4.7086452097951908e-03         8.0273700851548301e-05         5.3940402529482814e-04
+21                                     4.4142430964147390e-03        -4.5536773497975840e-03         1.0383432484373459e-03         8.6381500186863457e-05        -4.1642598126087442e-05        -3.2140097435051662e-04        -9.7503078965823116e-05         7.5054943021180421e-05
+22                                     7.2523268213164523e-03        -6.1255708930030702e-03        -8.8610709025193843e-05        -9.6389909664477318e-05         4.7072733111456133e-04        -5.0941817262264142e-04        -4.1289174412486966e-05         4.1233590596627488e-05
+23                                    -1.4023037704730979e-02         1.0331864863886875e-02        -3.7412994785279720e-03        -4.7797882426730989e-04        -5.7336319182308272e-04         1.3329944307236392e-03        -3.7257803193291566e-05         6.8994524570413322e-06
+24                                    -5.1885582390609839e-03        -3.8818762086685614e-03         1.4707670052608000e-03         9.6916947851288576e-04         7.7982083564517683e-04        -8.8044395473968907e-04        -7.0453779174329059e-05         5.2692055082032008e-04
+25                                    -9.9570051943313614e-03        -7.7837748851195656e-03         3.2862659683682224e-03         1.8840123027315176e-03         9.1679855804735022e-04        -1.2256708818129038e-03        -9.3334652217023917e-05         7.8857658399420784e-04
+26                                     1.7812348473975441e-02         1.3944944689586129e-02        -6.3373261774321704e-03         7.0527133116233425e-04         8.2523318391340998e-04         2.5628046132631331e-03        -1.1102258299963970e-03        -1.0240437338860683e-03
+27                                    -1.2145473118307676e-01         5.1147462507067122e-02        -1.9377040870915411e-02        -2.4801260826470507e-03        -6.7035920423092962e-04         7.6228513196378855e-05         2.1355991042252076e-03        -1.1823116462538104e-03
+28                                     1.1603979505112470e-02        -4.6697874942721325e-02         2.3300582129894267e-03         1.9089480772092399e-02        -1.3429857195644226e-02         1.6896628265206347e-03         1.4920831257616818e-03         1.7800549725998233e-03
+29                                    -1.1895567706712250e-02         7.1547471204306250e-03        -4.4630529245469494e-02         1.5062740244737506e-02        -1.0041920671402785e-02         3.4891845311180647e-03         8.8846439119237997e-05         1.0907053943956867e-03
+30                                     2.3338570250602689e-03         6.4319161289209392e-03        -1.7336348769858231e-02         1.0946596240159008e-03        -7.4123383951783719e-04         1.8693223043216728e-04        -8.4296757061718308e-05         9.6580448615745491e-05
+31                                    -1.4005241149213504e-03        -4.8528000931880493e-03         8.1182863862336689e-03        -9.0116526334467137e-04         4.1531027025623027e-04        -4.9082433992842737e-05         7.8287153145390267e-06        -9.8770857776254951e-05
+32                                     1.3250609729422297e-03         2.2638355789176938e-05        -2.9519256502063065e-03         1.4971557559087132e-04        -1.1252005887467820e-04         3.8897098226928044e-04        -2.6652277966311699e-06         2.2000933627580946e-05
+33                                    -1.2691311640203452e-03         1.1933438932818591e-02         1.3921566420507660e-02        -5.2529997127742671e-03         2.5334237271484282e-03        -1.6672528453573966e-03         4.3589163349018467e-05        -6.2101115296561585e-05
+34                                     1.3611333764991518e-06        -6.8632521979609864e-03        -5.9588518506165974e-03         3.0541776992784103e-03        -1.2662528931353684e-03         8.7362293468605263e-04         1.0066111760397966e-04         6.5132642543088391e-04
+35                                    -9.9442070394291024e-04         4.5329127622965211e-03         2.6699226292143134e-03        -1.2667360222822122e-03         1.2371226559103774e-03         4.9018661615389276e-05        -2.8817026143671855e-05        -2.6264151814747207e-05
+36                                    -2.2555768811840335e-02        -7.3005356254215179e-03        -1.3543936550080582e-03         2.4850040755461465e-03        -1.4454482978203649e-03        -4.2518231199747286e-04         3.8516313087049066e-04         1.5015109863184722e-03
+37                                     1.2628670384479509e-02         3.6425005776187253e-03         8.3073203618700396e-04         9.0979497329018739e-04         2.2423212640477006e-03         3.6979000000013319e-04        -1.2021597381085608e-03        -7.2194872350786476e-05
+38                                    -5.1368440744015984e-03        -1.5907322375674740e-03        -3.9412769798770255e-04         1.1333770232477085e-03         3.6511102035080388e-04        -2.8876320702356695e-04         3.1026977756676809e-05         3.8933818390262461e-05
+                                                         8                           9                          10                          11                          12                          13                          14                          15
+
+0                                     -1.2676091143660664e-02         1.2340159826630314e-03         1.1519471268115049e-02         1.1255618286222466e-02        -1.4122732971255597e-03         1.6429646300513139e-03         1.1331863063633848e-03        -5.0372656691272458e-02
+1                                     -1.2325377339439844e-02        -2.1255444766249375e-03        -8.9233575162210015e-03        -8.4772866103066773e-03         1.5599888625181741e-03         6.8408699435462007e-03         6.4224676202989384e-03        -2.2490626449939703e-02
+2                                     -3.7717039270461850e-03         1.0181239414819247e-03         5.0731585218247305e-03         2.2318015817926135e-03        -1.1057393947720320e-03        -1.5257055998684110e-02        -1.0886754843257834e-02         4.5497298390769006e-02
+3                                      1.5060124020477449e-02        -1.8895036488315078e-01         1.3250373649600758e-01        -2.9130200692059533e-02        -4.2578768285805445e-02        -9.2229149807191123e-03         2.4775130452028393e-02        -5.5937274750813594e-04
+4                                      1.2533465320711323e-02         1.2744024177715105e-01        -1.5139922755045487e-01         2.8140137380057838e-02        -1.0322423396795762e-02        -6.7658323000060111e-02         9.2858828658954090e-02        -1.4585980924844985e-03
+5                                     -3.9025371874641362e-02        -3.3803155827571665e-02         3.2550250877110810e-02        -4.2869043429601732e-02         2.3854177640557861e-02         8.4811570355098884e-02        -2.7298098380193891e-01        -1.1865308718711949e-03
+6                                     -2.1841819039866352e-02        -1.5651386737964741e-02        -1.1497967548640846e-02         2.3949866163199621e-03        -1.2623577324003027e-03         5.2796208052736764e-04        -1.3213113587835987e-03         1.1240883853312824e-03
+7                                     -1.2362931670466131e-02         1.7093723366543346e-02         9.5852859418869771e-03        -2.1781115773915321e-03        -7.5906371630366995e-03        -4.9371237755562241e-03        -8.2349039125333492e-04         1.0389488912225355e-03
+8                                      4.1508736957303873e-02        -4.2251481094977093e-03        -2.6989689984225212e-03        -8.6489759605829246e-04         2.3904570772286582e-02         1.1799860259875878e-02        -7.2552632524272315e-04        -1.5829410899725251e-03
+9                                     -4.2251481094977093e-03         2.0017743032294266e-01        -1.3844907310312132e-01         3.5961864003623209e-02         2.0170834587596924e-03        -3.4011884517319690e-03         1.3269710498026548e-03        -4.0635167514781038e-05
+10                                    -2.6989689984225212e-03        -1.3844907310312132e-01         1.5954429711336154e-01        -3.1491026701889330e-02         6.3537451693247340e-03        -6.3600075629334073e-03        -2.1424638683839939e-04        -1.1281163069031214e-04
+11                                    -8.6489759605829246e-04         3.5961864003623209e-02        -3.1491026701889330e-02         4.6741144344057337e-02        -2.0972082855846591e-02         1.7560280483151901e-02        -3.1761122101737578e-03         2.3153179265961057e-04
+12                                     2.3904570772286582e-02         2.0170834587596924e-03         6.3537451693247340e-03        -2.0972082855846591e-02         4.2490413461902334e-02         1.0312765762476195e-02        -2.5736583661001122e-02         1.1742404420399537e-05
+13                                     1.1799860259875878e-02        -3.4011884517319690e-03        -6.3600075629334073e-03         1.7560280483151901e-02         1.0312765762476195e-02         7.4807355804111450e-02        -9.5015433550031919e-02        -1.9255323787890661e-04
+14                                    -7.2552632524272315e-04         1.3269710498026548e-03        -2.1424638683839939e-04        -3.1761122101737578e-03        -2.5736583661001122e-02        -9.5015433550031919e-02         2.8916769606590020e-01        -5.3822838127007755e-04
+15                                    -1.5829410899725251e-03        -4.0635167514781038e-05        -1.1281163069031214e-04         2.3153179265961057e-04         1.1742404420399537e-05        -1.9255323787890661e-04        -5.3822838127007755e-04         5.0625851023285373e-01
+16                                    -1.3802429191149665e-04        -1.3640356476194403e-04         9.5658923478061757e-04         7.3422184723108636e-04        -3.9399722427761833e-04        -4.2001300285565268e-03        -3.9180291589360561e-03        -2.0832731832883783e-02
+17                                     1.9477503978456087e-03         6.9674537793677251e-05         6.6745393612676837e-04         9.8403256008919369e-04         1.1013481395065971e-04        -3.5961215234557990e-03        -2.2794715840426787e-03         3.5927176709288036e-02
+18                                     1.9846102036863870e-04         5.1853879125085913e-05        -2.5108271526674028e-04        -2.5986053576970355e-04         5.1293471593558777e-04         4.6123553270296339e-04         2.7426893020649677e-04        -4.3191796587784020e-02
+19                                     5.9182010777570748e-05        -1.5735191721400702e-04        -6.8353225124341641e-05         2.0843694983879897e-05         1.2050151924302164e-04         1.0780226595962573e-03         8.2144925967067312e-04         1.8590633970308773e-02
+20                                     4.8512978758011484e-04         9.5380764857111618e-05         9.9822696263020608e-05         2.1845776892408589e-04        -6.3104556791391013e-06        -1.5504492251365480e-03        -9.5644441429126002e-04         2.0935905247468013e-02
+21                                     4.2418199050114295e-05         1.0259654887364786e-04         6.9711231692208032e-05        -1.3740079657490172e-04         7.6380258452944617e-06        -1.9423082715086483e-04        -8.4348155748240408e-05        -1.8382054890127764e-01
+22                                     6.3509876209815320e-05         6.3787316031328756e-05         2.4250268830899955e-04         2.0022706517669768e-04        -1.3264892352983341e-04        -8.5098451432904761e-05        -2.0559942019617548e-05         1.2589750058282770e-01
+23                                    -1.3759227484555112e-04         2.6668949366988673e-04        -4.7729388828327587e-04        -4.9512664709720159e-04         2.7836685473984878e-04         6.0534434663704552e-05         2.7848564976758346e-04        -5.6568234897111283e-02
+24                                     1.0388204510010930e-03        -9.7459740023200098e-05        -5.0823305304016630e-07         5.2247931981775448e-05         2.8995985800274460e-04         1.0267678362901704e-04        -2.0352972137149036e-04        -2.2952037310672635e-01
+25                                     7.3873056007319610e-04         6.2518572911437163e-05        -3.4966988799204832e-06        -4.1125380664417668e-05         1.4068927546802946e-04        -2.4768046029565371e-04        -2.3313202808430532e-04        -1.1501379832779214e-01
+26                                    -9.2758134620361593e-05        -6.1699015780153571e-05        -1.2177248839467672e-04        -9.4339293140391985e-05        -3.2142869689121554e-04         2.4743643503257590e-04         4.9798898952886400e-04        -2.0204698880703999e-02
+27                                    -6.0088000760053070e-04         2.8434724061392452e-04        -1.0726447381398914e-03        -1.6237391149993710e-04        -6.6884616731143658e-05        -7.1624796760368786e-05         9.9807734345292408e-05         1.9317288566989910e-03
+28                                     1.6600899586326039e-03        -3.3216515723720995e-04        -3.5912475303709048e-03        -3.6920929830008900e-03        -2.4093087051096272e-04         1.1057221011844156e-03         6.9333642428205113e-04         1.1608121104224555e-02
+29                                     5.2816607692804992e-04        -3.2155157904204196e-04        -3.6856413866350234e-03        -3.1652312325602620e-03         8.7449555965921381e-05         6.4835467390278846e-04         8.4974257554240595e-04        -2.0741701227285324e-02
+30                                     1.0444712759140841e-04        -1.2662313489095081e-04        -3.3870944182953306e-04        -7.5975173636960974e-05         3.0666906508517117e-05         3.1164794199606581e-04         4.0320725137493328e-04        -5.3621270806720658e-03
+31                                     8.5927427949001505e-05         3.0471651803021076e-06         2.4074880059840251e-04        -1.4982795275415167e-04         2.8066809863249006e-04        -2.9147209063546710e-04        -4.4610198366949348e-04         3.0933351194579583e-03
+32                                    -1.1237031330283299e-05        -7.1243145399702175e-05         6.2584390040339513e-06         8.7626051776641288e-05        -3.5482328022229696e-05         2.0986721731345442e-04         1.1094266513573571e-04        -1.3163420756044128e-03
+33                                    -3.2461405932713541e-04         5.0718882464052058e-04         1.5396482195618641e-03         1.2799910745321778e-03        -3.6450663410256436e-05        -3.4589088122803776e-04        -1.8612619052885420e-04         1.0551583487632512e-03
+34                                     3.3840760294712028e-04         4.3159854071925241e-05        -4.4209003758446117e-04        -8.6096746212515967e-04        -1.3543767899516410e-05         6.7009518932871319e-05        -8.1005251731551715e-05        -8.4448045386886338e-04
+35                                    -1.5399463927294010e-04        -1.1300776428921095e-04         4.1919080532560292e-04         5.7092973569574670e-04        -1.5600320397485441e-04         9.4670150791487627e-05         1.7024952887211009e-04         3.5383161394881711e-04
+36                                     9.0277949347962591e-04         4.9195340592586480e-04        -2.6334064268820553e-04        -4.3891926405372969e-04        -3.7042359018700770e-06         6.8948237830732204e-05         5.7491704302878831e-05         2.4862820546878665e-03
+37                                     2.4677782912084674e-04        -1.0492571246949276e-04         2.1835634263233771e-04         2.3530809520338515e-04        -7.3975135356650363e-05        -1.1914465790089377e-04        -4.4570061163004202e-05         7.1549200786660914e-04
+38                                     3.1329858340004924e-04        -1.4232482554581952e-04        -1.2776532286437039e-04        -1.6924163370398370e-04         9.8994998965653994e-05        -1.3026922000353418e-05        -6.9812295799646321e-05        -8.0621090507987673e-04
+                                                        16                          17                          18                          19                          20                          21                          22                          23
+
+0                                     -1.0416775190083383e-02         1.3068725797020118e-02        -1.8594799857093486e-03        -1.2103967564900415e-03         1.2880514026745431e-03         4.4142430964147390e-03         7.2523268213164523e-03        -1.4023037704730979e-02
+1                                     -6.7088716249186650e-02         2.8439612278431028e-02         4.5696293412101664e-03         7.6264316949916332e-03        -1.2868672755882901e-02        -4.5536773497975840e-03        -6.1255708930030702e-03         1.0331864863886875e-02
+2                                      4.9561965817627465e-02        -9.5355611995128944e-02         2.4259915753329316e-03         8.1160833634668257e-03        -1.1241205669731302e-02         1.0383432484373459e-03        -8.8610709025193843e-05        -3.7412994785279720e-03
+3                                      3.0712511760690735e-03         5.8817662977467110e-03        -3.1975338189532644e-04        -6.8528155543295987e-04         1.5505219493630006e-03         8.6381500186863457e-05        -9.6389909664477318e-05        -4.7797882426730989e-04
+4                                      7.8186016365814487e-03         7.7285965646804889e-03        -1.1704909390949881e-03        -1.4448040862065034e-03         3.4345495189237766e-03        -4.1642598126087442e-05         4.7072733111456133e-04        -5.7336319182308272e-04
+5                                     -1.8400309603996825e-02        -1.9675805700723432e-02         1.0195452806686038e-03         3.1941835722024393e-03        -4.7086452097951908e-03        -3.2140097435051662e-04        -5.0941817262264142e-04         1.3329944307236392e-03
+6                                      1.0879059276919477e-03         2.0213591780193557e-04         1.9244896066713353e-04         1.7906596041842790e-04         8.0273700851548301e-05        -9.7503078965823116e-05        -4.1289174412486966e-05        -3.7257803193291566e-05
+7                                      1.3722096844462628e-03         2.0442590522152838e-03         1.4360786184057077e-04        -1.3675617798622692e-04         5.3940402529482814e-04         7.5054943021180421e-05         4.1233590596627488e-05         6.8994524570413322e-06
+8                                     -1.3802429191149665e-04         1.9477503978456087e-03         1.9846102036863870e-04         5.9182010777570748e-05         4.8512978758011484e-04         4.2418199050114295e-05         6.3509876209815320e-05        -1.3759227484555112e-04
+9                                     -1.3640356476194403e-04         6.9674537793677251e-05         5.1853879125085913e-05        -1.5735191721400702e-04         9.5380764857111618e-05         1.0259654887364786e-04         6.3787316031328756e-05         2.6668949366988673e-04
+10                                     9.5658923478061757e-04         6.6745393612676837e-04        -2.5108271526674028e-04        -6.8353225124341641e-05         9.9822696263020608e-05         6.9711231692208032e-05         2.4250268830899955e-04        -4.7729388828327587e-04
+11                                     7.3422184723108636e-04         9.8403256008919369e-04        -2.5986053576970355e-04         2.0843694983879897e-05         2.1845776892408589e-04        -1.3740079657490172e-04         2.0022706517669768e-04        -4.9512664709720159e-04
+12                                    -3.9399722427761833e-04         1.1013481395065971e-04         5.1293471593558777e-04         1.2050151924302164e-04        -6.3104556791391013e-06         7.6380258452944617e-06        -1.3264892352983341e-04         2.7836685473984878e-04
+13                                    -4.2001300285565268e-03        -3.5961215234557990e-03         4.6123553270296339e-04         1.0780226595962573e-03        -1.5504492251365480e-03        -1.9423082715086483e-04        -8.5098451432904761e-05         6.0534434663704552e-05
+14                                    -3.9180291589360561e-03        -2.2794715840426787e-03         2.7426893020649677e-04         8.2144925967067312e-04        -9.5644441429126002e-04        -8.4348155748240408e-05        -2.0559942019617548e-05         2.7848564976758346e-04
+15                                    -2.0832731832883783e-02         3.5927176709288036e-02        -4.3191796587784020e-02         1.8590633970308773e-02         2.0935905247468013e-02        -1.8382054890127764e-01         1.2589750058282770e-01        -5.6568234897111283e-02
+16                                     4.7849983052869166e-01         6.8844740629231710e-02         1.9804641251741108e-02        -1.5532677813633661e-01        -1.3874186347440814e-01         1.2198804647476424e-01        -1.4572780821732756e-01         4.4924239232231766e-02
+17                                     6.8844740629231710e-02         3.9523863462672626e-01         2.1826318044811825e-02        -1.3070533770662643e-01        -1.8466617321676229e-01        -5.0191351973988628e-02         4.1618973923726765e-02        -5.3682069904872676e-02
+18                                     1.9804641251741108e-02         2.1826318044811825e-02         4.3282120062557501e-02        -2.0553327699625840e-02        -2.3175753458269409e-02        -2.4423060365960929e-03         1.2872808693671096e-02         1.6786457948206716e-02
+19                                    -1.5532677813633661e-01        -1.3070533770662643e-01        -2.0553327699625840e-02         1.6786951026124469e-01         1.4227135257100512e-01         1.7572583955687698e-04        -1.1301469382346711e-02        -1.3785474032039818e-02
+20                                    -1.3874186347440814e-01        -1.8466617321676229e-01        -2.3175753458269409e-02         1.4227135257100512e-01         1.9529729554621716e-01        -1.2961327230095396e-03         6.7133457528222966e-03         6.2208880950131180e-03
+21                                     1.2198804647476424e-01        -5.0191351973988628e-02        -2.4423060365960929e-03         1.7572583955687698e-04        -1.2961327230095396e-03         1.9594389388452027e-01        -1.3289342697086848e-01         5.4293886865126234e-02
+22                                    -1.4572780821732756e-01         4.1618973923726765e-02         1.2872808693671096e-02        -1.1301469382346711e-02         6.7133457528222966e-03        -1.3289342697086848e-01         1.5324088459533461e-01        -4.6077215895430901e-02
+23                                     4.4924239232231766e-02        -5.3682069904872676e-02         1.6786457948206716e-02        -1.3785474032039818e-02         6.2208880950131180e-03         5.4293886865126234e-02        -4.6077215895430901e-02         5.7290316344778991e-02
+24                                    -1.1184042846971734e-01        -2.8735365230081078e-02         3.6959517740294554e-03         3.5642576874294826e-03         1.1826877046371108e-03        -1.5024201391018510e-02        -1.2047510587716144e-02        -1.3364825493093280e-03
+25                                    -1.0889965773611461e-01        -2.0299539251177487e-02        -1.5789101537079978e-02        -8.7312776739108654e-03         2.2349549297634788e-05         1.6284749130343883e-02         1.0083610855153451e-02         1.9773008286443107e-03
+26                                    -1.4741252740606279e-02        -3.7246438063683003e-02        -1.8835445503833009e-02        -9.2669830219194900e-03        -1.8924127953419806e-03        -5.4710656541846012e-03        -4.4758400146537427e-03        -1.9847628757845254e-03
+27                                    -3.5864402935207526e-03         8.5948573597427816e-04         2.8943230482244642e-05         1.9666191939742526e-06        -3.5459700593461424e-04        -1.5327754985811071e-04        -1.5288171167264376e-03         1.7335946181805144e-03
+28                                    -7.8952295499451642e-03         5.7672689799775079e-03        -1.3480108019456273e-04         6.0559533810206154e-04        -6.6035447204452298e-04        -8.0556625098338660e-04        -1.1056549771851542e-03         2.7863366687882560e-03
+29                                     1.3228474573331350e-02        -6.4581183602321537e-03        -2.8282514123937431e-04        -5.7449288874336104e-04         1.2658964644630261e-03         1.6234193179478691e-03         2.6125606923265163e-03        -5.2091647094274392e-03
+30                                     2.8376800792784844e-03        -7.7256868263303122e-04        -1.1805373984640958e-04        -2.4180441030141977e-04         2.2739279029536640e-04         8.3613532041749137e-04         1.0076277867059509e-03        -1.6648123395236001e-03
+31                                    -1.5382929053917287e-03         6.0560446775190062e-04         6.5859687510761355e-06         6.7503031659565602e-05         1.3399774050245521e-04        -1.4338038627142047e-04        -1.1740858940170957e-04         1.0635823384711990e-03
+32                                     1.4418875258160983e-04         4.2616360742245112e-04         8.6064030949119415e-05        -1.1018332934946678e-04         2.5247324038869118e-04         2.2599383845756452e-04         1.0471813891485635e-04        -8.3587746083205617e-05
+33                                    -7.2753074020830187e-04         2.6260264929955511e-04         1.4103614056975119e-04         1.7361466891923998e-04        -4.7333139190381735e-04        -1.6285472424270686e-04        -2.7944564896061145e-04         1.3441003848378320e-04
+34                                     3.9238414715691856e-04        -1.7773070022191048e-04         1.5066353115081180e-04        -1.4142225780461228e-04         5.8038550433859096e-04        -8.2848015602416877e-06         2.5688270569422609e-04         9.0150279461320617e-05
+35                                    -8.0293892326931419e-05         4.4350706523432065e-04        -2.5006667086974145e-05        -6.8620734539266356e-05        -1.5015059371116610e-04         1.4848290404262734e-05        -1.4283617786710898e-04         1.0714525443163039e-04
+36                                    -8.5364924446164987e-04         1.4904099577811511e-03         2.6100968464428374e-05         4.2114127766273469e-05        -5.4057089178862795e-05         3.0980330570058636e-04        -7.4791355576349014e-05         6.1430488853570484e-04
+37                                     1.6369975912018918e-03        -9.4017251023685057e-04        -1.1008626357747453e-04        -9.6202045878341150e-05         2.5272518398050843e-05         4.7190052281900936e-05         1.2716874449463433e-04        -3.2747310039120772e-04
+38                                    -1.4156658304722313e-03         3.2360056812727716e-04        -3.8246960517172018e-05         2.8857291737672945e-05        -1.2510900295301816e-04         2.6288392962615643e-04         1.0574718060946001e-06         1.0377386192360116e-04
+                                                        24                          25                          26                          27                          28                          29                          30                          31
+
+0                                     -5.1885582390609839e-03        -9.9570051943313614e-03         1.7812348473975441e-02        -1.2145473118307676e-01         1.1603979505112470e-02        -1.1895567706712250e-02         2.3338570250602689e-03        -1.4005241149213504e-03
+1                                     -3.8818762086685614e-03        -7.7837748851195656e-03         1.3944944689586129e-02         5.1147462507067122e-02        -4.6697874942721325e-02         7.1547471204306250e-03         6.4319161289209392e-03        -4.8528000931880493e-03
+2                                      1.4707670052608000e-03         3.2862659683682224e-03        -6.3373261774321704e-03        -1.9377040870915411e-02         2.3300582129894267e-03        -4.4630529245469494e-02        -1.7336348769858231e-02         8.1182863862336689e-03
+3                                      9.6916947851288576e-04         1.8840123027315176e-03         7.0527133116233425e-04        -2.4801260826470507e-03         1.9089480772092399e-02         1.5062740244737506e-02         1.0946596240159008e-03        -9.0116526334467137e-04
+4                                      7.7982083564517683e-04         9.1679855804735022e-04         8.2523318391340998e-04        -6.7035920423092962e-04        -1.3429857195644226e-02        -1.0041920671402785e-02        -7.4123383951783719e-04         4.1531027025623027e-04
+5                                     -8.8044395473968907e-04        -1.2256708818129038e-03         2.5628046132631331e-03         7.6228513196378855e-05         1.6896628265206347e-03         3.4891845311180647e-03         1.8693223043216728e-04        -4.9082433992842737e-05
+6                                     -7.0453779174329059e-05        -9.3334652217023917e-05        -1.1102258299963970e-03         2.1355991042252076e-03         1.4920831257616818e-03         8.8846439119237997e-05        -8.4296757061718308e-05         7.8287153145390267e-06
+7                                      5.2692055082032008e-04         7.8857658399420784e-04        -1.0240437338860683e-03        -1.1823116462538104e-03         1.7800549725998233e-03         1.0907053943956867e-03         9.6580448615745491e-05        -9.8770857776254951e-05
+8                                      1.0388204510010930e-03         7.3873056007319610e-04        -9.2758134620361593e-05        -6.0088000760053070e-04         1.6600899586326039e-03         5.2816607692804992e-04         1.0444712759140841e-04         8.5927427949001505e-05
+9                                     -9.7459740023200098e-05         6.2518572911437163e-05        -6.1699015780153571e-05         2.8434724061392452e-04        -3.3216515723720995e-04        -3.2155157904204196e-04        -1.2662313489095081e-04         3.0471651803021076e-06
+10                                    -5.0823305304016630e-07        -3.4966988799204832e-06        -1.2177248839467672e-04        -1.0726447381398914e-03        -3.5912475303709048e-03        -3.6856413866350234e-03        -3.3870944182953306e-04         2.4074880059840251e-04
+11                                     5.2247931981775448e-05        -4.1125380664417668e-05        -9.4339293140391985e-05        -1.6237391149993710e-04        -3.6920929830008900e-03        -3.1652312325602620e-03        -7.5975173636960974e-05        -1.4982795275415167e-04
+12                                     2.8995985800274460e-04         1.4068927546802946e-04        -3.2142869689121554e-04        -6.6884616731143658e-05        -2.4093087051096272e-04         8.7449555965921381e-05         3.0666906508517117e-05         2.8066809863249006e-04
+13                                     1.0267678362901704e-04        -2.4768046029565371e-04         2.4743643503257590e-04        -7.1624796760368786e-05         1.1057221011844156e-03         6.4835467390278846e-04         3.1164794199606581e-04        -2.9147209063546710e-04
+14                                    -2.0352972137149036e-04        -2.3313202808430532e-04         4.9798898952886400e-04         9.9807734345292408e-05         6.9333642428205113e-04         8.4974257554240595e-04         4.0320725137493328e-04        -4.4610198366949348e-04
+15                                    -2.2952037310672635e-01        -1.1501379832779214e-01        -2.0204698880703999e-02         1.9317288566989910e-03         1.1608121104224555e-02        -2.0741701227285324e-02        -5.3621270806720658e-03         3.0933351194579583e-03
+16                                    -1.1184042846971734e-01        -1.0889965773611461e-01        -1.4741252740606279e-02        -3.5864402935207526e-03        -7.8952295499451642e-03         1.3228474573331350e-02         2.8376800792784844e-03        -1.5382929053917287e-03
+17                                    -2.8735365230081078e-02        -2.0299539251177487e-02        -3.7246438063683003e-02         8.5948573597427816e-04         5.7672689799775079e-03        -6.4581183602321537e-03        -7.7256868263303122e-04         6.0560446775190062e-04
+18                                     3.6959517740294554e-03        -1.5789101537079978e-02        -1.8835445503833009e-02         2.8943230482244642e-05        -1.3480108019456273e-04        -2.8282514123937431e-04        -1.1805373984640958e-04         6.5859687510761355e-06
+19                                     3.5642576874294826e-03        -8.7312776739108654e-03        -9.2669830219194900e-03         1.9666191939742526e-06         6.0559533810206154e-04        -5.7449288874336104e-04        -2.4180441030141977e-04         6.7503031659565602e-05
+20                                     1.1826877046371108e-03         2.2349549297634788e-05        -1.8924127953419806e-03        -3.5459700593461424e-04        -6.6035447204452298e-04         1.2658964644630261e-03         2.2739279029536640e-04         1.3399774050245521e-04
+21                                    -1.5024201391018510e-02         1.6284749130343883e-02        -5.4710656541846012e-03        -1.5327754985811071e-04        -8.0556625098338660e-04         1.6234193179478691e-03         8.3613532041749137e-04        -1.4338038627142047e-04
+22                                    -1.2047510587716144e-02         1.0083610855153451e-02        -4.4758400146537427e-03        -1.5288171167264376e-03        -1.1056549771851542e-03         2.6125606923265163e-03         1.0076277867059509e-03        -1.1740858940170957e-04
+23                                    -1.3364825493093280e-03         1.9773008286443107e-03        -1.9847628757845254e-03         1.7335946181805144e-03         2.7863366687882560e-03        -5.2091647094274392e-03        -1.6648123395236001e-03         1.0635823384711990e-03
+24                                     2.4246167901419116e-01         1.2183764050884630e-01         2.7476394455679946e-02         1.9731111560031336e-03         1.7736021054976670e-03        -4.8087661391130188e-04        -4.0703059062696906e-05         2.1153861756383497e-04
+25                                     1.2183764050884630e-01         1.1294919805834089e-01         1.6875061990211777e-02        -5.3133754305595621e-04         7.1700768324548707e-04        -1.3405675952793067e-03         8.8442104251609290e-05         4.4900600093745373e-04
+26                                     2.7476394455679946e-02         1.6875061990211777e-02         4.2584544523034291e-02         1.1493684312400463e-03        -1.3029962280554606e-03         1.7496598482271348e-03         3.2591132057671737e-04        -5.1794815259467199e-04
+27                                     1.9731111560031336e-03        -5.3133754305595621e-04         1.1493684312400463e-03         3.8899136681794544e-01         6.8682372719636758e-02        -2.8674438151373889e-02        -3.6781092813172420e-02        -9.4792047919643515e-03
+28                                     1.7736021054976670e-03         7.1700768324548707e-04        -1.3029962280554606e-03         6.8682372719636758e-02         4.7981161552646867e-01         1.5556872667220278e-02        -5.6498053407218612e-03        -8.7601656408782910e-02
+29                                    -4.8087661391130188e-04        -1.3405675952793067e-03         1.7496598482271348e-03        -2.8674438151373889e-02         1.5556872667220278e-02         5.1119742604049312e-01         6.6792887214023600e-03         1.0587402156333348e-01
+30                                    -4.0703059062696906e-05         8.8442104251609290e-05         3.2591132057671737e-04        -3.6781092813172420e-02        -5.6498053407218612e-03         6.6792887214023600e-03         4.0090738091552731e-02         6.6949330237386501e-03
+31                                     2.1153861756383497e-04         4.4900600093745373e-04        -5.1794815259467199e-04        -9.4792047919643515e-03        -8.7601656408782910e-02         1.0587402156333348e-01         6.6949330237386501e-03         9.0992910247576053e-02
+32                                    -2.3145339689473188e-05        -1.8826620509923564e-04         1.3302654661499400e-04         1.3123834318491956e-02         1.0261480474521767e-01        -2.5881715376740799e-01        -1.2586769709002313e-02        -1.1064059462561332e-01
+33                                    -5.2837065127532838e-05         4.7912245184168539e-05        -1.4495008041480332e-04        -4.2857118627223960e-02         2.9594382779111264e-02         3.1204692768253661e-02        -1.4750602468896986e-03         4.0651219641590409e-04
+34                                     2.1336375452420293e-05        -1.1923150819106738e-04        -4.5403770060798614e-05         2.4568726109725013e-02        -1.8085227287110925e-01        -1.3436400517092179e-01        -2.4715833068832032e-03         9.5938335369206117e-03
+35                                    -1.7483159101817219e-05         3.2870256976908017e-05        -2.1201229495886476e-05         2.6441784421442557e-02        -1.3001739628026648e-01        -1.5950629695789542e-01         4.0232435441291637e-03        -2.0017524812960975e-02
+36                                     6.0471509945424304e-04         1.0374199304524715e-03        -1.3192728923491132e-03        -1.9155186553325951e-01        -1.3668058596085431e-01         7.6534188721652224e-03        -3.9810013595895387e-04         1.2199002466273794e-03
+37                                    -1.0462767814420678e-03        -1.1907877720716874e-04        -3.9619099233590186e-04        -1.2627795527590488e-01        -1.4284620214584154e-01         3.8403299375741602e-03        -8.0257657694339304e-03        -7.2589109427722009e-03
+38                                     4.5590156116227169e-04         3.9547703230880297e-04         1.4121404882990677e-04         5.6823306744257602e-03         2.5749705702063090e-03        -4.1293581263779008e-02         2.0485892727096083e-02         1.5940669100370182e-02
+                                                        32                          33                          34                          35                          36                          37                          38
+
+0                                      1.3250609729422297e-03        -1.2691311640203452e-03         1.3611333764991518e-06        -9.9442070394291024e-04        -2.2555768811840335e-02         1.2628670384479509e-02        -5.1368440744015984e-03
+1                                      2.2638355789176938e-05         1.1933438932818591e-02        -6.8632521979609864e-03         4.5329127622965211e-03        -7.3005356254215179e-03         3.6425005776187253e-03        -1.5907322375674740e-03
+2                                     -2.9519256502063065e-03         1.3921566420507660e-02        -5.9588518506165974e-03         2.6699226292143134e-03        -1.3543936550080582e-03         8.3073203618700396e-04        -3.9412769798770255e-04
+3                                      1.4971557559087132e-04        -5.2529997127742671e-03         3.0541776992784103e-03        -1.2667360222822122e-03         2.4850040755461465e-03         9.0979497329018739e-04         1.1333770232477085e-03
+4                                     -1.1252005887467820e-04         2.5334237271484282e-03        -1.2662528931353684e-03         1.2371226559103774e-03        -1.4454482978203649e-03         2.2423212640477006e-03         3.6511102035080388e-04
+5                                      3.8897098226928044e-04        -1.6672528453573966e-03         8.7362293468605263e-04         4.9018661615389276e-05        -4.2518231199747286e-04         3.6979000000013319e-04        -2.8876320702356695e-04
+6                                     -2.6652277966311699e-06         4.3589163349018467e-05         1.0066111760397966e-04        -2.8817026143671855e-05         3.8516313087049066e-04        -1.2021597381085608e-03         3.1026977756676809e-05
+7                                      2.2000933627580946e-05        -6.2101115296561585e-05         6.5132642543088391e-04        -2.6264151814747207e-05         1.5015109863184722e-03        -7.2194872350786476e-05         3.8933818390262461e-05
+8                                     -1.1237031330283299e-05        -3.2461405932713541e-04         3.3840760294712028e-04        -1.5399463927294010e-04         9.0277949347962591e-04         2.4677782912084674e-04         3.1329858340004924e-04
+9                                     -7.1243145399702175e-05         5.0718882464052058e-04         4.3159854071925241e-05        -1.1300776428921095e-04         4.9195340592586480e-04        -1.0492571246949276e-04        -1.4232482554581952e-04
+10                                     6.2584390040339513e-06         1.5396482195618641e-03        -4.4209003758446117e-04         4.1919080532560292e-04        -2.6334064268820553e-04         2.1835634263233771e-04        -1.2776532286437039e-04
+11                                     8.7626051776641288e-05         1.2799910745321778e-03        -8.6096746212515967e-04         5.7092973569574670e-04        -4.3891926405372969e-04         2.3530809520338515e-04        -1.6924163370398370e-04
+12                                    -3.5482328022229696e-05        -3.6450663410256436e-05        -1.3543767899516410e-05        -1.5600320397485441e-04        -3.7042359018700770e-06        -7.3975135356650363e-05         9.8994998965653994e-05
+13                                     2.0986721731345442e-04        -3.4589088122803776e-04         6.7009518932871319e-05         9.4670150791487627e-05         6.8948237830732204e-05        -1.1914465790089377e-04        -1.3026922000353418e-05
+14                                     1.1094266513573571e-04        -1.8612619052885420e-04        -8.1005251731551715e-05         1.7024952887211009e-04         5.7491704302878831e-05        -4.4570061163004202e-05        -6.9812295799646321e-05
+15                                    -1.3163420756044128e-03         1.0551583487632512e-03        -8.4448045386886338e-04         3.5383161394881711e-04         2.4862820546878665e-03         7.1549200786660914e-04        -8.0621090507987673e-04
+16                                     1.4418875258160983e-04        -7.2753074020830187e-04         3.9238414715691856e-04        -8.0293892326931419e-05        -8.5364924446164987e-04         1.6369975912018918e-03        -1.4156658304722313e-03
+17                                     4.2616360742245112e-04         2.6260264929955511e-04        -1.7773070022191048e-04         4.4350706523432065e-04         1.4904099577811511e-03        -9.4017251023685057e-04         3.2360056812727716e-04
+18                                     8.6064030949119415e-05         1.4103614056975119e-04         1.5066353115081180e-04        -2.5006667086974145e-05         2.6100968464428374e-05        -1.1008626357747453e-04        -3.8246960517172018e-05
+19                                    -1.1018332934946678e-04         1.7361466891923998e-04        -1.4142225780461228e-04        -6.8620734539266356e-05         4.2114127766273469e-05        -9.6202045878341150e-05         2.8857291737672945e-05
+20                                     2.5247324038869118e-04        -4.7333139190381735e-04         5.8038550433859096e-04        -1.5015059371116610e-04        -5.4057089178862795e-05         2.5272518398050843e-05        -1.2510900295301816e-04
+21                                     2.2599383845756452e-04        -1.6285472424270686e-04        -8.2848015602416877e-06         1.4848290404262734e-05         3.0980330570058636e-04         4.7190052281900936e-05         2.6288392962615643e-04
+22                                     1.0471813891485635e-04        -2.7944564896061145e-04         2.5688270569422609e-04        -1.4283617786710898e-04        -7.4791355576349014e-05         1.2716874449463433e-04         1.0574718060946001e-06
+23                                    -8.3587746083205617e-05         1.3441003848378320e-04         9.0150279461320617e-05         1.0714525443163039e-04         6.1430488853570484e-04        -3.2747310039120772e-04         1.0377386192360116e-04
+24                                    -2.3145339689473188e-05        -5.2837065127532838e-05         2.1336375452420293e-05        -1.7483159101817219e-05         6.0471509945424304e-04        -1.0462767814420678e-03         4.5590156116227169e-04
+25                                    -1.8826620509923564e-04         4.7912245184168539e-05        -1.1923150819106738e-04         3.2870256976908017e-05         1.0374199304524715e-03        -1.1907877720716874e-04         3.9547703230880297e-04
+26                                     1.3302654661499400e-04        -1.4495008041480332e-04        -4.5403770060798614e-05        -2.1201229495886476e-05        -1.3192728923491132e-03        -3.9619099233590186e-04         1.4121404882990677e-04
+27                                     1.3123834318491956e-02        -4.2857118627223960e-02         2.4568726109725013e-02         2.6441784421442557e-02        -1.9155186553325951e-01        -1.2627795527590488e-01         5.6823306744257602e-03
+28                                     1.0261480474521767e-01         2.9594382779111264e-02        -1.8085227287110925e-01        -1.3001739628026648e-01        -1.3668058596085431e-01        -1.4284620214584154e-01         2.5749705702063090e-03
+29                                    -2.5881715376740799e-01         3.1204692768253661e-02        -1.3436400517092179e-01        -1.5950629695789542e-01         7.6534188721652224e-03         3.8403299375741602e-03        -4.1293581263779008e-02
+30                                    -1.2586769709002313e-02        -1.4750602468896986e-03        -2.4715833068832032e-03         4.0232435441291637e-03        -3.9810013595895387e-04        -8.0257657694339304e-03         2.0485892727096083e-02
+31                                    -1.1064059462561332e-01         4.0651219641590409e-04         9.5938335369206117e-03        -2.0017524812960975e-02         1.2199002466273794e-03        -7.2589109427722009e-03         1.5940669100370182e-02
+32                                     2.7537296506307701e-01         1.1480106509360226e-04         9.7287203172980140e-03        -1.5642672237476531e-02        -9.8966301425464434e-04        -1.8026417438361322e-03         7.3440827581948333e-04
+33                                     1.1480106509360226e-04         4.5468537803969769e-02        -2.9339612307407868e-02        -2.8301299530756292e-02         3.8909419223964537e-03        -1.5473877903182397e-02        -1.5820009920881187e-02
+34                                     9.7287203172980140e-03        -2.9339612307407868e-02         1.9026668818662756e-01         1.4118923327153896e-01         4.7369446440849519e-03        -1.1543602754977338e-02        -1.1312529367407469e-02
+35                                    -1.5642672237476531e-02        -2.8301299530756292e-02         1.4118923327153896e-01         1.7073126078480461e-01         6.8586210652185620e-05         2.8469098097508826e-03         7.3228199798382188e-04
+36                                    -9.8966301425464434e-04         3.8909419223964537e-03         4.7369446440849519e-03         6.8586210652185620e-05         2.0382947475391461e-01         1.3801269405764968e-01        -6.2061370529647737e-03
+37                                    -1.8026417438361322e-03        -1.5473877903182397e-02        -1.1543602754977338e-02         2.8469098097508826e-03         1.3801269405764968e-01         1.5418799167693298e-01        -4.8847142215647978e-03
+38                                     7.3440827581948333e-04        -1.5820009920881187e-02        -1.1312529367407469e-02         7.3228199798382188e-04        -6.2061370529647737e-03        -4.8847142215647978e-03         3.9992057765162785e-02
+   &MODES [&Type "ArrayOfDoubles", &Dim (39,39)] "The modes of vibrations"
+                                                         0                           1                           2                           3                           4                           5                           6                           7
+
+0                                      0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -2.6663615321216751e-05         1.3784849045562883e-02
+1                                      0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -8.4408435863906957e-06        -2.1017159546926390e-02
+2                                      0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         6.0945597654098181e-05         1.6464775169184615e-02
+3                                      0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         8.2528341557190736e-03        -2.2283875883180457e-02
+4                                      0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -1.2580519709584476e-02         2.8243153342398204e-02
+5                                      0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         1.3936885834401039e-02        -3.7474527700365204e-02
+6                                      0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         1.3724797428414920e-01         1.2819675753933577e-01
+7                                      0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -2.1084025507892165e-01        -2.0238466179324660e-01
+8                                      0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         2.3199354746912526e-01         2.2103824953027937e-01
+9                                      0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         2.0029203494820472e-01         2.0546744725841531e-01
+10                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         1.5366846023642297e-01         2.0277231516651156e-01
+11                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -2.0437648778715184e-01        -3.9068828304437941e-01
+12                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -3.2277625403383475e-01        -4.5676843180998178e-01
+13                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         3.4995016579367599e-02         1.6630269493498637e-01
+14                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -2.9569866461159277e-03        -3.2174008987713561e-02
+15                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -1.0732310489690196e-02        -2.6866801838733474e-02
+16                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         1.6347316337181280e-02         1.4575210376264936e-02
+17                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         6.1175778431633542e-03         2.5244619750092876e-02
+18                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         3.1165649648581201e-01        -2.9960596174310161e-01
+19                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -1.8927170748171213e-02         8.0057318939230473e-02
+20                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         8.4824716179022153e-02        -7.2679397056350681e-02
+21                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -1.5283073168570196e-01         6.4249961758421029e-02
+22                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -2.2494305562439310e-01         2.0585759095303496e-01
+23                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -1.7542007181636374e-01         2.2846787455347414e-01
+24                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -1.7783430652194235e-01         9.9830649893692280e-02
+25                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         2.7276151664624809e-01        -1.7717435878559551e-01
+26                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         1.0145980284170945e-01        -6.1185848229153510e-02
+27                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         2.5118813063154093e-03         2.7427354570488838e-02
+28                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -3.7626788518279140e-03        -9.7072875291685061e-03
+29                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -2.0154282260029768e-02        -1.3713217988139884e-02
+30                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         1.1924119993851970e-01         6.8982758778172405e-03
+31                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         2.7536230923831351e-01        -1.5318433279808943e-01
+32                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         1.1758419121477588e-01        -8.2771890280751215e-02
+33                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -1.5489769806113179e-01         8.6095351157111172e-02
+34                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -2.1914951591850423e-01         1.0088614319534213e-01
+35                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         1.7798586251186216e-01        -1.2073072173350864e-01
+36                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         4.0334481767088232e-02         9.0075168982067734e-04
+37                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -6.2716999690992217e-02         2.8145428773618093e-02
+38                                     0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00         0.0000000000000000e+00        -3.3177791518486566e-01         1.1392138591868364e-01
+                                                         8                           9                          10                          11                          12                          13                          14                          15
+
+0                                     -8.9740895234755209e-03        -2.2596388899064637e-02         1.4745744328595498e-02        -8.2231865468099907e-02         6.3859333370899177e-02         4.4720833785704218e-02        -3.2136351376782252e-02         1.7607108448740174e-06
+1                                      1.3777979101528500e-02         3.4769959348612753e-02        -2.2717663576153641e-02        -5.3562351450418662e-02         4.1668956041987816e-02        -6.8635339149891436e-02         4.9206416125967926e-02         1.4523269318222867e-05
+2                                      2.5258858557598070e-02        -2.7066906945699857e-02        -4.1388315649310364e-02         6.6617240905434249e-05        -2.6976834050436975e-05        -5.8769616902866764e-02        -8.1917742597695631e-02         2.5922210035258452e-05
+3                                      4.3550146395240378e-03         4.1281916736882120e-02         7.8035042750750100e-02         7.5149343886067352e-02         6.6603521145416960e-03         7.0707658020771214e-03        -7.1681317830493453e-03        -2.5485838785207462e-02
+4                                      2.7326816818084746e-02        -7.8297043452282736e-02        -3.0063142085376669e-02        -1.4601102656011531e-02        -9.6191632018918560e-02         1.2089239894603288e-01         3.8176792331157901e-02         3.8998898382040265e-02
+5                                      9.2007083398341297e-03         9.8704747114044325e-02        -4.1119837958366968e-02        -5.7761685798893250e-02        -9.1331304883684211e-02         1.1185404460196335e-01         8.6096408517259571e-03        -4.3033936282281124e-02
+6                                      3.4502489803204181e-02         1.3096173889751692e-01         1.1513087735540209e-01         1.2746075939905921e-01        -1.3741101910391365e-02         1.2469386779373056e-02         1.4069673833225251e-02         6.7104524053001102e-02
+7                                     -2.2415161361122867e-02        -2.1385516825185061e-01        -1.0059930147098127e-01        -1.3095031391641831e-01        -4.6950776333738516e-02         1.1159808686433624e-01         5.2670412598286682e-03        -1.0337632095579211e-01
+8                                      3.8485181388420997e-02         2.6549585047009377e-01        -6.8852395920654133e-02        -1.9398240993330193e-01        -3.4477574560278591e-02         8.5697773009753661e-02         3.6874360661951280e-02         1.1305758990333438e-01
+9                                      4.7039937637462073e-02         1.6015161076430406e-01         1.2752175047422162e-01         1.4232467692164025e-01        -2.3366504027296633e-02         1.8955005131390385e-02         1.5369969177730640e-02         4.4769117785950621e-02
+10                                     6.2815389557836929e-02         6.7418148114113910e-02         3.0616717352135753e-02         6.9186330502712945e-02        -1.3475738429206596e-01         1.3255125041528584e-01         8.7140179785051022e-02         1.9734157945634742e-01
+11                                    -4.6199169221041447e-02         1.4358979133516425e-01        -2.1091779784633738e-02        -2.6490867621034326e-02        -1.0096778040305332e-01         9.6829553563856474e-02         9.6217548764959929e-02         2.9408261382483669e-01
+12                                    -6.3189915403128960e-02        -9.6872748056351932e-02         8.4712077288708165e-02         1.4445041076889617e-01        -2.7686507319701053e-02         2.4174086241799751e-02         9.3244465098906593e-03         3.2241401049859182e-02
+13                                     5.7607046024767461e-02        -2.2065042837359991e-01        -1.9597344440114201e-02         6.5118978404318253e-02        -1.2824817673816200e-01         1.5493015005775385e-01        -5.1460529948681492e-02        -3.1511537307370585e-01
+14                                     1.3359529438483803e-02         3.2994940325629711e-02        -3.6840015743607603e-02        -2.1729256066850271e-02        -1.0798470873317900e-01         1.2774460569478768e-01        -2.3283679810625867e-02        -1.6414510341335237e-01
+15                                     1.3339778421484216e-02         2.4228716386164523e-03        -8.8146422610079489e-02         5.8948761630322380e-02        -1.8969261046439926e-02        -1.2072125179974388e-03        -3.8327965398430787e-02         3.3072072708348832e-02
+16                                    -4.2333102506006394e-02        -7.4090042117821747e-02         7.7360386501609299e-02         1.0426301217704517e-02        -5.6480522203604576e-02        -4.0439135745569392e-02        -6.8582492546412480e-02        -5.0718022854839673e-02
+17                                     7.0577215783232340e-04        -8.2215873825032357e-02        -1.6158258655815230e-02         7.4913603492005779e-02         1.1856973446004088e-01         3.9634084939185313e-02         1.3931019314770116e-01        -1.8895241584743733e-02
+18                                     3.3333305486079462e-01        -1.2091052670319773e-01         7.9454673838855877e-03         1.3800966876203843e-01        -5.7421225752126312e-02        -8.1734551500109425e-03        -5.9369527010492487e-02         2.0651565886215303e-02
+19                                    -1.3042388334027377e-01        -1.6665450405498550e-01         1.4666755467107387e-01         7.4758396973002822e-02        -8.1966920303017665e-02         2.7380226460360924e-02        -1.0363863611299226e-01         2.3323504114295723e-01
+20                                     1.2579108755421298e-01        -1.9182498502576598e-02        -6.3103271062752403e-02         2.9929555060152681e-02         1.3721020303319442e-01        -2.2261210977099311e-02         1.6947009074243446e-01        -2.6927687316700649e-01
+21                                    -1.0527302748727467e-01         6.6047474654946633e-02        -2.1655258415927828e-01         1.3521558470178463e-01        -5.2013624362508011e-02        -4.6142963366142049e-02        -4.1660069362959747e-02        -1.2050024398213613e-01
+22                                    -2.8066399751091314e-01        -1.3171393353954100e-02        -4.3527064687234863e-02         8.0414259718920897e-02        -9.0365829791424587e-02        -5.7274155630019870e-02        -8.3624427934805470e-02        -8.0077145238391739e-02
+23                                    -2.3784608796491918e-01        -1.1244619738406288e-01         4.8178470792950026e-02         3.2005501339000063e-02         1.3400427730217621e-01         1.2897259232425190e-01         1.1642178115553316e-01         3.2623045488188401e-01
+24                                    -1.4132936019393499e-01         7.6050524697981556e-02        -1.8702474072793057e-01         7.3083389907069640e-02        -2.3427125826200320e-02        -2.6675130546803375e-02        -3.4071954650884924e-02        -8.7204079729221021e-02
+25                                     1.9715632926900745e-01        -1.7659556782063274e-01         2.3767645649273980e-01        -4.6781282969895137e-02        -3.1963795996512043e-02        -1.0833620380546625e-03        -7.4188513566742567e-02         1.3384183895974702e-01
+26                                     7.7551576166095079e-02        -1.8244135034782036e-01        -7.5014401447807341e-03         2.5200143408045095e-01         4.4858517962572848e-02         4.5481561431099930e-02         1.1016446745472441e-01         4.9761628375718452e-02
+27                                    -3.5583241986878998e-03        -5.1551398785847167e-03        -1.5044144172996848e-02         4.2945520516431837e-03        -1.0531892498434101e-01        -9.2735551818393408e-02         1.0790063126580061e-01        -7.5679067314997862e-03
+28                                    -6.6929552346377116e-03         9.3077659179438013e-02        -8.5427045687394045e-03         9.4322630459594964e-02         7.5892277309096576e-02         5.2876786706415983e-02        -6.5147918806739091e-02         1.1704925650191423e-02
+29                                    -4.9712794600926861e-02         2.9686960168069862e-02         1.2789604544084815e-01        -1.7260485215767372e-02        -2.7196465120433142e-02        -3.7360614687002400e-02         1.1200378285604993e-02         6.1898461032676322e-02
+30                                    -8.3462019695269729e-02        -3.1067014339060176e-02        -2.1644709495606923e-01         1.1357799042249134e-01        -1.5280088753812210e-01        -1.7200224441774351e-01         7.0624904763620794e-02         2.9904859272638212e-01
+31                                    -3.9120320436008171e-01         8.5423964422464263e-02        -5.3000854729655662e-02         1.1282465657208873e-01         6.4367190141604372e-02         8.7517851748057027e-02        -2.3766498446192334e-02        -1.9348215773620986e-01
+32                                    -2.3618872850503669e-01         2.4822228291109225e-02         9.8842364556218323e-02        -4.0917181241825716e-03        -3.6128883234679901e-02        -2.6178086092543868e-02         2.9631246464221765e-02        -2.5041553773987091e-02
+33                                     1.2802179627130697e-01         1.0888556039494174e-01         1.5649436043017384e-01         1.1466962484674645e-01        -1.5409900427883635e-01        -5.4652302422743729e-02         1.7656447350821264e-01        -2.7602218037852672e-01
+34                                     2.8731830643249612e-01         1.1432890101488140e-01         2.5693972357707234e-02         1.1165900735082995e-01         6.6219764401203057e-02         1.9795754018154907e-02        -8.6192241738857131e-02         1.5810107333634418e-01
+35                                    -3.3932730922211946e-01         3.3346514925516428e-02         1.3043322547582034e-01        -1.0514493599022193e-02        -2.5891766512580874e-02         7.4346989778538023e-03         4.7128079895851258e-02        -1.6172929940838368e-01
+36                                    -4.2331129012602810e-02        -5.8245904375371325e-02        -2.5144880630429571e-02        -1.1099886073043724e-01        -5.6109771625970764e-02        -8.7003504553444924e-02         9.3047377534911768e-02         1.9638818306217658e-02
+37                                     5.4998121746732236e-02         1.6205049226622517e-01         1.2355711180064993e-02         2.3547105808922000e-01         1.8139001494092671e-02         4.4905393934690112e-02        -4.2973888190025317e-02        -3.0745620896770597e-02
+38                                     3.0253439033734986e-01         9.5321157477321089e-02         3.5026173227256563e-01        -5.7881116072908322e-02        -1.0293370788913821e-02         2.2552313500281496e-03         3.8534129934347384e-02        -1.6336998761617069e-01
+                                                        16                          17                          18                          19                          20                          21                          22                          23
+
+0                                     -8.9791795211647350e-03         4.5245990790614777e-03         3.1066396722200995e-03        -2.3337064363905091e-02         5.0497302883005898e-02        -8.9020567030770629e-04        -1.7537164517002270e-05         1.2816249841742556e-03
+1                                      1.3736261066870571e-02        -6.9457426940611137e-03        -4.6519705705091495e-03         3.5722022127949782e-02         3.2951329638507276e-02         1.3495405593809909e-03         2.0763351620498154e-05         8.4142126132679578e-04
+2                                     -8.3114021813196909e-03        -1.6389803393320090e-02         4.2684413492472338e-02         5.6074970278683070e-03        -5.8620443346863763e-05        -3.0223233504172502e-05         1.6133127321315982e-03        -2.2255445804844648e-06
+3                                      3.5337635796125158e-02        -7.0020765659125211e-02        -6.1075335557087884e-02        -6.6518622367368694e-03        -7.2805950057969263e-02        -3.2982270007242491e-03        -6.0352264002104866e-03        -4.6752664587817400e-03
+4                                     -1.4736659971175587e-02        -3.0066378857483041e-02         3.7681682923054946e-02        -5.6756587090734570e-02        -2.1153081764696931e-02        -5.2130446848704715e-02        -5.5295752002239899e-02        -5.2861868211241989e-02
+5                                      1.7511798536391811e-02         2.8983500959766879e-02        -4.9715843864272545e-02         5.2629057880759417e-02         2.4075185553201643e-02        -4.1194832401981137e-02        -5.0419281204806592e-02        -4.5254750399613096e-02
+6                                     -6.0541464089619038e-02         6.1436246227577054e-02         7.3753348742149921e-02        -3.1832712454714349e-02         3.9649432931998491e-02        -9.2619601404506965e-02        -9.2661491634906515e-02        -9.5296162391995440e-02
+7                                      1.6274818525093021e-01        -3.3712343716789406e-01        -2.0195213424477484e-01        -5.6819255040519247e-02        -2.5793774291506316e-01         1.7324409340370131e-01         1.7727517068411339e-01         1.7172619243471840e-01
+8                                      3.7805968091924526e-02        -3.8464849075782792e-01        -9.6978874721806510e-03        -2.1440239127051483e-01        -2.5831272903945379e-01         1.9041690828684271e-01         2.3510093754112468e-01         2.1225123622394812e-01
+9                                     -7.1130604176591256e-02         1.3938499444175581e-01         5.2818907119755232e-02         2.0589971341658731e-02         9.8198965963943827e-02         1.0780798931014531e-01         1.1047726561398047e-01         1.1016010573505557e-01
+10                                    -1.7829377779850780e-01         2.0670775720504334e-01         2.3955231714569358e-01        -8.4052144440494567e-02         1.7356439127827789e-01         1.5187958490776290e-01         1.6831594434760233e-01         1.6155356704328738e-01
+11                                    -1.6934045786099569e-01         3.0512164454839712e-02         2.7340095146788485e-01        -1.9908981318226557e-01         4.1126847959178786e-02         2.1609711114718322e-01         2.5236737598874104e-01         2.3736424140424264e-01
+12                                    -5.7902326939129695e-02         1.7615414028601070e-01         7.8638219788442182e-02         1.9705624381184665e-02         1.2986606591078562e-01         1.7081881117050800e-02         3.3010620325670086e-02         2.5443527415463747e-02
+13                                     1.0975215786001895e-01         2.3891781676530960e-01        -2.2909452317303255e-01         2.7554829498848082e-01         1.2571053308856403e-01         2.7108891286769793e-01         3.0532446468923835e-01         2.9160567450250352e-01
+14                                     5.2437396024378302e-02         1.5019253808747790e-01        -1.3025226135219525e-01         1.7287166615843519e-01         9.5612118155580947e-02         8.9846066090798163e-02         9.7274444242887864e-02         9.4236401975550069e-02
+15                                     6.2686719108310127e-02         3.7517642270210309e-02         5.0671828535747858e-02         4.7364817313787756e-02        -6.6079907106947916e-02        -5.9833857144655986e-03         2.4302084208714273e-02        -1.7392170198044749e-02
+16                                     3.1862384510242775e-03         4.5393288810591438e-02         8.2897389174584387e-03        -8.7520526050151370e-02        -3.1573896925079489e-02        -1.7964644875256810e-02         4.4291091291164472e-02        -3.3232914442543567e-02
+17                                     1.2954240315343472e-02         2.9005694868700416e-02         5.4642900083096222e-03        -3.2997564288778515e-02        -3.1102271442348006e-02         2.5611492250814678e-02        -8.0539212821270717e-02         5.8880003942190035e-02
+18                                    -1.3621227043970194e-01        -1.7255946241692569e-01        -7.3551711827388205e-02         3.1112915402145471e-02         1.5377264002912450e-01         1.8557174261457275e-02        -8.1692858546323979e-02         5.9324983445651222e-02
+19                                    -1.1550814197392414e-02        -1.9370922406701832e-01        -1.9794098969279058e-03         2.5456274418453889e-01         8.8403771701616257e-02         1.0470263585110866e-01        -3.1766652395000239e-01         2.3933874589981183e-01
+20                                    -3.7971661122041325e-03         2.0641338309513582e-01        -4.5329428793072111e-03        -3.3254688053853565e-01        -1.0106283545891398e-01        -8.6054288669063839e-02         2.4345458868242190e-01        -1.8442266787124384e-01
+21                                    -1.7373814801242340e-01        -7.9119016421659111e-02        -7.6185953453782887e-02        -1.0399197427752142e-01         1.1251209138329687e-01         8.0529455198087102e-02        -2.2289483702107643e-01         1.6942217876950055e-01
+22                                    -1.8414332517866766e-01        -1.1513089836293049e-01        -9.3388590384662989e-02        -8.6636392111015148e-02         1.5159071056197318e-01         3.5252687729112935e-02        -9.2367410700444894e-02         7.0191506603511103e-02
+23                                     2.0988083434202323e-01        -3.2655492031663770e-02         1.0585380818936335e-01         3.7149969371640357e-01        -7.7128898947389252e-02        -1.0343652230560557e-01         3.2979079855741944e-01        -2.4714226867678524e-01
+24                                    -1.7166374676071485e-02         5.9469114741454679e-02         7.5224693249726941e-03        -1.0295198006905450e-01        -3.2678982843324073e-02        -2.4227989641441280e-02         4.0296421897763023e-02        -3.5654753925352396e-02
+25                                     2.0072376908617012e-01         8.9394743924449474e-02         1.2372853698752069e-01         1.3461297903959329e-01        -1.4594722071781760e-01         5.1586284449299843e-02        -1.0506775120564389e-01         7.9328460830462008e-02
+26                                    -3.2097319361053200e-01        -3.7654953149431414e-01        -2.0883454673037175e-01         9.4127735031436524e-02         3.3553185377467154e-01        -1.1837849024071403e-01         3.7410793356883598e-01        -2.7600502063173232e-01
+27                                    -4.8341327695533946e-02         7.5353220581332557e-03         1.7368170665358048e-04         3.6107908544053616e-02        -4.3394765847928368e-02         8.4940072490950938e-02        -1.6947141411002280e-02        -6.0155354494208529e-02
+28                                    -6.4555622141540564e-02         2.3070782866083123e-02        -3.0666299932958316e-02         2.6683661383616938e-02        -6.6212147999617707e-02        -4.5901738998456898e-02         8.6908051069573607e-03         3.2440904785353698e-02
+29                                     1.5380711165123292e-02         3.2837180128382597e-02        -9.6258967788879699e-02        -3.8101877732459544e-02         7.2372006001757989e-03         1.8254484862424532e-02        -7.5452038912627931e-03        -1.3474734848723932e-02
+30                                     3.2285296489031107e-01         9.2299283234177326e-02        -2.8247285151854651e-01        -2.0953228172678046e-01         1.9312018698458186e-01        -3.8931524404961848e-01         8.2823167376170584e-02         2.8353212614928580e-01
+31                                     1.2008407175901573e-02        -1.0348738517396368e-01         2.2894795599764761e-01         7.0110964238842124e-02         2.7792711489879784e-02         1.4662868943721727e-01        -2.0867389108494696e-02        -1.0547825209606550e-01
+32                                     6.4969814595590952e-02        -2.4785674518290168e-02         1.8987940282059402e-02        -2.4943104243008832e-02         5.8801240994099301e-02         7.3269918826370614e-02        -1.4241372003919639e-02        -5.3568749495256550e-02
+33                                     2.5377263466293953e-01        -2.2483002631415591e-01         3.3184449339857014e-01         1.0707778621151258e-02         2.0272266165232919e-01        -3.5625846841360403e-01         6.9515905828111832e-02         2.5842822316274966e-01
+34                                     4.0771059171966446e-02         7.2822650564023178e-02        -1.9010682462811634e-01        -7.5798174648058617e-02         1.3053139325363592e-02         8.9737918450578838e-02        -2.6831042838075705e-02        -6.6501457665467500e-02
+35                                    -2.7624061214762428e-02        -7.7183150512113774e-02         1.5923047676928767e-01         6.7735677251206786e-02        -1.8363418249828154e-02        -2.0795916698754610e-01         4.5979323953310842e-02         1.5214093575876717e-01
+36                                    -3.7602740062205270e-01         1.0624025192530485e-01        -8.5933018154179142e-02         1.6792563363759513e-01        -2.7685641170612607e-01        -2.3572238877296200e-01         4.5939380052832157e-02         1.6499779967066130e-01
+37                                     3.3274896177971142e-01        -1.0249644258132505e-01         8.4868383723742474e-02        -1.2799624273374649e-01         2.2847542686497216e-01         3.1659076484866028e-01        -6.1182331354831206e-02        -2.2829762710692900e-01
+38                                    -1.3425987164460149e-01        -6.9924547229024608e-02         1.5850800533693424e-01         1.1252635653130305e-01        -7.6906538495434426e-02        -8.4701322549418340e-02         3.6956809866130494e-02         6.3420746457319349e-02
+                                                        24                          25                          26                          27                          28                          29                          30                          31
+
+0                                      1.3151053963758860e-05        -3.5963287398644363e-04         3.7845452380291046e-04         1.5894381817085597e-03        -2.7971633349799184e-03         6.3128071873013733e-03        -1.5658839778324077e-04         5.6940300425911430e-05
+1                                      4.2978795182972717e-06         5.3257149363790401e-04        -5.7617565907526101e-04        -2.4505041858315243e-03         4.2912659813460520e-03         4.1161101883498367e-03        -9.8435770166682628e-05        -8.8549358150853588e-05
+2                                      8.1975456389797990e-06         6.8939480245381398e-04         6.4075293412051084e-04        -5.1277243852924327e-03        -2.9203413438198302e-03        -4.9889297504009815e-06         9.4166224568941067e-07        -3.3355741496881517e-04
+3                                     -1.4390068066003681e-02        -4.4603687872453904e-02        -2.8194812074799525e-03         5.2604969759832742e-03        -2.0189801088221614e-02         2.8617031942982978e-02        -1.0960004409792853e-02         1.3092797413753252e-02
+4                                      2.2217049297443787e-02        -1.1824365105033771e-02         4.9947544185750892e-03         1.1662000201654704e-02         2.6547935973915093e-02         8.6666611516213413e-03        -2.2509641095452962e-02         2.8593945325029749e-02
+5                                     -2.4471901955614151e-02         1.5395542024469661e-02        -5.5269077143888781e-03        -7.9140913020529068e-03        -3.0356074087518777e-02        -9.0001477961009508e-03        -1.3993464648100380e-02         1.7795049963941302e-02
+6                                      1.6481772484729704e-01        -1.0341323527548966e-01         4.1264526868343060e-02         7.4092391206720107e-02         2.1579114677342648e-01         7.8896337936880959e-02         3.6828390662141014e-01        -4.5896561138551817e-01
+7                                     -2.5333572703978424e-01         1.6360492651890934e-01        -6.3479651078409555e-02        -1.0582558265835663e-01        -3.3349261801611163e-01        -1.2549551948146195e-01         1.9733473444311622e-01        -2.4079014233893939e-01
+8                                      2.7818301595249328e-01         2.1270059163453378e-01         6.6520261695731928e-02         4.8527043999853949e-02         3.8231156085236928e-01        -1.6103047519369468e-01        -3.8430269639615419e-02         5.3247862978142511e-02
+9                                     -1.9213968416340368e-01         2.3173744300487911e-01        -4.7764409888519231e-02        -1.0565491314534163e-01        -2.5271878836569833e-01        -1.6459194845837036e-01        -2.0697603597485106e-01         2.6961600743098152e-01
+10                                    -1.8895971461739272e-01         1.8478281327489116e-01        -4.9405439870850623e-02        -1.0219740404087682e-01        -2.5754526031807307e-01        -1.2907096050324524e-01         1.7264947412793269e-01        -2.2432923389163420e-01
+11                                    -6.6524220100102312e-03        -4.2119602700501907e-01        -1.0086308156488375e-03         5.6656025586736894e-02        -3.3296416740638407e-02         3.0183883146263579e-01        -4.8813176073924512e-02         6.4286867983612050e-02
+12                                     2.1862753358760473e-01         4.7959609950318410e-01         4.8181025351410979e-02        -1.4133536921851974e-02         3.1826190034943341e-01        -3.3978468887362295e-01        -2.8668202838202806e-02         3.7181862552088468e-02
+13                                     1.4671351445386649e-01        -1.9143520055570726e-01         3.9658018841368506e-02         6.8108970484435247e-02         2.0615947003714294e-01         1.3967355891703645e-01        -1.0151953469595304e-01         1.3181608288413110e-01
+14                                     5.4051382404521259e-02        -4.9192232019508782e-03         1.5513934602943763e-02         1.4414972387020844e-02         8.2595727390324961e-02         5.9119969067841522e-03         2.5300201417104384e-01        -3.2493261890409575e-01
+15                                     1.8764212245219142e-02         2.3879315267720781e-02         3.2528286010956642e-02         1.1195903732519321e-02        -2.3366069400538047e-02         2.6093668146879658e-02        -1.4753739877332453e-02        -1.6435553465844115e-02
+16                                    -2.8920591158715359e-02         4.0478869793276230e-03         1.9282862738087287e-02        -3.0958950095571175e-02         2.0939502429906248e-02         1.2671977380432114e-02        -1.6294083859434771e-02        -1.9103516050279785e-02
+17                                    -1.0764367936420282e-02         8.1553782857743118e-03         1.8471788270963244e-02        -1.0783884439691055e-02         8.5206571841932068e-03         1.1709760479364407e-02         1.8069178246725066e-02         2.1262746653007342e-02
+18                                    -2.3183307421654978e-01        -2.7837886839745385e-01        -3.6426552394442235e-01        -1.8267879351703942e-01         2.8461726815136301e-01        -3.2303529217311772e-01         2.6689576200071254e-02         3.0966332566364153e-02
+19                                    -1.2745154366547062e-01         5.1276830630593628e-02         1.5007723760418806e-01        -1.4643787792524249e-01         1.1398153485802362e-01         1.1292246443330330e-01        -1.8560313944397303e-01        -2.1992920048824732e-01
+20                                     5.0800529980936829e-02        -8.0669264630846005e-02        -1.6744352285002251e-01         7.5403895130150125e-02        -3.8670942100035390e-02        -1.3502729739149405e-01        -1.9732942007760723e-01        -2.3198349743780589e-01
+21                                     1.9677112818696510e-01        -2.8071532795821547e-02        -1.4062788029898951e-01         2.2525116544675303e-01        -1.6623892916536839e-01        -9.5256147608023908e-02        -2.0348344117528744e-01        -2.4454983366561575e-01
+22                                     1.8288509993345420e-01        -1.3131632376858199e-01        -3.1117031147962154e-01         2.3333797065253892e-01        -1.3040142246939934e-01        -2.3688976912300749e-01         1.6773917292101040e-01         2.0134652294252803e-01
+23                                    -2.9483335223668996e-02        -1.9535283004589221e-01        -3.1126958622715700e-01        -3.7571067812784895e-03         7.5603604115282094e-02        -2.6495673410358755e-01        -6.5766773000047588e-02        -7.8293678479112769e-02
+24                                    -2.1463776878342763e-01        -2.2097080386651251e-02         6.4867881139162767e-02        -2.2418199456995541e-01         1.9159493979555109e-01         3.3947306488646418e-02         3.5439222526406433e-01         4.0474655942100918e-01
+25                                     3.2939201274026075e-01         3.1870000748749149e-02        -1.0301294668202844e-01         3.3832280230465683e-01        -3.0012449544167924e-01        -5.5852933498127505e-02         2.1272330108202656e-01         2.4135511362584591e-01
+26                                     1.2196787194438376e-01         1.6457698977320162e-01         2.2144551200908616e-01         8.8450809897842306e-02        -1.5206183752021912e-01         2.0919731999004390e-01         4.9016397526377473e-02         6.2354178632104719e-02
+27                                    -4.2809464626783460e-03         1.3376630769734566e-02        -2.1748805348364438e-02         2.6952937176341158e-03         9.8727117578907616e-03         1.7582780185316654e-02        -2.7636396417848593e-02        -3.2987434533631372e-03
+28                                     6.7544570550478623e-03         1.8986097537508316e-02        -3.6479713246747897e-02        -1.0234441914277116e-02         4.1909812354596516e-03         2.5732654832957749e-02         3.8307063701283565e-03         3.9906701082694678e-04
+29                                     3.5307029594432833e-02        -8.9454504491730032e-03         3.8791412479001832e-04        -4.2960007054327821e-02        -1.3374913338439985e-02        -2.7868740526664506e-03        -4.0888786096397968e-03        -1.2311163450403658e-03
+30                                    -2.4043675610812718e-01         2.3397445593603263e-02         7.8908723003360617e-02         3.3822569526208085e-01         7.7713006903332688e-02        -3.7263764955436644e-02        -1.8761557343761143e-02        -2.1277587739152986e-03
+31                                    -1.1718788760048128e-01        -2.0217297383785773e-01         4.0813156775917725e-01         1.7082932914729190e-01        -2.6407831584525282e-02        -3.2565007586630546e-01        -1.1382620920526805e-01        -1.6265604986327328e-02
+32                                    -4.2942181194480240e-02        -1.0642900659218821e-01         2.0953927393405547e-01         6.9834474009330530e-02        -2.0348889173340011e-02        -1.6685189820583915e-01         2.4384350295867477e-01         3.5284019206658392e-02
+33                                     2.4852561199914908e-01        -1.1763912230259420e-01         8.3770093918704575e-02        -3.3111985738607730e-01        -1.3863212184951498e-01        -8.9691574849332295e-02         3.3248936222804892e-02         2.8182875404160297e-03
+34                                     1.0324491530760452e-01        -1.8743858134646324e-01         2.8661281675083145e-01        -1.1524170957222198e-01        -9.4301466331781061e-02        -2.4502716056175061e-01        -1.9488171394429674e-01        -2.1149332958798513e-02
+35                                    -2.4326642659293053e-02         1.8290369582009114e-01        -3.1366536839902753e-01         1.2342035138928797e-02         6.3821223341220965e-02         2.5971152717271828e-01        -1.8355382604247777e-01        -1.9913462412898708e-02
+36                                     4.8790663104063242e-02        -8.6526986424783306e-02         1.2918758381560722e-01        -5.6846049225059092e-02        -4.3079140197550318e-02        -1.1862685588525389e-01         3.1578918532571582e-01         3.7702429804880075e-02
+37                                    -7.6039424385714802e-02         1.3089338115382385e-01        -1.9431025910436278e-01         8.6289477461106795e-02         7.4486086494957832e-02         1.7802362824199358e-01         2.6513577559505563e-01         3.2826735621461628e-02
+38                                    -4.0269326439739128e-01         5.3167204096752393e-02         1.0180971503881192e-01         5.3038992054576617e-01         1.4933756637999740e-01        -4.7719348595911829e-02        -1.1840515396923211e-02        -5.3047451764252809e-04
+                                                        32                          33                          34                          35                          36                          37                          38
+
+0                                      1.8156655323446857e-04        -6.6089252143847947e-04        -1.1008258815511947e-07         3.5109742538073389e-07        -1.1536290971770728e-04         1.6233498721736887e-04         1.2205767612544689e-05
+1                                     -2.7989959020728947e-04        -4.3008381829708964e-04         1.9304372871967454e-05        -4.9937636617691959e-05         1.7540682918509065e-04        -2.4615034011630734e-04        -2.1677254401558196e-05
+2                                      1.0460451466507108e-04         4.4843167542403463e-07         4.2824911647094514e-05         1.6156945562720949e-05         2.9688674833088321e-04         2.0814000029079478e-04         2.7365150017334218e-05
+3                                      6.4415806119947601e-03        -4.7373966133609405e-02        -5.9797398531458608e-02         2.3900848844031482e-02         3.0484843947433740e-03         2.6572735517616845e-02         2.3287173655005388e-02
+4                                      1.2853557660308596e-02        -7.1427424387508027e-03        -9.8217302847222500e-03         4.2148943021912298e-03        -5.0091518364132103e-03        -4.0816883868002675e-02        -3.5819358808649282e-02
+5                                      8.8642066974987527e-03         2.1521956575157146e-02         2.6215475662944243e-02        -1.0798002385309357e-02         5.6510208008152957e-03         4.4884871514963905e-02         3.9412952346916462e-02
+6                                     -2.1484283401306314e-01         3.3032207884667342e-01         4.2111256160699662e-01        -1.7025342755399853e-01        -1.8282971723587915e-03         5.3592399798407164e-03         4.1463784896348665e-03
+7                                     -1.1171966040895101e-01         1.8436137125581709e-01         2.2967743865988666e-01        -9.1262497697188166e-02        -2.6169201589595890e-03        -7.3164343135147473e-03        -6.1493762041096491e-03
+8                                      2.4076909070901105e-02        -2.7721961430042900e-02        -4.1234112569461141e-02         1.5532181080308080e-02         9.4959732765527156e-04         8.3324118252543419e-03         6.8240077939834796e-03
+9                                      1.2231476786906199e-01         2.1760642050397699e-01         2.6555868274162603e-01        -1.0399442080680431e-01        -4.2163013715590336e-02        -3.7719363578455761e-01        -3.3019578731270144e-01
+10                                    -1.0079728970499491e-01        -1.9681240349683735e-01        -2.4089835975403434e-01         9.5760562606065330e-02         3.5955261449518466e-02         3.2301865335053104e-01         2.8292386739855013e-01
+11                                     2.9273665113964484e-02         5.4320715596290169e-02         6.7611815125278266e-02        -2.6704783181763284e-02        -9.5439197824066756e-03        -7.6653870698945151e-02        -6.7704796966662317e-02
+12                                     1.7449494878371666e-02         2.0981279407284285e-02         2.3727435063945101e-02        -1.0522895659687028e-02         7.7702067244752974e-03         5.4473338322890370e-02         4.7560405102954208e-02
+13                                     6.3041478624520420e-02         1.0552145328402862e-01         1.2859617203947937e-01        -5.3121851214884712e-02         2.2237689642064511e-02         1.7226802489772447e-01         1.5157365160762604e-01
+14                                    -1.5701694637594762e-01        -2.7834167457459519e-01        -3.3850742702437969e-01         1.3816391459327565e-01        -6.2836104806169926e-02        -4.6719054764755225e-01        -4.1050214972660876e-01
+15                                     1.1781691152433379e-02        -4.0258800134024213e-02         4.6394369492650432e-02         3.2926540939122631e-02        -2.9449673411421379e-02         2.5758819989995293e-02        -2.5054637486542342e-02
+16                                     1.2434704548171228e-02        -1.6393438763952332e-02         1.9045831560460538e-02         1.3980259381365351e-02         4.4987031579559106e-02        -3.8917551275460288e-02         3.8137805112650705e-02
+17                                    -1.4907591336809543e-02        -2.7379977928615101e-02         3.0302732088900480e-02         2.1748790357020296e-02         1.6692444196551148e-02        -1.4237634089787557e-02         1.4086193471877137e-02
+18                                    -2.2515627294638234e-02        -3.9375602604603231e-02         4.5107027264312517e-02         3.1592633677677631e-02         4.1391269241873287e-02        -3.5668165629084030e-02         3.5325933979389414e-02
+19                                     1.5504121494638926e-01         1.9638506621121660e-01        -2.1627105761752125e-01        -1.5675181150813339e-01        -2.8248622661822809e-01         2.4092212781864053e-01        -2.3847493885033863e-01
+20                                     1.6440196569677265e-01         2.1510778442125411e-01        -2.3644201417337130e-01        -1.7055014306887034e-01        -3.1906069422128969e-01         2.7025631493791152e-01        -2.6828349578885430e-01
+21                                     1.6452402666298080e-01         2.0948981749914891e-01        -2.3287871302767199e-01        -1.6313454356870954e-01         3.1334211343103396e-01        -2.7661025634072661e-01         2.6725980017942375e-01
+22                                    -1.3444168370486614e-01        -1.8760542371608488e-01         2.0900724918225078e-01         1.4802709712800025e-01        -2.6348326760537422e-01         2.3259803441264690e-01        -2.2495273663631504e-01
+23                                     5.2154126490200937e-02         7.0389830197491260e-02        -7.7237083074412349e-02        -5.4460793362570432e-02         1.1331940361310361e-01        -1.0133759703135387e-01         9.6701729122116289e-02
+24                                    -2.7931713251147561e-01         3.1534957606170355e-01        -3.6314657589693011e-01        -2.6059626610806985e-01        -2.4416390359685842e-03         5.3324316718296903e-03        -2.7693684781776150e-03
+25                                    -1.6508764281430494e-01         1.9247991566342618e-01        -2.2044458428526573e-01        -1.5586957799771736e-01         1.0240094486054598e-02        -6.6360161911570700e-03         7.4411069653609113e-03
+26                                    -4.2578206254227285e-02         3.4699723033711230e-02        -4.6695055926751258e-02        -3.3030543766676281e-02         3.2077842194643156e-03        -2.9118247510791680e-03         2.5635169446700887e-03
+27                                    -3.9114499798160410e-02        -1.9149869897689745e-02         3.9801611785753562e-03        -3.0629426764355854e-02        -7.9992321018019594e-03        -3.9087451780538737e-03         5.5149566074974834e-03
+28                                     6.2050445211764638e-03        -4.3677059842052189e-02         8.4895542474214616e-03        -6.6404833613534789e-02         1.2684689213065359e-02         5.8244085882234687e-03        -8.6963885989289509e-03
+29                                    -5.8769929686088565e-03         5.9962727075636574e-03        -1.4964117864090843e-03         8.8844101505610243e-03         6.6089412033497288e-02         3.1817874389637624e-02        -4.5504924625853059e-02
+30                                    -2.8548027175327582e-02         1.0103538470047024e-02        -2.8190387808001678e-03         1.4606288088369302e-02         2.3908873066714919e-02         1.1163793844458378e-02        -1.6485086453333620e-02
+31                                    -1.6542346604929795e-01         1.1039308417079295e-01        -2.2293026232850108e-02         1.6202758746155177e-01         2.2330675101103983e-01         1.1077828339820016e-01        -1.5382250390076518e-01
+32                                     3.5540002712386365e-01        -2.5042041850822738e-01         4.9999565065903626e-02        -3.7211358412468104e-01        -4.5889842344865223e-01        -2.2569914847554867e-01         3.1674692914889541e-01
+33                                     4.7512146599889712e-02        -4.3219840675690811e-02         8.8369486064309079e-03        -6.4604875731987810e-02         7.4281568347653315e-02         3.4360979690141687e-02        -5.0874651062488785e-02
+34                                    -2.8418260356826525e-01         1.9318334517285712e-01        -3.4818558124063780e-02         2.8566004633889791e-01        -3.7868269367329116e-01        -1.7697524034567902e-01         2.5951116687900050e-01
+35                                    -2.6849239280977244e-01         1.8826917262931028e-01        -3.4684373821598419e-02         2.8077591348920650e-01        -3.4222383365872211e-01        -1.6129073237572680e-01         2.3532119010195257e-01
+36                                     4.3677705154498825e-01         2.7143789909933147e-01        -5.3215117689673144e-02         4.1473031648221853e-01        -8.1196499531435164e-04        -3.1964348444704941e-03         1.0034101008421492e-03
+37                                     3.7690646099046377e-01         2.1620039143146039e-01        -4.4218617254794507e-02         3.4151579606948468e-01         2.6293443439291122e-03        -4.0585605343987060e-04        -1.3866497766593991e-03
+38                                    -1.8394113123724663e-02        -7.9643090009827860e-03         2.5093822993831397e-04        -1.4458401617026670e-02         1.2226015994611780e-02         5.7852855099586658e-03        -7.7643501781491375e-03
+$End
+$Calculation_Info
+   &GeometryIndex 6
+   &Mult [&Type "Integer"] 1
+   &Charge [&Type "Integer"] 0
+   &NumOfAtoms [&Type "Integer"] 13
+   &NumOfElectrons [&Type "Integer"] 42
+   &NumOfBasisFuncts [&Type "Integer"] 105
+   &NumOfAuxCBasisFuncts [&Type "Integer"] 0
+   &NumOfAuxJBasisFuncts [&Type "Integer"] 297
+   &NumOfAuxJKBasisFuncts [&Type "Integer"] 0
+   &NumOfCABSBasisFuncts [&Type "Integer"] 0
+$End
+$Calculation_Timings
+   &GeometryIndex 6
+   &GTOINT [&Type "Double"]       8.6559859999999844e+00
+   &SCF [&Type "Double"]       1.2299306000000001e+01
+   &SCFGRAD [&Type "Double"]       3.4063870000001089e+00
+   &GSTEP [&Type "Double"]       2.5748000000135107e-02
+   &PROPINT [&Type "Double"]       4.4513080000000400e+00
+   &RESPONSE [&Type "Double"]       5.6858150000000478e+00
+   &PROP [&Type "Double"]       1.6123000000000047e+00
+   &SUM [&Type "Double"]       3.6136850000000322e+01
+$End

@@ -1,0 +1,35 @@
+Starting job 3286479 on c1-13 on Olivia at Mon Dec 7 14:02:26 CET 2026
+
+step 1: ni_complexes_pbe-d4_def2svp_Compound_1.xyz -> /cluster/projects/nn14654k/ylvaos/TPhP_bsse/Ni-compexes/xyz/opt_Ni-2CO-2PH3.xyz
+step 2: ni_complexes_pbe-d4_def2svp_Compound_2.xyz -> /cluster/projects/nn14654k/ylvaos/TPhP_bsse/Ni-compexes/xyz/opt_Ni-2CO-2PMe3.xyz
+step 3: ni_complexes_pbe-d4_def2svp_Compound_3.xyz -> /cluster/projects/nn14654k/ylvaos/TPhP_bsse/Ni-compexes/xyz/opt_Ni-2CO-PH3.xyz
+step 4: ni_complexes_pbe-d4_def2svp_Compound_4.xyz -> /cluster/projects/nn14654k/ylvaos/TPhP_bsse/Ni-compexes/xyz/opt_Ni-2CO-PMe3.xyz
+step 5: ni_complexes_pbe-d4_def2svp_Compound_5.xyz -> /cluster/projects/nn14654k/ylvaos/TPhP_bsse/Ni-compexes/xyz/opt_Ni-3CO-PH3.xyz
+step 6: ni_complexes_pbe-d4_def2svp_Compound_6.xyz -> /cluster/projects/nn14654k/ylvaos/TPhP_bsse/Ni-compexes/xyz/opt_Ni-3CO-PMe3.xyz
+step 7: ni_complexes_pbe-d4_def2svp_Compound_7.xyz -> /cluster/projects/nn14654k/ylvaos/TPhP_bsse/Ni-compexes/xyz/opt_Ni-3CO.xyz
+step 8: ni_complexes_pbe-d4_def2svp_Compound_8.xyz -> /cluster/projects/nn14654k/ylvaos/TPhP_bsse/Ni-compexes/xyz/opt_PH3.xyz
+step 9: ni_complexes_pbe-d4_def2svp_Compound_9.xyz -> /cluster/projects/nn14654k/ylvaos/TPhP_bsse/Ni-compexes/xyz/opt_PMe3.xyz
+
+Job 3286479 consumed 9.4 billing hours and 0.0 GPU hours from project nn14654k.
+
+Submitted 2026-12-07T14:02:11; waited 15.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 20.0 hours
+Elapsed wallclock time:   17.1 minutes
+
+Job exited normally.
+
+Task and CPU statistics:
+ID             CPUs  Tasks  CPU util                Start   Elapsed  Exit status
+3286479          32            0.0 %  2026-12-07T14:02:26  1026.0 s  0
+3286479.batch    32      1    53.8 %  2026-12-07T14:02:26  1026.0 s  0
+
+Used CPU time:   4.9 CPU hours
+Unused CPU time: 4.2 CPU hours
+
+Memory statistics, in GiB:
+ID              Alloc   Usage
+3286479          96.0        
+3286479.batch    96.0     9.9
+
+Job 3286479 completed at Mon Dec 7 14:19:33 CET 2026
