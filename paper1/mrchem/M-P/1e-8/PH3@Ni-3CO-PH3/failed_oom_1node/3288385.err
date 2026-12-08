@@ -1,0 +1,10 @@
+[2026-12-07T19:31:30.878] error: Detected 1 oom_kill event in StepId=3288385.0. Some of the step tasks have been OOM Killed.
+srun: error: c1-57: task 3: Out Of Memory
+srun: Terminating StepId=3288385.0
+[2026-12-07T19:31:30.994] error: *** STEP 3288385.0 ON c1-57 CANCELLED AT 2026-12-07T19:31:30 DUE TO TASK FAILURE ***
+[2026-12-07T19:31:32.783] error:  mpi/pmix_v5: _errhandler: c1-57 [0]: pmixp_client_v2.c:226: Error handler invoked: status = -61, source = [slurm.pmix.3288385.0:3]
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; sys.exit(0 if json.load(open('PH3@Ni-3CO-PH3.json'))['output']['success'] else 1)
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'output'

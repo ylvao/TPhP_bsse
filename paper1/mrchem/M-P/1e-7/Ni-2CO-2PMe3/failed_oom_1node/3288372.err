@@ -1,0 +1,31 @@
+[c1-14:576621] *** Process received signal ***
+[c1-14:576621] Signal: Bus error (7)
+[c1-14:576621] Signal code: Non-existent physical address (2)
+[c1-14:576621] Failing at address: 0x144737a84610
+[c1-14:576621] [ 0] /lib64/libc.so.6(+0x57980)[0x14b851376980]
+[c1-14:576621] [ 1] /lib64/libc.so.6(+0x197199)[0x14b8514b6199]
+[c1-14:576621] [ 2] /cluster/software/NRIS/zen5/software/OpenMPI/5.0.7-GCC-14.2.0/lib/libopen-pal.so.80(mca_smsc_xpmem_copy_from+0x62)[0x14b8511a5b82]
+[c1-14:576621] [ 3] /cluster/software/NRIS/zen5/software/OpenMPI/5.0.7-GCC-14.2.0/lib/libopen-pal.so.80(mca_btl_sm_get+0x4f)[0x14b85119318f]
+[c1-14:576621] [ 4] /cluster/software/NRIS/zen5/software/OpenMPI/5.0.7-GCC-14.2.0/lib/libmpi.so.40(mca_pml_ob1_recv_request_get_frag+0x6a)[0x14b851afdbca]
+[c1-14:576621] [ 5] /cluster/software/NRIS/zen5/software/OpenMPI/5.0.7-GCC-14.2.0/lib/libmpi.so.40(mca_pml_ob1_recv_request_progress_rget+0x307)[0x14b851afe287]
+[c1-14:576621] [ 6] /cluster/software/NRIS/zen5/software/OpenMPI/5.0.7-GCC-14.2.0/lib/libmpi.so.40(mca_pml_ob1_recv_req_start+0x50d)[0x14b851b00bed]
+[c1-14:576621] [ 7] /cluster/software/NRIS/zen5/software/OpenMPI/5.0.7-GCC-14.2.0/lib/libmpi.so.40(mca_pml_ob1_recv+0x122)[0x14b851af2b52]
+[c1-14:576621] [ 8] /cluster/software/NRIS/zen5/software/OpenMPI/5.0.7-GCC-14.2.0/lib/libmpi.so.40(PMPI_Recv+0x167)[0x14b85199d447]
+[c1-14:576621] [ 9] /cluster/projects/nn14654k/ylvaos/mrchem/install/bin/../lib64/libmrcpp.so.1(_ZN5mrcpp4Bank4openEv+0xf81)[0x14b851f78d91]
+[c1-14:576621] [10] /cluster/projects/nn14654k/ylvaos/mrchem/install/bin/../lib64/libmrcpp.so.1(_ZN5mrcpp3mpi10initializeEv+0x95c)[0x14b851f7ecbc]
+[c1-14:576621] [11] /cluster/projects/nn14654k/ylvaos/mrchem/install/bin/mrchem.x[0x4b59af]
+[c1-14:576621] [12] /cluster/projects/nn14654k/ylvaos/mrchem/install/bin/mrchem.x[0x435ed7]
+[c1-14:576621] [13] /lib64/libc.so.6(+0x40eec)[0x14b85135feec]
+[c1-14:576621] [14] /lib64/libc.so.6(__libc_start_main+0x87)[0x14b85135ffb5]
+[c1-14:576621] [15] /cluster/projects/nn14654k/ylvaos/mrchem/install/bin/mrchem.x[0x439951]
+[c1-14:576621] *** End of error message ***
+[2026-12-07T19:18:31.642] error: Detected 1 oom_kill event in StepId=3288372.0. Some of the step tasks have been OOM Killed.
+srun: error: c1-14: task 3: Out Of Memory
+srun: Terminating StepId=3288372.0
+[2026-12-07T19:18:31.759] error: *** STEP 3288372.0 ON c1-14 CANCELLED AT 2026-12-07T19:18:31 DUE TO TASK FAILURE ***
+[2026-12-07T19:18:34.880] error:  mpi/pmix_v5: _errhandler: c1-14 [0]: pmixp_client_v2.c:226: Error handler invoked: status = -61, source = [slurm.pmix.3288372.0:3]
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; sys.exit(0 if json.load(open('Ni-2CO-2PMe3.json'))['output']['success'] else 1)
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'output'

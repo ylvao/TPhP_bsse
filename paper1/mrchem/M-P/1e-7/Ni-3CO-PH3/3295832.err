@@ -1,0 +1,17 @@
+[2026-12-08T10:36:18.640] error: *** STEP 3295832.0 ON c1-73 CANCELLED AT 2026-12-08T10:36:18 DUE TO TASK FAILURE ***
+srun: error: c1-248: task 12: Terminated
+srun: Terminating StepId=3295832.0
+srun: error: c1-111: tasks 5-7: Terminated
+srun: error: c1-149: tasks 9-11: Terminated
+srun: error: c1-73: tasks 1-3: Terminated
+srun: error: c1-149: task 8: Terminated
+srun: error: c1-73: task 0: Terminated
+srun: error: c1-111: task 4: Terminated
+srun: error: c1-248: task 13: Exited with exit code 16
+srun: error: c1-248: tasks 14-15: Terminated
+srun: Force Terminated StepId=3295832.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; sys.exit(0 if json.load(open('Ni-3CO-PH3.json'))['output']['success'] else 1)
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'output'

@@ -1,0 +1,5 @@
+# O-CP: Boys-Bernardi CP, Ni-2CO-2PH3 -> Ni-2CO-PH3 + PH3, pcseg-1
+ 
+%pal nprocs 32 end
+ %maxcore 2250
+ 

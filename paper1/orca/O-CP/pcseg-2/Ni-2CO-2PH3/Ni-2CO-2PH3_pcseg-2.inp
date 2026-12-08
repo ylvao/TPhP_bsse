@@ -1,0 +1,74 @@
+# O-CP: Boys-Bernardi CP, Ni-2CO-2PH3 -> Ni-2CO-PH3 + PH3, pcseg-2
+# LibXC PBE, RI off, DefGrid3, VeryTightSCF, no dispersion; %loc except ghost steps
+%pal nprocs 32 end
+%maxcore 2250
+
+%Compound
+
+# ---- relaxed fragments
+New_Step
+  ! LibXC(PBE) NoRI pcseg-2 VeryTightSCF DefGrid3 NoAutoStart
+  %id "Ni-2CO-PH3"
+  %loc
+    LocMet NEWBOYS
+    Occ true
+  end
+  *xyzfile 0 1 ../../../../geom/opt/Ni-2CO-PH3.xyz
+Step_End
+
+New_Step
+  ! LibXC(PBE) NoRI pcseg-2 VeryTightSCF DefGrid3 NoAutoStart
+  %id "PH3"
+  %loc
+    LocMet NEWBOYS
+    Occ true
+  end
+  *xyzfile 0 1 ../../../../geom/opt/PH3.xyz
+Step_End
+
+# ---- complex
+New_Step
+  ! LibXC(PBE) NoRI pcseg-2 VeryTightSCF DefGrid3 NoAutoStart
+  %id "Ni-2CO-2PH3"
+  %loc
+    LocMet NEWBOYS
+    Occ true
+  end
+  *xyzfile 0 1 ../../../../geom/opt/Ni-2CO-2PH3.xyz
+Step_End
+
+# ---- frozen fragments, own basis
+New_Step
+  ! LibXC(PBE) NoRI pcseg-2 VeryTightSCF DefGrid3 NoAutoStart
+  %id "Ni-2CO-PH3@Ni-2CO-2PH3"
+  %loc
+    LocMet NEWBOYS
+    Occ true
+  end
+  *xyzfile 0 1 ../../../../geom/frozen/Ni-2CO-PH3@Ni-2CO-2PH3.xyz
+Step_End
+
+New_Step
+  ! LibXC(PBE) NoRI pcseg-2 VeryTightSCF DefGrid3 NoAutoStart
+  %id "PH3@Ni-2CO-2PH3"
+  %loc
+    LocMet NEWBOYS
+    Occ true
+  end
+  *xyzfile 0 1 ../../../../geom/frozen/PH3@Ni-2CO-2PH3.xyz
+Step_End
+
+# ---- frozen fragments, complex basis (ghost atoms)
+New_Step
+  ! LibXC(PBE) NoRI pcseg-2 VeryTightSCF DefGrid3 NoAutoStart
+  %id "Ni-2CO-PH3@Ni-2CO-2PH3_ghost"
+  *xyzfile 0 1 ../../../../geom/ghost/Ni-2CO-PH3@Ni-2CO-2PH3_ghost.xyz
+Step_End
+
+New_Step
+  ! LibXC(PBE) NoRI pcseg-2 VeryTightSCF DefGrid3 NoAutoStart
+  %id "PH3@Ni-2CO-2PH3_ghost"
+  *xyzfile 0 1 ../../../../geom/ghost/PH3@Ni-2CO-2PH3_ghost.xyz
+Step_End
+
+End

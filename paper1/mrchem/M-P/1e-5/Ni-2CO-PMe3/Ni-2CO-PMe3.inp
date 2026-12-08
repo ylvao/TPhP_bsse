@@ -1,0 +1,70 @@
+# M-P: MRChem precision pilot, Ni-2CO-PMe3, world_prec 1e-5
+# PBE via Libxc (IDs 101 + 130), no dispersion, non-relativistic, restricted
+world_prec = 1.0e-05
+world_unit = angstrom
+
+MPI {
+  omp_threads = 16
+  bank_size = 4
+  numerically_exact = false
+  share_nuclear_potential = true
+  share_coulomb_potential = true
+}
+
+WaveFunction {
+  method = DFT
+  restricted = true
+}
+
+DFT {
+  xc_library = libxc
+$functionals
+XC_GGA_X_PBE 1.0
+XC_GGA_C_PBE 1.0
+$end
+}
+
+SCF {
+  run = true
+  localize = true
+  guess_type = gto
+  guess_prec = 1.0e-05
+  start_prec = 1.0e-05
+  final_prec = 1.0e-05
+  energy_thrs = 1.0e-05
+  write_orbitals = true
+  path_orbitals = orbitals
+  write_checkpoint = true
+  path_checkpoint = checkpoint
+}
+
+Files {
+  guess_basis = "initial_guess/mrchem.bas"
+  guess_gto_p = "initial_guess/mrchem.mop"
+}
+
+Molecule {
+  translate = false
+  charge = 0
+  multiplicity = 1
+$coords
+P       1.996184128559     0.523770198206    -0.014318760398
+Ni      0.403626901220    -0.989076903365    -0.005961095904
+C       1.914664017783     1.862957680299     1.257478697288
+H       2.785855539875     2.548350948266     1.200375190430
+H       0.984190494936     2.447055856637     1.113191048255
+H       1.871476748651     1.399759222581     2.262659027221
+C       2.276100783020     1.493482862424    -1.563119081837
+H       2.463772148305     0.788777532382    -2.396855394685
+H       1.358427509632     2.065640200361    -1.804580190373
+H       3.129680056185     2.197038182546    -1.471161122498
+C       3.665670164266    -0.207400411403     0.294047829328
+H       3.661518972387    -0.724484526061     1.273475075341
+H       3.886364340556    -0.957198084606    -0.490748658167
+H       4.457906850582     0.569593941702     0.291807804981
+C      -0.041641942538    -1.773422872374    -1.516537962884
+C      -0.253809367377    -1.500468417383     1.543518377989
+O      -0.337403696040    -2.345951660775    -2.486870338024
+O      -0.685193650002    -1.896503749437     2.550489553937
+$end
+}

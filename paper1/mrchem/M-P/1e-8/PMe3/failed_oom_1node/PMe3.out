@@ -1,0 +1,166 @@
+WARNING: MPI rank 1 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 2 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 4 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 5 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 6 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 7 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 8 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 9 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 10 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 11 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 12 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 13 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 14 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 15 will use 16 but only 8 procs are accessible
+Warning: recommended number of threads is 8
+setting number of threads to omp_threads, 16
+WARNING: MPI rank 0 will use 16 but only 8 procs are accessible
+WARNING: MPI rank 3 will use 16 but only 8 procs are accessible
+                                                                           
+                                                                           
+***************************************************************************
+***                                                                     ***
+***                                                                     ***
+***          __  __ ____   ____ _                                       ***
+***         |  \/  |  _ \ / ___| |__   ___ _ __ ___                     ***
+***         | |\/| | |_) | |   | '_ \ / _ \ '_ ` _ \                    ***
+***         | |  | |  _ <| |___| | | |  __/ | | | | |                   ***
+***         |_|  |_|_| \_\\____|_| |_|\___|_| |_| |_|                   ***
+***                                                                     ***
+***         VERSION            1.2.0-alpha                              ***
+***                                                                     ***
+***         Git branch         master                                   ***
+***         Git commit hash    fcd6713e4cccd6842626                     ***
+***         Git commit author  Marcus Takvam Lexander                   ***
+***         Git commit date    Wed Dec 2 11:37:56 2026 +0100            ***
+***                                                                     ***
+***         Contact: luca.frediani@uit.no                               ***
+***                                                                     ***
+***         Radovan Bast            Magnar Bjorgve                      ***
+***         Roberto Di Remigio      Antoine Durdek                      ***
+***         Luca Frediani           Gabriel Gerez                       ***
+***         Stig Rune Jensen        Jonas Juselius                      ***
+***         Rune Monstad            Peter Wind                          ***
+***                                                                     ***
+***************************************************************************
+
+---------------------------------------------------------------------------
+
+ MPI processes           :        (4 bank)                              16
+ OpenMP threads          :                                              16
+ Total cores             :                                             196
+                                                                           
+---------------------------------------------------------------------------
+
+
+---------------------------------------------------------------------------
+
+ MRCPP version         : 1.6.0-alpha
+ Git branch            : HEAD
+ Git commit hash       : f73b863d3af98b9bae45
+ Git commit author     : Valentyn113
+ Git commit date       : Tue Sep 15 14:24:48 2026 +0200
+
+ Linear algebra        : EIGEN v3.4.0
+ Parallelization       : MPI/OpenMP (16 threads)
+
+---------------------------------------------------------------------------
+
+
+                                                                           
+===========================================================================
+                         MultiResolution Analysis
+---------------------------------------------------------------------------
+ polynomial order      : 12
+ polynomial type       : Interpolating
+---------------------------------------------------------------------------
+ total boxes           : 8
+ boxes                 : [          2           2           2 ]
+ unit lengths          : [   64.00000    64.00000    64.00000 ]
+ scaling factor        : [    1.00000     1.00000     1.00000 ]
+ lower bounds          : [  -64.00000   -64.00000   -64.00000 ]
+ upper bounds          : [   64.00000    64.00000    64.00000 ]
+ total length          : [  128.00000   128.00000   128.00000 ]
+===========================================================================
+
+
+                                                                           
+***************************************************************************
+***                                                                     ***
+***                        Initializing Molecule                        ***
+***                                                                     ***
+***************************************************************************
+                                                                           
+                                                                           
+===========================================================================
+                                 Molecule
+---------------------------------------------------------------------------
+ Charge                  :                                               0
+ Multiplicity            :                                               1
+---------------------------------------------------------------------------
+    N    Atom            :               x               y               z
+---------------------------------------------------------------------------
+    0       P            :        3.383252        1.079181        0.006568
+    1       C            :        3.654444        3.759229        2.281237
+    2       H            :        5.485836        4.774250        2.120655
+    3       H            :        2.097240        5.120402        1.945528
+    4       H            :        3.452416        3.037206        4.237825
+    5       C            :        4.292709        2.772123       -2.949174
+    6       H            :        4.522288        1.386296       -4.503930
+    7       H            :        2.759730        4.090556       -3.498772
+    8       H            :        6.077841        3.858775       -2.743032
+    9       C            :        6.446690       -0.528957        0.684027
+   10       H            :        6.360589       -1.424859        2.576217
+   11       H            :        6.761900       -2.050292       -0.721883
+   12       H            :        8.081206        0.788500        0.633198
+---------------------------------------------------------------------------
+ Center of mass          :        4.254013        1.646430        0.005821
+===========================================================================
+
+
+                                                                           
+                                                                           
+***************************************************************************
+***                                                                     ***
+***                           XC Functional                             ***
+***                                                                     ***
+***************************************************************************
+
+Using Libxc (version 7.1.2) to evaluate density functionals. Libxc is free
+software. It is distributed under the Mozilla Public License, version 2.0.
+For more information, please check the Libxc manual. You should cite
+
+S. Lehtola, C. Steigemann, M. J. T. Oliveira, and M. A. L. Marques, 
+SoftwareX 7, 1–5 (2018) DOI: 10.1016/j.softx.2017.11.002
+
+when reporting the results of your calculation in a scientific article.
+
+Libxc functionals used in this calculation:
+  - gga_x_pbe (ID 101): Perdew, Burke & Ernzerhof
+     * J. P. Perdew, K. Burke, and M. Ernzerhof,  Phys. Rev. Lett. 77, 3865
+       (1996), DOI:10.1103/PhysRevLett.77.3865
+     * J. P. Perdew, K. Burke, and M. Ernzerhof,  Phys. Rev. Lett. 78, 1396
+       (1997), DOI:10.1103/PhysRevLett.78.1396
+  - gga_c_pbe (ID 130): Perdew, Burke & Ernzerhof
+     * J. P. Perdew, K. Burke, and M. Ernzerhof,  Phys. Rev. Lett. 77, 3865
+       (1996), DOI:10.1103/PhysRevLett.77.3865
+     * J. P. Perdew, K. Burke, and M. Ernzerhof,  Phys. Rev. Lett. 78, 1396
+       (1997), DOI:10.1103/PhysRevLett.78.1396
+                                                                           
+***************************************************************************
+***                                                                     ***
+***                Computing Initial Guess Wavefunction                 ***
+***                                                                     ***
+***************************************************************************
+                                                                           
+                                                                           
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+ Calculation             : Compute initial orbitals
+ Method                  : Project GTO molecular orbitals
+ Precision               : 1.00000e-08
+ Screening               : 1.20000e+01 StdDev
+ Restricted              : True
+ MO file                 : initial_guess/mrchem.mop
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+

@@ -1,0 +1,14 @@
+[2026-12-08T10:34:45.152] error: *** STEP 3295833.0 ON c1-74 CANCELLED AT 2026-12-08T10:34:45 DUE TO TASK FAILURE ***
+srun: error: c1-76: task 12: Terminated
+srun: Terminating StepId=3295833.0
+srun: error: c1-77: tasks 4-6: Terminated
+srun: error: c1-75: tasks 8-11: Terminated
+srun: error: c1-74: tasks 0-3: Terminated
+srun: error: c1-77: task 7: Terminated
+srun: error: c1-76: tasks 13-15: Terminated
+srun: Force Terminated StepId=3295833.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; sys.exit(0 if json.load(open('Ni-3CO-PMe3.json'))['output']['success'] else 1)
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'output'

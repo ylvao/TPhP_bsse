@@ -1,0 +1,7 @@
+    ! LibXC(PBE) NoRI pcseg-2 VeryTightSCF DefGrid3 NoAutoStart
+    %id "PH3@Ni-3CO-PH3"
+    %loc
+      LocMet NEWBOYS
+      Occ true
+    end
+    *xyzfile 0 1 ../../../../geom/frozen/PH3@Ni-3CO-PH3.xyz

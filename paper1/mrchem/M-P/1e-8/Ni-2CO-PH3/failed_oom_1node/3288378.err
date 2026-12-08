@@ -1,0 +1,9 @@
+[2026-12-07T19:30:39.736] error: Detected 1 oom_kill event in StepId=3288378.0. Some of the step tasks have been OOM Killed.
+srun: error: c1-70: task 8: Out Of Memory
+srun: Terminating StepId=3288378.0
+[2026-12-07T19:30:39.855] error: *** STEP 3288378.0 ON c1-70 CANCELLED AT 2026-12-07T19:30:39 DUE TO TASK FAILURE ***
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; sys.exit(0 if json.load(open('Ni-2CO-PH3.json'))['output']['success'] else 1)
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'output'

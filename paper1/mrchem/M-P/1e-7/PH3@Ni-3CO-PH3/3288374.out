@@ -1,0 +1,28 @@
+Starting job 3288374 on c1-22 on Olivia at Mon Dec 7 18:52:11 CET 2026
+
+
+Job 3288374 consumed 42.8 billing hours and 0.0 GPU hours from project nn14654k.
+
+Submitted 2026-12-07T17:49:35; waited 1.0 hours in the queue after becoming eligible to run.
+
+Requested wallclock time: 12.0 hours
+Elapsed wallclock time:   10.0 minutes
+
+Job exited normally.
+
+Task and CPU statistics:
+ID                CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+3288374            256            0.0 %  2026-12-07T18:52:11  602.0 s  0
+3288374.batch      256      1     0.0 %  2026-12-07T18:52:11  602.0 s  0
+3288374.mrchem.x   256     16    17.3 %  2026-12-07T18:52:14  599.0 s  0
+
+Used CPU time:   7.4 CPU hours
+Unused CPU time: 1.5 CPU days
+
+Memory statistics, in GiB:
+ID                 Alloc   Usage
+3288374            700.0        
+3288374.batch      700.0     0.1
+3288374.mrchem.x   700.0   145.2
+
+Job 3288374 completed at Mon Dec 7 19:02:14 CET 2026

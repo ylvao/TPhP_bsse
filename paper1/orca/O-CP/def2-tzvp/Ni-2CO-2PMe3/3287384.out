@@ -1,0 +1,26 @@
+Starting job 3287384 on c1-63 on Olivia at Mon Dec 7 15:32:05 CET 2026
+
+
+Job 3287384 consumed 2.9 billing hours and 0.0 GPU hours from project nn14654k.
+
+Submitted 2026-12-07T15:31:57; waited 8.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 2.0 hours
+Elapsed wallclock time:   5.3 minutes
+
+Job exited normally.
+
+Task and CPU statistics:
+ID             CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+3287384          32            0.0 %  2026-12-07T15:32:05  316.0 s  0
+3287384.batch    32      1    89.8 %  2026-12-07T15:32:05  316.0 s  0
+
+Used CPU time:   2.5 CPU hours
+Unused CPU time: 17.2 CPU minutes
+
+Memory statistics, in GiB:
+ID              Alloc   Usage
+3287384          96.0        
+3287384.batch    96.0     5.3
+
+Job 3287384 completed at Mon Dec 7 15:37:21 CET 2026

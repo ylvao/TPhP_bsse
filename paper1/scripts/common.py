@@ -63,3 +63,67 @@ exit 0
     run.write_text(text)
     run.chmod(0o755)
     return run
+
+
+# ---------------------------------------------------------------- MRChem
+MRCHEM_ROOT = ROOT.parent.parent / "mrchem"                       # /cluster/projects/nn14654k/ylvaos/mrchem
+MRCHEM_EXE = MRCHEM_ROOT / "install" / "bin" / "mrchem"
+FROM_ORCA = MRCHEM_ROOT / "tools" / "initial_guess" / "from_orca.py"
+ORCA_2JSON = Path(ORCA_EXE).parent / "orca_2json"
+MRCHEM_ROOT_DIR = ROOT / "mrchem"
+# MPI layout (decision M-P-5, revised M-P-5b): always 16 ranks with a bank of 4;
+# the number of nodes (and so ranks per node and threads per rank) is set per level.
+MR_RANKS, MR_THREADS, MR_BANK = 16, 16, 4                         # 1-node default layout
+
+
+def write_mrchem_runscript(jobdir: Path, inp_name: str, job_name: str, walltime: str,
+                           nodes: int = 1, ranks_per_node: int = MR_RANKS,
+                           threads: int = MR_THREADS, partition: str = "small") -> Path:
+    """SLURM script based on old_project/runscripts/olivia/olivia_mrchem.sh.
+    Whole nodes with all their memory (--exclusive --mem=0): most MRChem memory is
+    replicated per rank (density/XC functions), so the memory per node is set by
+    ranks_per_node. The mrchem launcher itself writes <base>.out (do not redirect
+    again), stderr goes to %j.err. checkpoint/ is kept unless the run succeeded
+    (restart with guess_type = chk). Exits non-zero unless the JSON reports success."""
+    base = Path(inp_name).stem
+    # 'large' is always whole nodes (Exclusive=NODE, all memory) and refuses --mem
+    whole_node = ("#SBATCH --exclusive\n#SBATCH --mem=0" if partition == "small"
+                  else "# partition large: whole nodes with all memory (no --mem allowed)")
+    text = f"""#!/bin/sh
+#SBATCH --account=nn14654k
+#SBATCH --partition={partition}
+#SBATCH --output={jobdir}/%j.out
+#SBATCH --error={jobdir}/%j.err
+
+#SBATCH --job-name={job_name}
+#SBATCH --time={walltime}
+#SBATCH --nodes={nodes}
+#SBATCH --ntasks-per-node={ranks_per_node}
+#SBATCH --cpus-per-task={threads}
+{whole_node}
+export OMP_NUM_THREADS={threads}
+export SRUN_CPUS_PER_TASK=$SLURM_CPUS_PER_TASK      # srun must give each rank its {threads} cores
+
+# Modules (as mrchem/tools/olivia.env, the environment MRChem was built with)
+module --force purge --silent
+module load NRIS/CPU
+module load GCC/14.2.0
+module load Python/3.13.1-GCCcore-14.2.0
+module load OpenMPI/5.0.7-GCC-14.2.0
+export CMAKE_TLS_VERIFY=0
+
+cd "{jobdir}" || exit 1
+
+{MRCHEM_EXE} --launcher='srun --distribution=block:block' "{base}.inp"
+
+rm -rf plots
+if python3 -c "import json,sys; sys.exit(0 if json.load(open('{base}.json'))['output']['success'] else 1)"; then
+    rm -rf checkpoint
+    exit 0
+fi
+exit 1
+"""
+    run = jobdir / f"run_{base}.sh"
+    run.write_text(text)
+    run.chmod(0o755)
+    return run

@@ -1,0 +1,9 @@
+[2026-12-07T19:48:46.567] error: Detected 1 oom_kill event in StepId=3288377.0. Some of the step tasks have been OOM Killed.
+srun: error: c1-52: task 5: Out Of Memory
+srun: Terminating StepId=3288377.0
+[2026-12-07T19:48:46.687] error: *** STEP 3288377.0 ON c1-52 CANCELLED AT 2026-12-07T19:48:46 DUE TO TASK FAILURE ***
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; sys.exit(0 if json.load(open('PMe3.json'))['output']['success'] else 1)
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'output'

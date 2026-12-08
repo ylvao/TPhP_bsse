@@ -1,0 +1,16 @@
+[2026-12-08T10:35:28.617] error: *** STEP 3295830.0 ON c1-165 CANCELLED AT 2026-12-08T10:35:28 DUE TO TASK FAILURE ***
+srun: error: c1-182: task 12: Terminated
+srun: Terminating StepId=3295830.0
+srun: error: c1-170: tasks 9-11: Terminated
+srun: error: c1-166: tasks 5-7: Terminated
+srun: error: c1-165: tasks 1-3: Terminated
+srun: error: c1-170: task 8: Terminated
+srun: error: c1-165: task 0: Terminated
+srun: error: c1-166: task 4: Terminated
+srun: error: c1-182: tasks 13-15: Terminated
+srun: Force Terminated StepId=3295830.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; sys.exit(0 if json.load(open('Ni-2CO-PH3.json'))['output']['success'] else 1)
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'output'

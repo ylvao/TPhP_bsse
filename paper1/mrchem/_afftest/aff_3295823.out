@@ -1,0 +1,50 @@
+Starting job 3295823 on c1-27 on Olivia at Tue Dec 8 10:22:45 CET 2026
+
+A: plain srun with SRUN_CPUS_PER_TASK
+0 16
+1 16
+2 16
+B: srun -c 16 --cpu-bind=cores
+0 16
+1 16
+2 16
+C: block:block + --hint=nomultithread
+0 16
+1 16
+2 16
+D: --cpu-bind=none
+0 256
+1 256
+2 256
+
+Job 3295823 consumed 0.4 billing hours and 0.0 GPU hours from project nn14654k.
+
+Submitted 2026-12-08T10:22:41; waited 3.0 seconds in the queue after becoming eligible to run.
+
+Requested wallclock time: 5.0 minutes
+Elapsed wallclock time:   5.0 seconds
+
+Job exited normally.
+
+Task and CPU statistics:
+ID               CPUs  Tasks  CPU util                Start  Elapsed  Exit status
+3295823           256            0.0 %  2026-12-08T10:22:44    5.0 s  0
+3295823.batch     256      1     0.0 %  2026-12-08T10:22:44    5.0 s  0
+3295823.python3   256     16     0.3 %  2026-12-08T10:22:46    1.0 s  0
+3295823.python3   256     16     0.0 %  2026-12-08T10:22:47    0.0 s  0
+3295823.python3   256     16     0.2 %  2026-12-08T10:22:47    1.0 s  0
+3295823.python3   256     16     0.2 %  2026-12-08T10:22:48    1.0 s  0
+
+Used CPU time:   2.8 CPU seconds
+Unused CPU time: 21.3 CPU minutes
+
+Memory statistics, in GiB:
+ID                Alloc   Usage
+3295823           700.0        
+3295823.batch     700.0     0.0
+3295823.python3   700.0     0.1
+3295823.python3   700.0     0.1
+3295823.python3   700.0     0.1
+3295823.python3   700.0     0.1
+
+Job 3295823 completed at Tue Dec 8 10:22:49 CET 2026

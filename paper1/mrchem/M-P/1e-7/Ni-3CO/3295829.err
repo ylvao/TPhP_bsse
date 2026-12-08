@@ -1,0 +1,14 @@
+[2026-12-08T10:32:47.870] error: *** STEP 3295829.0 ON c1-114 CANCELLED AT 2026-12-08T10:32:47 DUE TO TASK FAILURE ***
+srun: error: c1-125: task 12: Terminated
+srun: Terminating StepId=3295829.0
+srun: error: c1-122: tasks 8-11: Terminated
+srun: error: c1-121: tasks 4-7: Terminated
+srun: error: c1-114: tasks 0-3: Terminated
+srun: error: c1-125: tasks 13,15: Terminated
+srun: error: c1-125: task 14: Exited with exit code 16
+srun: Force Terminated StepId=3295829.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; sys.exit(0 if json.load(open('Ni-3CO.json'))['output']['success'] else 1)
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'output'

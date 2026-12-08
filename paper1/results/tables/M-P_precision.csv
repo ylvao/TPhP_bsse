@@ -1,0 +1,11 @@
+quantity,prec,dE_kcal,dev_vs_1e-8_kcal,pass
+D_e Ni-3CO-PH3,1e-5,22.6312,,
+D_e Ni-3CO-PH3,1e-6,22.4993,,
+D_e Ni-3CO-PMe3,1e-5,30.5639,,
+D_e Ni-3CO-PMe3,1e-6,30.8968,,
+D_e Ni-2CO-2PH3,1e-5,22.4231,,
+D_e Ni-2CO-2PH3,1e-6,21.8779,,
+D_e Ni-2CO-2PMe3,1e-5,27.3739,,
+D_e Ni-2CO-2PMe3,1e-6,26.9704,,
+E_int Ni-3CO-PH3,1e-5,-29.2588,,
+E_int Ni-3CO-PH3,1e-6,-29.1992,,

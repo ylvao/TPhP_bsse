@@ -1,0 +1,33 @@
+#!/bin/sh
+#SBATCH --account=nn14654k
+#SBATCH --partition=small
+#SBATCH --output=/cluster/projects/nn14654k/ylvaos/TPhP_bsse/paper1/mrchem/M-P/1e-8/PMe3/%j.out
+#SBATCH --error=/cluster/projects/nn14654k/ylvaos/TPhP_bsse/paper1/mrchem/M-P/1e-8/PMe3/%j.err
+
+#SBATCH --job-name=MP_PMe3_1e-8
+#SBATCH --time=1-00:00:00
+#SBATCH --nodes=1
+#SBATCH --ntasks-per-node=16
+#SBATCH --cpus-per-task=16
+#SBATCH --mem-per-cpu=2800M
+export OMP_NUM_THREADS=16
+export SRUN_CPUS_PER_TASK=$SLURM_CPUS_PER_TASK      # srun must give each rank its 16 cores
+
+# Modules (as mrchem/tools/olivia.env, the environment MRChem was built with)
+module --force purge --silent
+module load NRIS/CPU
+module load GCC/14.2.0
+module load Python/3.13.1-GCCcore-14.2.0
+module load OpenMPI/5.0.7-GCC-14.2.0
+export CMAKE_TLS_VERIFY=0
+
+cd "/cluster/projects/nn14654k/ylvaos/TPhP_bsse/paper1/mrchem/M-P/1e-8/PMe3" || exit 1
+
+/cluster/projects/nn14654k/ylvaos/mrchem/install/bin/mrchem --launcher='srun --distribution=block:block' "PMe3.inp"
+
+rm -rf plots
+if python3 -c "import json,sys; sys.exit(0 if json.load(open('PMe3.json'))['output']['success'] else 1)"; then
+    rm -rf checkpoint
+    exit 0
+fi
+exit 1

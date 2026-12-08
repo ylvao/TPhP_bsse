@@ -1,0 +1,694 @@
+{
+  "input": {
+    "constants": {
+      "N_a": 6.02214076e+23,
+      "angstrom2bohrs": 1.8897261246257702,
+      "boltzmann_constant": 1.380649e-23,
+      "dipmom_au2debye": 2.5417464739297717,
+      "e0": 8.8541878128e-12,
+      "electron_g_factor": -2.00231930436256,
+      "elementary_charge": 1.602176634e-19,
+      "fine_structure_constant": 0.0072973525693,
+      "hartree2ev": 27.211386245988,
+      "hartree2kcalmol": 627.5094740630558,
+      "hartree2kjmol": 2625.4996394798254,
+      "hartree2simagnetizability": 78.9451185,
+      "hartree2wavenumbers": 219474.6313632,
+      "light_speed": 137.035999084,
+      "meter2bohr": 18897261246.2577
+    },
+    "geom_opt": {
+      "init_step_size": -0.5,
+      "max_force_component": 0.005,
+      "max_history_length": 10,
+      "max_iter": 100,
+      "minimal_step_size": 0.01,
+      "run": false,
+      "subspace_tolerance": 0.001,
+      "use_previous_guess": false
+    },
+    "molecule": {
+      "charge": 0,
+      "coords": [
+        {
+          "atom": "p",
+          "r_rms": 6.0399312923e-05,
+          "xyz": [
+            -3.2469398471827864,
+            0.9859033048016738,
+            -0.006856266954143379
+          ]
+        },
+        {
+          "atom": "h",
+          "r_rms": 2.6569547399e-05,
+          "xyz": [
+            -4.14445907285681,
+            2.378818750023129,
+            2.1546619962608373
+          ]
+        },
+        {
+          "atom": "h",
+          "r_rms": 2.6569547399e-05,
+          "xyz": [
+            -3.678327660113084,
+            3.09929580736921,
+            -1.669812665942585
+          ]
+        },
+        {
+          "atom": "h",
+          "r_rms": 2.6569547399e-05,
+          "xyz": [
+            -5.723963769502206,
+            -0.033180403806577566,
+            -0.5005911453555724
+          ]
+        }
+      ],
+      "multiplicity": 1,
+      "pseudopotentials": {
+        "pp_list": [
+          {
+            "use_pp": false
+          },
+          {
+            "use_pp": false
+          },
+          {
+            "use_pp": false
+          },
+          {
+            "use_pp": false
+          }
+        ],
+        "pp_prec": 1e-06,
+        "use_pp": false
+      }
+    },
+    "mpi": {
+      "bank_per_node": -1,
+      "bank_size": 4,
+      "numerically_exact": false,
+      "omp_threads": 16,
+      "shared_memory_size": 10000,
+      "use_omp_num_threads": false
+    },
+    "mra": {
+      "basis_order": 9,
+      "basis_type": "interpolating",
+      "boxes": [
+        2,
+        2,
+        2
+      ],
+      "corner": [
+        -1,
+        -1,
+        -1
+      ],
+      "max_scale": 20,
+      "min_scale": -6
+    },
+    "printer": {
+      "file_name": "PH3",
+      "print_constants": false,
+      "print_level": 0,
+      "print_mpi": false,
+      "print_prec": 6,
+      "print_width": 75
+    },
+    "rsp_calculations": {},
+    "scf_calculation": {
+      "fock_operator": {
+        "coulomb_operator": {
+          "poisson_prec": 1e-06,
+          "shared_memory": true
+        },
+        "exchange_operator": {
+          "exchange_prec": -1.0,
+          "poisson_prec": 1e-06
+        },
+        "kinetic_operator": {
+          "derivative": "abgv_55"
+        },
+        "nuclear_operator": {
+          "nuclear_model": "point_like",
+          "proj_prec": 1e-06,
+          "shared_memory": true,
+          "smooth_prec": 1e-06
+        },
+        "xc_library": [
+          "libxc"
+        ],
+        "xc_operator": {
+          "shared_memory": false,
+          "xc_functional": {
+            "cutoff": 0.0,
+            "functionals": [
+              {
+                "coef": 1.0,
+                "name": "xc_gga_x_pbe"
+              },
+              {
+                "coef": 1.0,
+                "name": "xc_gga_c_pbe"
+              }
+            ],
+            "spin": false
+          }
+        }
+      },
+      "initial_guess": {
+        "cutoff": 0.0,
+        "environment": "None",
+        "external_field": "None",
+        "file_CUBE_a": "cube_vectors/CUBE_a_vector.json",
+        "file_CUBE_b": "cube_vectors/CUBE_b_vector.json",
+        "file_CUBE_p": "cube_vectors/CUBE_p_vector.json",
+        "file_basis": "initial_guess/mrchem.bas",
+        "file_chk": "checkpoint/phi_scf",
+        "file_gto_a": "initial_guess/mrchem.moa",
+        "file_gto_b": "initial_guess/mrchem.mob",
+        "file_gto_p": "initial_guess/mrchem.mop",
+        "file_phi_a": "initial_guess/phi_a_scf",
+        "file_phi_b": "initial_guess/phi_b_scf",
+        "file_phi_p": "initial_guess/phi_p_scf",
+        "initial_mixing_step_size": 0.4,
+        "initial_mixing_steps": 4,
+        "localize": true,
+        "method": "DFT",
+        "prec": 1e-06,
+        "relativity": "None",
+        "restricted": true,
+        "rotate": true,
+        "screen": 12.0,
+        "type": "gto",
+        "xc_library": "libxc",
+        "zeta": 0
+      },
+      "occupancies": [],
+      "properties": {
+        "dipole_moment": {
+          "dip-1": {
+            "operator": "h_e_dip",
+            "precision": 1e-06,
+            "r_O": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "scf_solver": {
+        "checkpoint": true,
+        "deltascf_method": "none",
+        "energy_thrs": 1e-06,
+        "environment": "None",
+        "external_field": "None",
+        "file_chk": "checkpoint/phi_scf",
+        "final_prec": 1e-06,
+        "helmholtz_prec": -1.0,
+        "kain": 5,
+        "localize": true,
+        "max_iter": 100,
+        "method": "DFT",
+        "orbital_thrs": 9.999999999999999e-06,
+        "relativity": "None",
+        "rotation": 0,
+        "start_prec": 1e-06,
+        "xc_library": "libxc"
+      },
+      "write_orbitals": {
+        "file_phi_a": "orbitals/phi_a_scf",
+        "file_phi_b": "orbitals/phi_b_scf",
+        "file_phi_p": "orbitals/phi_p_scf"
+      }
+    },
+    "schema_name": "mrchem_input",
+    "schema_version": 1
+  },
+  "output": {
+    "properties": {
+      "center_of_mass": [
+        -3.359776285830917,
+        1.0596433511004493,
+        -0.006713158764451401
+      ],
+      "charge": 0,
+      "dipole_moment": {
+        "dip-1": {
+          "magnitude": 0.21698744375580134,
+          "r_O": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "vector": [
+            -0.18164333109324104,
+            0.11869795230446911,
+            0.00021710770190763728
+          ],
+          "vector_el": [
+            62.069204879016056,
+            -20.114785773275674,
+            0.11880292723110664
+          ],
+          "vector_nuc": [
+            -62.2508482101093,
+            20.233483725580143,
+            -0.118585819529199
+          ]
+        }
+      },
+      "geometry": [
+        {
+          "symbol": "P",
+          "xyz": [
+            -3.2469398471827864,
+            0.9859033048016738,
+            -0.006856266954143379
+          ]
+        },
+        {
+          "symbol": "H",
+          "xyz": [
+            -4.14445907285681,
+            2.378818750023129,
+            2.1546619962608373
+          ]
+        },
+        {
+          "symbol": "H",
+          "xyz": [
+            -3.678327660113084,
+            3.09929580736921,
+            -1.669812665942585
+          ]
+        },
+        {
+          "symbol": "H",
+          "xyz": [
+            -5.723963769502206,
+            -0.033180403806577566,
+            -0.5005911453555724
+          ]
+        }
+      ],
+      "multiplicity": 1,
+      "orbital_energies": {
+        "energy": [
+          -76.29519864602078,
+          -6.304789823329124,
+          -4.521015472135663,
+          -4.521015373681915,
+          -4.516822208404771,
+          -0.5832734925712291,
+          -0.3416163084765774,
+          -0.3416079672384913,
+          -0.2504887299889029
+        ],
+        "occupation": [
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0,
+          2.0
+        ],
+        "spin": [
+          "p",
+          "p",
+          "p",
+          "p",
+          "p",
+          "p",
+          "p",
+          "p",
+          "p"
+        ],
+        "sum_occupied": -195.35165604369493
+      },
+      "orbital_positions": [
+        [
+          -3.246968015589884,
+          0.9859217133860011,
+          -0.006856231946451689
+        ],
+        [
+          -3.1916473971577406,
+          1.222097790032504,
+          0.04436679468769075
+        ],
+        [
+          -3.0429088896441567,
+          0.8525709963329637,
+          -0.007108423839984454
+        ],
+        [
+          -3.4028300613013944,
+          0.8987084285223469,
+          0.1650860574378514
+        ],
+        [
+          -3.354719318813458,
+          0.9730763070017636,
+          -0.22976415042198228
+        ],
+        [
+          -2.441206614597085,
+          0.4593546288408051,
+          -0.007852340471119105
+        ],
+        [
+          -3.854109046781533,
+          1.9562938094474605,
+          1.5306518650179428
+        ],
+        [
+          -3.5225571128880078,
+          2.4687805014732622,
+          -1.1898082653814106
+        ],
+        [
+          -4.977655982734768,
+          0.24058871160073164,
+          -0.3581167686980897
+        ]
+      ],
+      "scf_energy": {
+        "E_ee": 171.97072658003609,
+        "E_eext": 0.0,
+        "E_el": -360.2848314421582,
+        "E_en": -850.5423774409189,
+        "E_kin": 342.4161715347221,
+        "E_next": 0.0,
+        "E_nl": 0.0,
+        "E_nn": 17.287697156235986,
+        "E_nuc": 17.287697156235986,
+        "E_tot": -342.9971342859222,
+        "E_x": 0.0,
+        "E_xc": -24.129352115997463,
+        "Er_el": 0.0,
+        "Er_nuc": 0.0,
+        "Er_tot": 0.0
+      }
+    },
+    "provenance": {
+      "creator": "MRChem",
+      "mpi_processes": 16,
+      "nthreads": 16,
+      "routine": "mrchem.x",
+      "total_cores": 256,
+      "version": "1.2.0-alpha"
+    },
+    "rsp_calculations": null,
+    "scf_calculation": {
+      "initial_energy": {
+        "E_ee": 171.98133400797178,
+        "E_eext": 0.0,
+        "E_el": -360.2705750694481,
+        "E_en": -850.3927218306776,
+        "E_kin": 342.2729681582792,
+        "E_next": 0.0,
+        "E_nl": 0.0,
+        "E_nn": 17.287697156235986,
+        "E_nuc": 17.287697156235986,
+        "E_tot": -342.9828779132121,
+        "E_x": 0.0,
+        "E_xc": -24.132155405021454,
+        "Er_el": 0.0,
+        "Er_nuc": 0.0,
+        "Er_tot": 0.0
+      },
+      "scf_solver": {
+        "converged": true,
+        "cycles": [
+          {
+            "energy_terms": {
+              "E_ee": 171.9260003707784,
+              "E_eext": 0.0,
+              "E_el": -360.2841269846114,
+              "E_en": -850.3273297224381,
+              "E_kin": 342.24149199319754,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.9964298283754,
+              "E_x": 0.0,
+              "E_xc": -24.12428962614929,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.9964298283754,
+            "energy_update": 0.013551915163304784,
+            "mo_residual": 0.02263008254412927,
+            "wall_time": 56.579558986
+          },
+          {
+            "energy_terms": {
+              "E_ee": 171.95810572796123,
+              "E_eext": 0.0,
+              "E_el": -360.28468400307935,
+              "E_en": -850.4455627120061,
+              "E_kin": 342.3302635312978,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.99698684684336,
+              "E_x": 0.0,
+              "E_xc": -24.127490550332325,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.99698684684336,
+            "energy_update": 0.0005570184679299928,
+            "mo_residual": 0.005824476918598413,
+            "wall_time": 16.91057739
+          },
+          {
+            "energy_terms": {
+              "E_ee": 171.9595886729635,
+              "E_eext": 0.0,
+              "E_el": -360.28479104204735,
+              "E_en": -850.4877006159497,
+              "E_kin": 342.37126881459903,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.99709388581135,
+              "E_x": 0.0,
+              "E_xc": -24.12794791366016,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.99709388581135,
+            "energy_update": 0.00010703896799668655,
+            "mo_residual": 0.002957035132703074,
+            "wall_time": 20.613404743
+          },
+          {
+            "energy_terms": {
+              "E_ee": 171.96759889480742,
+              "E_eext": 0.0,
+              "E_el": -360.28481736872504,
+              "E_en": -850.5220584085505,
+              "E_kin": 342.39849121575065,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.99712021248905,
+              "E_x": 0.0,
+              "E_xc": -24.128849070732624,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.99712021248905,
+            "energy_update": 2.632667769830732e-05,
+            "mo_residual": 0.0016009920914797286,
+            "wall_time": 18.416781509
+          },
+          {
+            "energy_terms": {
+              "E_ee": 171.97112269438918,
+              "E_eext": 0.0,
+              "E_el": -360.2848306158722,
+              "E_en": -850.5428183412222,
+              "E_kin": 342.4162098042801,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.9971334596362,
+              "E_x": 0.0,
+              "E_xc": -24.129344773319254,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.9971334596362,
+            "energy_update": 1.3247147137462889e-05,
+            "mo_residual": 0.0010391674769584787,
+            "wall_time": 18.887164155
+          },
+          {
+            "energy_terms": {
+              "E_ee": 171.970826658599,
+              "E_eext": 0.0,
+              "E_el": -360.28483119221545,
+              "E_en": -850.5435582818654,
+              "E_kin": 342.41723949535043,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.99713403597946,
+              "E_x": 0.0,
+              "E_xc": -24.129339064299476,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.99713403597946,
+            "energy_update": 5.763432682215353e-07,
+            "mo_residual": 0.00021539304646184663,
+            "wall_time": 21.295248083
+          },
+          {
+            "energy_terms": {
+              "E_ee": 171.97091747156577,
+              "E_eext": 0.0,
+              "E_el": -360.2848314006135,
+              "E_en": -850.5432010681471,
+              "E_kin": 342.4168106763882,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.9971342443775,
+              "E_x": 0.0,
+              "E_xc": -24.129358480420308,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.9971342443775,
+            "energy_update": 2.0839803482886055e-07,
+            "mo_residual": 0.000167559081239746,
+            "wall_time": 18.161427936
+          },
+          {
+            "energy_terms": {
+              "E_ee": 171.97085602965365,
+              "E_eext": 0.0,
+              "E_el": -360.2848314295878,
+              "E_en": -850.542582326275,
+              "E_kin": 342.41625140024775,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.99713427335183,
+              "E_x": 0.0,
+              "E_xc": -24.12935653321421,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.99713427335183,
+            "energy_update": 2.8974341148568783e-08,
+            "mo_residual": 7.066182253245928e-05,
+            "wall_time": 19.95829858
+          },
+          {
+            "energy_terms": {
+              "E_ee": 171.97070266781748,
+              "E_eext": 0.0,
+              "E_el": -360.2848314384902,
+              "E_en": -850.5422486966321,
+              "E_kin": 342.41605957578247,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.9971342822542,
+              "E_x": 0.0,
+              "E_xc": -24.12934498545804,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.9971342822542,
+            "energy_update": 8.902361514628865e-09,
+            "mo_residual": 4.323689174821701e-05,
+            "wall_time": 19.982172816
+          },
+          {
+            "energy_terms": {
+              "E_ee": 171.97069889787264,
+              "E_eext": 0.0,
+              "E_el": -360.284831441882,
+              "E_en": -850.5422411428052,
+              "E_kin": 342.41605873675366,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.997134285646,
+              "E_x": 0.0,
+              "E_xc": -24.12934793370305,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.997134285646,
+            "energy_update": 3.3917899600055534e-09,
+            "mo_residual": 2.768871560847407e-05,
+            "wall_time": 18.840855819
+          },
+          {
+            "energy_terms": {
+              "E_ee": 171.97072658003609,
+              "E_eext": 0.0,
+              "E_el": -360.2848314421582,
+              "E_en": -850.5423774409189,
+              "E_kin": 342.4161715347221,
+              "E_next": 0.0,
+              "E_nl": 0.0,
+              "E_nn": 17.287697156235986,
+              "E_nuc": 17.287697156235986,
+              "E_tot": -342.9971342859222,
+              "E_x": 0.0,
+              "E_xc": -24.129352115997463,
+              "Er_el": 0.0,
+              "Er_nuc": 0.0,
+              "Er_tot": 0.0
+            },
+            "energy_total": -342.9971342859222,
+            "energy_update": 2.7620217224466614e-10,
+            "mo_residual": 6.9167176646501316e-06,
+            "wall_time": 20.988105491
+          }
+        ],
+        "wall_time": 250.637318582
+      },
+      "success": true
+    },
+    "schema_name": "mrchem_output",
+    "schema_version": 1,
+    "success": true
+  }
+}

@@ -1,0 +1,3 @@
+    ! LibXC(PBE) NoRI pcseg-2 VeryTightSCF DefGrid3 NoAutoStart
+    %id "PH3@Ni-3CO-PH3_ghost"
+    *xyzfile 0 1 ../../../../geom/ghost/PH3@Ni-3CO-PH3_ghost.xyz

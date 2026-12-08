@@ -1,0 +1,65 @@
+# M-P: MRChem precision pilot, PMe3, world_prec 1e-6
+# PBE via Libxc (IDs 101 + 130), no dispersion, non-relativistic, restricted
+world_prec = 1.0e-06
+world_unit = angstrom
+
+MPI {
+  omp_threads = 16
+  bank_size = 4
+  numerically_exact = false
+  share_nuclear_potential = true
+  share_coulomb_potential = true
+}
+
+WaveFunction {
+  method = DFT
+  restricted = true
+}
+
+DFT {
+  xc_library = libxc
+$functionals
+XC_GGA_X_PBE 1.0
+XC_GGA_C_PBE 1.0
+$end
+}
+
+SCF {
+  run = true
+  localize = true
+  guess_type = gto
+  guess_prec = 1.0e-06
+  start_prec = 1.0e-06
+  final_prec = 1.0e-06
+  energy_thrs = 1.0e-06
+  write_orbitals = true
+  path_orbitals = orbitals
+  write_checkpoint = true
+  path_checkpoint = checkpoint
+}
+
+Files {
+  guess_basis = "initial_guess/mrchem.bas"
+  guess_gto_p = "initial_guess/mrchem.mop"
+}
+
+Molecule {
+  translate = false
+  charge = 0
+  multiplicity = 1
+$coords
+P       1.790340008081     0.571077972737     0.003475689264
+C       1.933848592753     1.989298295739     1.207178433232
+H       2.902979209071     2.526424139431     1.122202394689
+H       1.109811598838     2.709600139363     1.029529273063
+H       1.826939757393     1.607220404648     2.242560651236
+C       2.271603796488     1.466944244689    -1.560635768745
+H       2.393091899183     0.733595997703    -2.383377220233
+H       1.460386255273     2.164629279193    -1.851470464729
+H       3.216254945416     2.041975873020    -1.451549983559
+C       3.411441188360    -0.279911828739     0.361971747899
+H       3.365878888432    -0.754002922345     1.363275129692
+H       3.578243550591    -1.084967772372    -0.382004021046
+H       4.276390310121     0.417256176932     0.335074139239
+$end
+}

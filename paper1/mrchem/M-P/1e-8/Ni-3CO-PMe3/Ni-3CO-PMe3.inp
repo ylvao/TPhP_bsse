@@ -1,0 +1,72 @@
+# M-P: MRChem precision pilot, Ni-3CO-PMe3, world_prec 1e-8
+# PBE via Libxc (IDs 101 + 130), no dispersion, non-relativistic, restricted
+world_prec = 1.0e-08
+world_unit = angstrom
+
+MPI {
+  omp_threads = 128
+  bank_size = 4
+  numerically_exact = false
+  share_nuclear_potential = true
+  share_coulomb_potential = true
+}
+
+WaveFunction {
+  method = DFT
+  restricted = true
+}
+
+DFT {
+  xc_library = libxc
+$functionals
+XC_GGA_X_PBE 1.0
+XC_GGA_C_PBE 1.0
+$end
+}
+
+SCF {
+  run = true
+  localize = true
+  guess_type = gto
+  guess_prec = 1.0e-08
+  start_prec = 1.0e-08
+  final_prec = 1.0e-08
+  energy_thrs = 1.0e-08
+  write_orbitals = true
+  path_orbitals = orbitals
+  write_checkpoint = true
+  path_checkpoint = checkpoint
+}
+
+Files {
+  guess_basis = "initial_guess/mrchem.bas"
+  guess_gto_p = "initial_guess/mrchem.mop"
+}
+
+Molecule {
+  translate = false
+  charge = 0
+  multiplicity = 1
+$coords
+P       0.000026522827     0.000029411501    -1.446952300186
+Ni      0.000046237606     0.000344301733     0.761312408641
+C       1.439029194361     0.830857112596    -2.246886351978
+H       1.379698496501     0.795631004130    -3.354328119805
+H       1.476294630765     1.886717509885    -1.913896702867
+H       2.372218480477     0.336396736629    -1.912567340415
+C      -0.000047783291    -1.661637655089    -2.246853564903
+H      -0.895632674596    -2.221986703703    -1.913623371811
+H       0.000438165719    -1.592570619286    -3.354289290399
+H       0.894956588389    -2.222466450017    -1.912878328869
+C      -1.439021611631     0.830824157901    -2.246863643076
+H      -2.372119185824     0.335905815419    -1.912959437123
+H      -1.476711249290     1.886510259536    -1.913379789003
+H      -1.379459892973     0.796122804484    -3.354309687740
+C       0.000052004581     1.727409627707     1.235327150800
+C       1.495390086089    -0.863403748276     1.235798689865
+O       0.000056759930     2.854036021953     1.515074482830
+O       2.470570760602    -1.427673790191     1.515387740477
+C      -1.495301963388    -0.863388066148     1.235800823077
+O      -2.470483566853    -1.427647730764     1.515406632486
+$end
+}

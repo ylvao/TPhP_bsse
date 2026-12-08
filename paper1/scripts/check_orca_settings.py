@@ -20,7 +20,8 @@ import sys
 
 CHECKS = [
     ("LibXC PBE",      lambda t: "LibXC functional ID 101" in t and "LibXC functional ID 130" in t),
-    ("RI-J off",       lambda t: "RI-approximation to the Coulomb term is turned on" not in t),
+    ("RI-J off",       lambda t: "RI-approximation to the Coulomb term is turned on" not in t
+                                 and "AuxJ basis set information" not in t),
     ("COSX off",       lambda t: not re.search(r"COSX GRID GENERATION|RIJ-COSX \(HFX calculated with COS-X\)\)\.+\s*on", t)),
     ("DefGrid3",       lambda t: re.search(r"AngularGrid\s+\.\.\.\s+6 \(Lebedev-590\)", t) is not None),
     ("VeryTightSCF",   lambda t: re.search(r"TolE\s+\.\.\.\.\s+1\.000e-09", t) is not None),
@@ -42,7 +43,7 @@ def main(files):
         text = open(f, errors="replace").read()
         print(f"== {f}")
         if "ORCA TERMINATED NORMALLY" not in text:
-            print("   FAIL  ORCA did not terminate normally")
+            print("   FAIL  ORCA did not terminate normally (or is still running)")
             ok_all = False
         for label, block in split_steps(text):
             fails = [name for name, test in CHECKS if not test(block)]

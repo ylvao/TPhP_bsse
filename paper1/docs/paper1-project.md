@@ -30,14 +30,14 @@ TPhP_bsse/paper1/
 │   ├── O-D/                        # ligand–ligand decomposition (after A1 fixes the ghost sets)
 │   ├── O-A/  O-R5/  O-SI/  O-S6/  O-C/   # later blocks, created when needed
 ├── mrchem/                         # one folder per MRChem register block
-│   ├── M-P/  M-S1a/  M-S2/ ...     # <species>/<world_prec>/ inside, to be decided at M-P
+│   ├── M-P/<prec>/<species>/       # decision M-P-2; M-S1a/ M-S2/ ... follow the same pattern
 ├── scripts/
 │   ├── geomtools.py                # read/write xyz, fragment cutting, ghost files
 │   ├── common.py                   # paths, keyword line, %loc, SLURM writer
 │   ├── check_orca_settings.py      # verifies LibXC PBE / RI off / COSX off / DefGrid3 / VeryTightSCF / no disp
 │   ├── make_O-G.py                 # = current make_orca_compound.py
 │   ├── make_O-N.py
-│   ├── make_O-CP.py                # CP/ladder input generator
+│   ├── make_O-CP.py                # CP/ladder input generator (40 jobs + submit_all.sh)
 │   ├── parse_orca.py               # energies by %id -> results/energies
 │   ├── analyse_bsse.py  plot_*.py
 │   └── slurm/                      # runscript templates (from runscripts/olivia/olivia_orca.sh)
@@ -73,9 +73,9 @@ Conventions:
 | Run order step (plan §E.3) | Block | Status |
 |---|---|---|
 | 1. ORCA PBE-D4/def2-SVP opt + freq, 9 pilot species | O-G | **Done.** All converged, no imaginary frequencies (lowest mode 6.4 cm⁻¹, Ni-2CO-PMe3) |
-| 2. Settings check on Ni-3CO-PH3 at def2-QZVPP, then D1 | O-N | **Input ready**: `orca/O-N/Ni-3CO-PH3/def2-qzvpp/`; verify with `scripts/check_orca_settings.py` |
-| 3. Basis ladder, uncorrected + CP; gCP at SVP/TZVP; ligand–ligand decomposition | O-CP, O-g, O-D | After D1 |
-| 4. MRChem pilot, then D2 | M-P | |
+| 2. Settings check on Ni-3CO-PH3 at def2-QZVPP, then D1 | O-N | **Done** (job 3286860). All checks OK; E = −2191.064250251 Eh; 602 basis functions, SCF converged in 15 cycles, 1.5 min on 32 cores. **D1 closed:** settings fixed |
+| 3. Basis ladder, uncorrected + CP; gCP at SVP/TZVP; ligand–ligand decomposition | O-CP, O-g, O-D | **O-CP done** (40 jobs, 280 steps; all pass `check_orca_settings.py`; independent review found no errors). Results in `results/tables/O-CP_bsse.csv`, `results/figures/O-CP_ladder.png`. BSSE 5.7–9.4 kcal/mol at def2-SVP, 0.6–1.1 at TZ, < 0.4 at QZ. **gCP (O-g) postponed** (user decision 2026-12-07). O-D waits for the ghost sets |
+| 4. MRChem pilot, then D2 | M-P | **Running.** 44 jobs submitted 2026-12-07; 1e-5, 1e-6 and three small 1e-7 runs done. The other 19 (1e-7/1e-8) were OOM-killed on 1 node and resubmitted 2026-12-08 on 4/8 nodes (M-P-5b). Two independent reviews applied |
 | 5. MRChem frozen fragments, S1/S2 with PH3 and PMe3 | M-S1a, M-S2 | |
 | 6. SI implementation comparison | O-SI, M-SI | |
 | 7. Phase A review (go/no-go) | DA | |
@@ -93,7 +93,7 @@ Each "dimer" is a complex. Its two "monomers" are the fragments you get by break
 | Ni-2CO-2PMe3 | Ni-2CO-PMe3 | PMe3 | S2 |
 
 - **Which phosphine leaves in S2:** the one with the longer Ni–P bond; if the bonds tie (< 1e-4 Å), the first P in the file.
-  The current geometries are symmetric (2.1853 Å / 2.1839 Å), so the first P is used.
+  The current geometries are symmetric: the two Ni–P bonds are 2.18530/2.18529 Å (Ni-2CO-2PH3) and 2.18388/2.18389 Å (Ni-2CO-2PMe3), so the first P is used.
 - **Fragment split:** by connectivity. The chosen P and every atom bonded to it except Ni form fragment B.
 - **Electronic state:** all species are closed-shell singlets with charge 0.
 
@@ -128,7 +128,8 @@ Relaxed fragments are recomputed in every complex's job. This duplication is acc
 - **Resources:** `%pal nprocs 32`, `%maxcore 2250`. SLURM settings as in `runscripts/olivia/olivia_orca.sh`.
 
 ## 6. Analysis (decision Q8)
-Results are in kcal/mol, per complex and basis, in `results/energies/` and `results/figures/`.
+Parsed energies (Eh) go to `results/energies/`; the kcal/mol table per complex and basis to `results/tables/`, the plot to `results/figures/`.
+D_e is a fixed-geometry dissociation energy: all species use the PBE-D4/def2-SVP minima, not a re-optimized minimum per basis without D4.
 - E_int = E(AB) − E(A@AB) − E(B@AB)
 - E_int(CP) = E(AB) − E(A@AB_ghost) − E(B@AB_ghost)
 - BSSE = E_int(CP) − E_int
@@ -158,6 +159,17 @@ Results are in kcal/mol, per complex and basis, in `results/energies/` and `resu
 | Dir-Q10 | Documents in `docs/`; this file renamed to `paper1-project.md` |
 | ORCA-1 | Compared single points use `! LibXC(PBE) NoRI ...` (verified) |
 | O-N-1 | O-N = Ni-3CO-PH3/def2-QZVPP with RI off, DefGrid3, VeryTightSCF; no variations |
+| O-CP-1 | gCP postponed: O-CP runs first, O-g later (user decision 2026-12-07) |
+| O-CP-2 | Leaving P by Q7: the bis-phosphines are symmetric (Ni–P differences < 1e-4 Å, tie = True), so atom 0 leaves; the choice has no effect on the energy |
+| M-P-1 | M-P covers the precision ladder + frozen safeguard; the SI implementation comparison is a separate block later |
+| M-P-2 | Layout `mrchem/M-P/<prec>/<species>/`, mirroring O-CP's `<basis>/<complex>/` |
+| M-P-3 | ~~gto guess at 1e-5, mw guess from the previous level above (plan D.2)~~ → M-P-3b |
+| M-P-3b | gto guess at every level; mw between levels fails with automatic polynomial order (tested 2026-12-07). Deviates from plan D.2 |
+| M-P-4 | SCF: orbital_thrs default (10·prec), energy_thrs = world_prec |
+| M-P-5 | ~~1 node per run: 16 ranks × 16 threads, bank 4; walltime 2/4/12/24 h~~ → M-P-5b for 1e-7/1e-8 |
+| M-P-5b | Always 16 ranks, bank 4. 1e-5/1e-6: 1 node (small), 16×16. 1e-7: 4 nodes (large), 4 ranks × 64 threads. 1e-8: 8 nodes (large), 2 ranks × 128 threads, walltime 48 h. Reason: OOM on 1 node (2026-12-07) |
+| M-P-6 | Box: MRChem automatic, translate = false; box recorded |
+| M-P-7 | Frozen safeguard at all 4 levels; D2 tests the 4 D_e + E_int of Ni-3CO-PH3 |
 | O-N-2 | No comparison with RI on or DefGrid2 (user decision 2026-12-07); SI-T1 = settings plus output check only. Deviates from plan §F.2 SI-T1 |
 
 ## 8. Open items
@@ -167,4 +179,51 @@ Results are in kcal/mol, per complex and basis, in `results/energies/` and `resu
   No variations: there are no runs with RI on or with DefGrid2 (decision O-N-2). SI-T1 reports only the settings used and the output check, not a comparison.
 - Ghost sets for O-D (waits for A1's literature check).
 - The user uploads the plan PDF to `docs/project_plan.pdf`.
-- Git: files staged, no commit made yet.
+- Git: the user commits and pushes; push authentication (SSH key or token) is to be set up by the user.
+- cc-pVnZ converges to an E_int(CP) 0.45–0.5 kcal/mol less negative than def2-QZVPP and pcseg-3 at QZ (independent review). Likely cause: P without tight-d functions (cc-pV(n+d)Z). Decide: qualify in the paper, or add cc-pV(n+d)Z for P.
+- After the first M-P runs: check `E_guess_Eh` of Ni-3CO against ORCA (−1847.977118 Eh) and "OpenMP threads 16" in the output.
+
+## 9. M-P: MRChem precision pilot (plan §D.2, §D.5; decisions M-P-1 … M-P-7)
+- **Runs:** 9 relaxed species (geom/opt) + frozen safeguard Ni-3CO@Ni-3CO-PH3 and PH3@Ni-3CO-PH3 (geom/frozen),
+  each at world_prec 1e-5, 1e-6, 1e-7, 1e-8 → 44 runs in `mrchem/M-P/<prec>/<species>/`.
+  The SI implementation comparison is a separate block later (M-P-1).
+- **Method:** DFT, restricted, `xc_library = libxc` with `XC_GGA_X_PBE 1.0` + `XC_GGA_C_PBE 1.0` (plan D.2).
+  Verified: MRChem prints Libxc IDs 101 and 130, the same as ORCA. Libxc versions differ: MRChem 7.1.2, ORCA 7.0.0 (record in SI).
+  No dispersion, non-relativistic. `localize = true`.
+- **Initial guess (M-P-3b, replaces M-P-3):** every level uses a `gto` guess from the localized PBE/def2-TZVP orbitals of O-CP
+  (`<job>_Compound_<N>.loc` → `orca_2json` → `mrchem/tools/initial_guess/from_orca.py` → `initial_guess/mrchem.{bas,mop}`;
+  source recorded in `initial_guess/SOURCE`). All 44 runs are independent (no `sbatch` chains).
+  - Why not `mw` between levels (plan D.2): with automatic polynomial order (8, 9, 11, 12 for 1e-5 … 1e-8) the saved orbitals are read
+    with the new order and come out wrong (PH3 test 1e-4 → 1e-5: norms 2.3–109, run hung). With equal order the same files load with norm 1.000000.
+    Fixing the order instead would change what the precision study measures, so the plan's automatic order is kept.
+  - Conversion verified 2026-12-07 on PH3: MRChem energy of the projected guess at 1e-5 = −342.982887 Eh vs ORCA −342.982880 Eh (Δ = 8e-6 Eh).
+    For Ni (d/f shells, ORCA sign convention) the guess energy is recorded per run (`E_guess_Eh`) and compared with ORCA after the first runs
+    (Ni-3CO, ORCA PBE/def2-TZVP: −1847.977118 Eh).
+  - `make_M-P.py` checks that every guess has the same atoms, in the same order and at the same coordinates (< 1e-5 bohr) as the MRChem geometry.
+  - `write_checkpoint = true`; `checkpoint/` is deleted only on success. Restart after a timeout with `guess_type = chk`.
+- **SCF (M-P-4):** orbital_thrs = 10·world_prec (default), energy_thrs = guess_prec = start_prec = final_prec = world_prec.
+- **Box (M-P-6):** MRChem automatic (`world_size = -1`), `translate = false`; the box size is recorded per run.
+- **density_cutoff:** default in this build is 0.0, not 1e-11 as plan D.2 states. 0.0 means Libxc keeps its own per-functional density threshold, so the recorded 0.0 is not the threshold actually used; say so in the SI.
+- **Resources (M-P-5, revised M-P-5b):** 1e-5/1e-6 on 1 node (partition small), 16 MPI ranks (bank 4) × 16 OpenMP threads.
+  On 1 node, 16 of the 19 1e-7/1e-8 runs died with OUT_OF_MEMORY in the first energy evaluation ("Compute initial energy"), even PH3 at 1e-8.
+  sacct: 730-920 GB summed over 16 ranks, largest rank 75-155 GB. Most of the memory is replicated per rank (density/XC functions), so the memory per node is set by ranks per node.
+  Resubmitted with the same 16 ranks and bank 4, spread out: 1e-7 on 4 nodes × 4 ranks × 64 threads, 1e-8 on 8 nodes × 2 ranks × 128 threads (partition large: whole nodes, all 740 GB, `--mem` not allowed).
+  Bank ranks only store orbitals (1 thread), so at 1e-8 two of the eight nodes mostly hold the bank. This costs more but is safe on memory.
+  The failed outputs are kept in `<prec>/<species>/failed_oom_1node/`. Only `omp_threads` differs in the new inputs.
+  The MRCPP warning "rank will use N but only N/2 procs are accessible" is cosmetic: MRCPP assumes 2 hyperthreads per core, and Olivia compute nodes have 1. The rank affinity was tested: 16 cores per rank.
+  Walltime 2 h / 4 h / 12 h / 24 h for 1e-5 … 1e-8. `SRUN_CPUS_PER_TASK` is exported and srun uses `--distribution=block:block`;
+  check "OpenMP threads 16" in the first outputs. The MRChem launcher writes `<species>.out` itself; stderr goes to `%j.err`.
+- **D2 test (M-P-7):** the 4 D_e (same reactions as O-CP) and E_int of Ni-3CO-PH3 (frozen safeguard);
+  |ΔE(prec) − ΔE(1e-8)| < 0.1 kcal/mol for all five. The loosest passing level is the production precision;
+  no decision while any level is incomplete, and every level tighter than the chosen one must pass too. Total energies are reported in SI-F1 but are not tested.
+- **Recorded per run** (`parse_mrchem.py`): E_tot, success, converged, SCF cycles, SCF wall time, world_prec,
+  polynomial order, box, Libxc version and IDs, density_cutoff, guess energy, SLURM job id, memory summed over all tasks (sacct TRESUsageInTot) and elapsed time.
+- **Workflow:**
+  ```
+  python3 scripts/make_M-P.py                 # done: inputs, guesses, run scripts
+  python3 scripts/submit_M-P.py --dry-run     # then without --dry-run; --retry resubmits failed runs
+  python3 scripts/parse_mrchem.py M-P
+  python3 scripts/analyse_M-P.py              # table, D2 level, SI-F1 figure
+  ```
+- **Login-node tests** of MRChem need `source mrchem/tools/olivia.env` and
+  `OMPI_MCA_pml=ob1 OMPI_MCA_btl=self,sm OMPI_MCA_mtl=^ofi`; SLURM jobs do not.

@@ -1,0 +1,21 @@
+[2026-12-08T10:42:37.057] error: Detected 1 oom_kill event in StepId=3295838.0. Some of the step tasks have been OOM Killed.
+srun: error: c1-121: task 2: Out Of Memory
+srun: Terminating StepId=3295838.0
+[2026-12-08T10:42:37.164] error: *** STEP 3295838.0 ON c1-100 CANCELLED AT 2026-12-08T10:42:37 DUE TO TASK FAILURE ***
+srun: error: c1-217: tasks 14-15: Terminated
+srun: error: c1-140: tasks 12-13: Terminated
+srun: error: c1-100: task 9: Terminated
+srun: error: c1-146: tasks 10-11: Terminated
+srun: error: c1-114: task 1: Terminated
+srun: error: c1-114: task 0: Terminated
+srun: error: c1-125: tasks 6-7: Terminated
+srun: error: c1-122: task 5: Terminated
+srun: error: c1-122: task 4: Terminated
+[2026-12-08T10:42:38.040] error:  mpi/pmix_v5: _errhandler: c1-121 [2]: pmixp_client_v2.c:226: Error handler invoked: status = -61, source = [slurm.pmix.3295838.0:2]
+srun: error: c1-100: task 8: Terminated
+srun: Force Terminated StepId=3295838.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys; sys.exit(0 if json.load(open('PH3.json'))['output']['success'] else 1)
+                                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 'output'
